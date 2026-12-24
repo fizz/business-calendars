@@ -1,0 +1,159 @@
+{
+ "country": "Dominican Republic",
+ "weekend": [
+  "Saturday",
+  "Sunday"
+ ],
+ "years": [
+  2025,
+  2026,
+  2027
+ ],
+ "workdays": [],
+ "holidays": [
+  {
+   "date": "2025-01-01",
+   "name": "Año Nuevo"
+  },
+  {
+   "date": "2025-01-06",
+   "name": "Día de los Santos Reyes"
+  },
+  {
+   "date": "2025-01-21",
+   "name": "Día de la Altagracia"
+  },
+  {
+   "date": "2025-01-26",
+   "name": "Día de Duarte"
+  },
+  {
+   "date": "2025-02-27",
+   "name": "Día de la Independencia Nacional"
+  },
+  {
+   "date": "2025-04-18",
+   "name": "Viernes Santo"
+  },
+  {
+   "date": "2025-05-05",
+   "name": "Día del Trabajo"
+  },
+  {
+   "date": "2025-06-19",
+   "name": "Corpus Christi"
+  },
+  {
+   "date": "2025-08-16",
+   "name": "Día de la Restauración"
+  },
+  {
+   "date": "2025-09-24",
+   "name": "Día de las Mercedes"
+  },
+  {
+   "date": "2025-11-10",
+   "name": "Día de la Constitución"
+  },
+  {
+   "date": "2025-12-25",
+   "name": "Día de Navidad"
+  },
+  {
+   "date": "2026-01-01",
+   "name": "Año Nuevo"
+  },
+  {
+   "date": "2026-01-05",
+   "name": "Día de los Santos Reyes"
+  },
+  {
+   "date": "2026-01-21",
+   "name": "Día de la Altagracia"
+  },
+  {
+   "date": "2026-01-26",
+   "name": "Día de Duarte"
+  },
+  {
+   "date": "2026-02-27",
+   "name": "Día de la Independencia Nacional"
+  },
+  {
+   "date": "2026-04-03",
+   "name": "Viernes Santo"
+  },
+  {
+   "date": "2026-05-04",
+   "name": "Día del Trabajo"
+  },
+  {
+   "date": "2026-06-04",
+   "name": "Corpus Christi"
+  },
+  {
+   "date": "2026-08-16",
+   "name": "Día de la Restauración"
+  },
+  {
+   "date": "2026-09-24",
+   "name": "Día de las Mercedes"
+  },
+  {
+   "date": "2026-11-09",
+   "name": "Día de la Constitución"
+  },
+  {
+   "date": "2026-12-25",
+   "name": "Día de Navidad"
+  },
+  {
+   "date": "2027-01-01",
+   "name": "Año Nuevo"
+  },
+  {
+   "date": "2027-01-04",
+   "name": "Día de los Santos Reyes"
+  },
+  {
+   "date": "2027-01-21",
+   "name": "Día de la Altagracia"
+  },
+  {
+   "date": "2027-01-25",
+   "name": "Día de Duarte"
+  },
+  {
+   "date": "2027-02-27",
+   "name": "Día de la Independencia Nacional"
+  },
+  {
+   "date": "2027-03-26",
+   "name": "Viernes Santo"
+  },
+  {
+   "date": "2027-05-01",
+   "name": "Día del Trabajo"
+  },
+  {
+   "date": "2027-05-27",
+   "name": "Corpus Christi"
+  },
+  {
+   "date": "2027-08-16",
+   "name": "Día de la Restauración"
+  },
+  {
+   "date": "2027-09-24",
+   "name": "Día de las Mercedes"
+  },
+  {
+   "date": "2027-11-06",
+   "name": "Día de la Constitución"
+  },
+  {
+   "date": "2027-12-25",
+   "name": "Día de Navidad"
+  }
+ ]
+}

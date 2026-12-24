@@ -4,15 +4,21 @@ build-backend = "hatchling.build"
 
 [project]
 name = "business-calendars"
-version = "0.1.0"
-description = "Business days from holiday calendars that every tool in an estate shares"
+version = "1.0.0"
+description = "Business days for every country, each with its own weekend, holidays and make-up workdays."
 readme = "README.md"
 requires-python = ">=3.11"
-license = { text = "MIT" }
+license = "MIT"
+license-files = ["LICENSE"]
 authors = [{ name = "Fizz Orange" }]
 dependencies = []
+keywords = ["business days", "calendar", "holidays", "weekend", "workdays"]
+
+[project.urls]
+Repository = "https://github.com/fizz/business-calendars"
 
 [project.scripts]
+business-calendars = "business_calendars.cli:main"
 business-day = "business_calendars.cli:main"
 
 [tool.hatch.build.targets.wheel]

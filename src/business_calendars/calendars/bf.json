@@ -1,0 +1,211 @@
+{
+ "country": "Burkina Faso",
+ "weekend": [
+  "Saturday",
+  "Sunday"
+ ],
+ "years": [
+  2025,
+  2026,
+  2027
+ ],
+ "workdays": [],
+ "holidays": [
+  {
+   "date": "2025-01-01",
+   "name": "New Year's Day"
+  },
+  {
+   "date": "2025-01-03",
+   "name": "Revolution Day"
+  },
+  {
+   "date": "2025-03-08",
+   "name": "International Women's Day"
+  },
+  {
+   "date": "2025-03-30",
+   "name": "Eid al-Fitr (estimated)"
+  },
+  {
+   "date": "2025-04-21",
+   "name": "Easter Monday"
+  },
+  {
+   "date": "2025-05-01",
+   "name": "Labour Day"
+  },
+  {
+   "date": "2025-05-29",
+   "name": "Ascension Day"
+  },
+  {
+   "date": "2025-06-06",
+   "name": "Eid al-Adha (estimated)"
+  },
+  {
+   "date": "2025-08-05",
+   "name": "Independence Day"
+  },
+  {
+   "date": "2025-08-15",
+   "name": "Assumption Day"
+  },
+  {
+   "date": "2025-09-04",
+   "name": "Mawlid (estimated)"
+  },
+  {
+   "date": "2025-10-31",
+   "name": "Martyrs' Day"
+  },
+  {
+   "date": "2025-11-01",
+   "name": "All Saints' Day"
+  },
+  {
+   "date": "2025-12-11",
+   "name": "Proclamation of Independence Day"
+  },
+  {
+   "date": "2025-12-25",
+   "name": "Christmas Day"
+  },
+  {
+   "date": "2026-01-01",
+   "name": "New Year's Day"
+  },
+  {
+   "date": "2026-01-03",
+   "name": "Revolution Day"
+  },
+  {
+   "date": "2026-03-08",
+   "name": "International Women's Day"
+  },
+  {
+   "date": "2026-03-09",
+   "name": "International Women's Day (observed)"
+  },
+  {
+   "date": "2026-03-20",
+   "name": "Eid al-Fitr (estimated)"
+  },
+  {
+   "date": "2026-04-06",
+   "name": "Easter Monday"
+  },
+  {
+   "date": "2026-05-01",
+   "name": "Labour Day"
+  },
+  {
+   "date": "2026-05-14",
+   "name": "Ascension Day"
+  },
+  {
+   "date": "2026-05-27",
+   "name": "Eid al-Adha (estimated)"
+  },
+  {
+   "date": "2026-08-05",
+   "name": "Independence Day"
+  },
+  {
+   "date": "2026-08-15",
+   "name": "Assumption Day"
+  },
+  {
+   "date": "2026-08-25",
+   "name": "Mawlid (estimated)"
+  },
+  {
+   "date": "2026-10-31",
+   "name": "Martyrs' Day"
+  },
+  {
+   "date": "2026-11-01",
+   "name": "All Saints' Day"
+  },
+  {
+   "date": "2026-11-02",
+   "name": "All Saints' Day (observed)"
+  },
+  {
+   "date": "2026-12-11",
+   "name": "Proclamation of Independence Day"
+  },
+  {
+   "date": "2026-12-25",
+   "name": "Christmas Day"
+  },
+  {
+   "date": "2027-01-01",
+   "name": "New Year's Day"
+  },
+  {
+   "date": "2027-01-03",
+   "name": "Revolution Day"
+  },
+  {
+   "date": "2027-01-04",
+   "name": "Revolution Day (observed)"
+  },
+  {
+   "date": "2027-03-08",
+   "name": "International Women's Day"
+  },
+  {
+   "date": "2027-03-09",
+   "name": "Eid al-Fitr (estimated)"
+  },
+  {
+   "date": "2027-03-29",
+   "name": "Easter Monday"
+  },
+  {
+   "date": "2027-05-01",
+   "name": "Labour Day"
+  },
+  {
+   "date": "2027-05-06",
+   "name": "Ascension Day"
+  },
+  {
+   "date": "2027-05-16",
+   "name": "Eid al-Adha (estimated)"
+  },
+  {
+   "date": "2027-08-05",
+   "name": "Independence Day"
+  },
+  {
+   "date": "2027-08-14",
+   "name": "Mawlid (estimated)"
+  },
+  {
+   "date": "2027-08-15",
+   "name": "Assumption Day"
+  },
+  {
+   "date": "2027-08-16",
+   "name": "Assumption Day (observed)"
+  },
+  {
+   "date": "2027-10-31",
+   "name": "Martyrs' Day"
+  },
+  {
+   "date": "2027-11-01",
+   "name": "All Saints' Day; Martyrs' Day (observed)"
+  },
+  {
+   "date": "2027-12-11",
+   "name": "Proclamation of Independence Day"
+  },
+  {
+   "date": "2027-12-25",
+   "name": "Christmas Day"
+  }
+ ]
+}

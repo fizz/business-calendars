@@ -1,30 +1,76 @@
 # business-calendars
 
-A schedule that says "every Monday" spends money on a Monday holiday and runs a report nobody reads. This repo makes the business day data: holiday calendars that every tool in an estate reads, so a spend limit, a report and an approval gate agree on which days count.
+Is tomorrow a business day? In Cairo, a Friday isn't, and a Sunday is. Most code says `weekday < 5` and gets both wrong.
 
-Trading firms work this way. A firm is open when its market is open, and every dataset it ingests carries the calendar of its own market. Here, every resource carries the calendars of the people it serves: a US government workload reads the US calendar, and a dev cluster for a team in the US and India reads both.
+`business-calendars` knows the weekend, the holidays and the make-up workdays of 250 countries and territories. No country is the default: you say whose days you mean.
 
-## Calendars
-
-`calendars/` has one JSON file for each country, built from [python-holidays](https://github.com/vacanza/holidays) (MIT), observed dates included:
-
-```json
-[
-  { "date": "2026-11-11", "name": "Veterans Day" },
-  { "date": "2026-11-26", "name": "Thanksgiving Day" }
-]
+```console
+$ uvx business-calendars --when 2026-11-06 eg
+2026-11-06 Friday
+$ uvx business-calendars --when 2026-11-08 eg
+2026-11-08 business day
 ```
 
-| File | Country |
-|---|---|
-| `calendars/us.json` | United States (federal) |
-| `calendars/in.json` | India (national) |
+Exit code 0 is a business day, 1 is any other day, and 2 is bad input, so a script can use it:
 
-A day is a business day for a list of calendars when it is a weekday and no calendar in the list has that date.
+```sh
+uvx business-calendars --tz Africa/Cairo eg && ./send-the-report
+```
 
-Countries add holidays in the middle of a year: Juneteenth was signed on 2021-06-17 and observed the next day. So the `Refresh` workflow rebuilds the calendars every day. When a date changes, it commits the calendars, tags the next patch version and publishes a release that lists the changed dates.
+## More than one country
 
-## Use it in GitHub Actions
+A day counts only when everyone is at work. A team in the US and Egypt shares Monday to Thursday:
+
+```console
+$ uvx business-calendars --when 2026-11-08 us eg
+2026-11-08 us: Sunday
+```
+
+## More than one week in a country
+
+A country's weekend is not everyone's weekend. Palestine rests on Friday and Saturday, and Christian shops there close on Sunday. Put your own days off after the country, and keep its holidays:
+
+```console
+$ uvx business-calendars --when 2026-11-08 ps:sun
+2026-11-08 Sunday
+$ uvx business-calendars --when 2026-11-08 ps
+2026-11-08 business day
+```
+
+`ps:fri,sun` works too.
+
+## Weekend days that are workdays
+
+China moves some workdays to a weekend to make a holiday longer. So do Hungary, Vietnam and others. Those days count as business days:
+
+```console
+$ uvx business-calendars --when 2026-01-04 cn
+2026-01-04 business day
+```
+
+## Count and list
+
+```console
+$ uvx business-calendars --count 2026-11 us
+19
+$ uvx business-calendars --list | grep Palestine
+ps  Palestine                                     Friday, Saturday
+```
+
+## Python
+
+```python
+import datetime
+from business_calendars import load, is_business_day, next_business_day
+
+team = load("us", "eg")
+is_business_day(datetime.date(2026, 11, 8), team)   # (False, 'us: Sunday')
+next_business_day(datetime.date(2026, 11, 5), team)  # datetime.date(2026, 11, 9)
+```
+
+It uses only the standard library.
+
+## GitHub Actions
 
 Run a job only on the evening before a business day:
 
@@ -40,7 +86,7 @@ jobs:
       - id: day
         uses: fizz/business-calendars@<commit SHA> # vX.Y.Z
         with:
-          calendars: us in          # built-in names, or paths in your repo
+          calendars: us in
           when: tomorrow
           tz: America/Chicago
 
@@ -48,45 +94,51 @@ jobs:
         run: echo "Tomorrow, ${{ steps.day.outputs.date }}, is a business day."
 ```
 
-Outputs: `business` (`true` or `false`), `date`, and `reason` (`business day`, the weekday name, or the holiday name).
+Outputs: `business` (`true` or `false`), `date`, and `reason`.
 
 Pin a commit SHA, not a tag. Dependabot's `github-actions` updater moves the pin when a release changes a calendar, so a new holiday comes to your repo as a pull request that you review.
 
-## Use it from the shell
+## Your own calendar
 
-```sh
-PYTHONPATH=src python -m business_calendars.cli --tz America/Chicago calendars/us.json
-# 2026-11-02 business day          (exit 0)
-
-python -m business_calendars.cli --when 2027-03-22 calendars/us.json calendars/in.json
-# 2027-03-22 Holi                  (exit 1)
-
-python -m business_calendars.cli --count 2026-11 calendars/us.json
-# 19
-```
-
-Exit 0 for a business day, 1 for any other day, 2 on bad input. The package has no dependencies, and `pip install` gives the same command as `business-day`.
-
-## Use it in Terraform
-
-```hcl
-locals {
-  holidays = [for h in jsondecode(file("${path.module}/calendars/us.json")) : h.date]
+```json
+{
+  "weekend": ["Friday"],
+  "holidays": [{ "date": "2026-11-09", "name": "Moving day" }],
+  "workdays": [{ "date": "2026-11-13", "name": "Inventory" }]
 }
 ```
 
-If the calendars live outside the module, add their directory to the plan workflow's path filter, so a new holiday plans every module that reads it.
+Pass the path in place of a country: `business-calendars office.json`. A file must say its weekend, because there is no weekend that everyone shares.
 
-## Calendars from holidaydb
+Terraform reads the same files:
 
-[holidaydb](https://holidaydb.com) updates its data every day. Its terms give each account a non-transferable licence, so this repo does not publish holidaydb data. To use it, get an API key for your organization, then build your own calendars in your own repo:
-
-```sh
-HOLIDAYDB_API_KEY=... uv run scripts/holidaydb.py calendars/us.json --country US
-python scripts/compare.py calendars/us.json /path/to/business-calendars/calendars/us.json --label US
+```hcl
+locals {
+  holidays = [for h in jsondecode(file("${path.module}/us.json")).holidays : h.date]
+}
 ```
 
-`compare.py` prints the dates that the two sources do not agree on, and exits 1 when they differ. For 2026 and 2027, holidaydb and python-holidays have the same 27 US dates. Only five names are different, for example "Presidents' Day" and "Washington's Birthday".
+## Where the days come from
+
+The holidays come from [python-holidays](https://github.com/vacanza/holidays) (MIT), observed dates included, in each country's own language. Some dates follow the moon, so python-holidays estimates them and the real day can move.
+
+python-holidays sets a weekend for 30 countries and assumes Saturday and Sunday for the other 220. That is wrong for Palestine and Libya, which rest on Friday and Saturday, so this package corrects both.
+
+Unicode keeps its own list of weekends, and it doesn't agree everywhere. It has Sunday only for India and Uganda, and Thursday and Friday for Afghanistan. Where they differ, I kept python-holidays, except for Libya. If your country's weekend is wrong here, open an issue.
+
+Each calendar has last year, this year and next year. A date outside those years is an error, not a business day.
+
+Countries add holidays in the middle of a year: Juneteenth was signed on 2021-06-17 and observed the next day. So the `Refresh` workflow rebuilds the calendars every day. When a date changes, it commits the calendars, tags the next patch version and publishes a release that lists the changed dates.
+
+### holidaydb
+
+[holidaydb](https://holidaydb.com) updates its data every day. Its terms give each account a non-transferable license, so this repo does not publish holidaydb data. With an API key, you can build your own file and compare it:
+
+```sh
+HOLIDAYDB_API_KEY=... uv run scripts/holidaydb.py us-holidaydb.json --country US
+python scripts/compare.py us-holidaydb.json src/business_calendars/calendars/us.json --label US
+business-calendars us-holidaydb.json:sat,sun
+```
 
 ## Tests
 
@@ -96,4 +148,4 @@ PYTHONPATH=src python -m unittest discover -s tests -v
 
 ## License
 
-MIT. The calendars come from python-holidays, which is also MIT.
+MIT.

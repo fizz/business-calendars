@@ -1,0 +1,135 @@
+{
+ "country": "Denmark",
+ "weekend": [
+  "Saturday",
+  "Sunday"
+ ],
+ "years": [
+  2025,
+  2026,
+  2027
+ ],
+ "workdays": [],
+ "holidays": [
+  {
+   "date": "2025-01-01",
+   "name": "Nytårsdag"
+  },
+  {
+   "date": "2025-04-17",
+   "name": "Skærtorsdag"
+  },
+  {
+   "date": "2025-04-18",
+   "name": "Langfredag"
+  },
+  {
+   "date": "2025-04-20",
+   "name": "Påskedag"
+  },
+  {
+   "date": "2025-04-21",
+   "name": "Anden påskedag"
+  },
+  {
+   "date": "2025-05-29",
+   "name": "Kristi himmelfartsdag"
+  },
+  {
+   "date": "2025-06-08",
+   "name": "Pinsedag"
+  },
+  {
+   "date": "2025-06-09",
+   "name": "Anden pinsedag"
+  },
+  {
+   "date": "2025-12-25",
+   "name": "Juledag"
+  },
+  {
+   "date": "2025-12-26",
+   "name": "Anden juledag"
+  },
+  {
+   "date": "2026-01-01",
+   "name": "Nytårsdag"
+  },
+  {
+   "date": "2026-04-02",
+   "name": "Skærtorsdag"
+  },
+  {
+   "date": "2026-04-03",
+   "name": "Langfredag"
+  },
+  {
+   "date": "2026-04-05",
+   "name": "Påskedag"
+  },
+  {
+   "date": "2026-04-06",
+   "name": "Anden påskedag"
+  },
+  {
+   "date": "2026-05-14",
+   "name": "Kristi himmelfartsdag"
+  },
+  {
+   "date": "2026-05-24",
+   "name": "Pinsedag"
+  },
+  {
+   "date": "2026-05-25",
+   "name": "Anden pinsedag"
+  },
+  {
+   "date": "2026-12-25",
+   "name": "Juledag"
+  },
+  {
+   "date": "2026-12-26",
+   "name": "Anden juledag"
+  },
+  {
+   "date": "2027-01-01",
+   "name": "Nytårsdag"
+  },
+  {
+   "date": "2027-03-25",
+   "name": "Skærtorsdag"
+  },
+  {
+   "date": "2027-03-26",
+   "name": "Langfredag"
+  },
+  {
+   "date": "2027-03-28",
+   "name": "Påskedag"
+  },
+  {
+   "date": "2027-03-29",
+   "name": "Anden påskedag"
+  },
+  {
+   "date": "2027-05-06",
+   "name": "Kristi himmelfartsdag"
+  },
+  {
+   "date": "2027-05-16",
+   "name": "Pinsedag"
+  },
+  {
+   "date": "2027-05-17",
+   "name": "Anden pinsedag"
+  },
+  {
+   "date": "2027-12-25",
+   "name": "Juledag"
+  },
+  {
+   "date": "2027-12-26",
+   "name": "Anden juledag"
+  }
+ ]
+}

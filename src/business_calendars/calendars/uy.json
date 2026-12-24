@@ -1,0 +1,75 @@
+{
+ "country": "Uruguay",
+ "weekend": [
+  "Saturday",
+  "Sunday"
+ ],
+ "years": [
+  2025,
+  2026,
+  2027
+ ],
+ "workdays": [],
+ "holidays": [
+  {
+   "date": "2025-01-01",
+   "name": "Año Nuevo"
+  },
+  {
+   "date": "2025-05-01",
+   "name": "Día de los Trabajadores"
+  },
+  {
+   "date": "2025-07-18",
+   "name": "Jura de la Constitución"
+  },
+  {
+   "date": "2025-08-25",
+   "name": "Declaratoria de la Independencia"
+  },
+  {
+   "date": "2025-12-25",
+   "name": "Día de la Familia"
+  },
+  {
+   "date": "2026-01-01",
+   "name": "Año Nuevo"
+  },
+  {
+   "date": "2026-05-01",
+   "name": "Día de los Trabajadores"
+  },
+  {
+   "date": "2026-07-18",
+   "name": "Jura de la Constitución"
+  },
+  {
+   "date": "2026-08-25",
+   "name": "Declaratoria de la Independencia"
+  },
+  {
+   "date": "2026-12-25",
+   "name": "Día de la Familia"
+  },
+  {
+   "date": "2027-01-01",
+   "name": "Año Nuevo"
+  },
+  {
+   "date": "2027-05-01",
+   "name": "Día de los Trabajadores"
+  },
+  {
+   "date": "2027-07-18",
+   "name": "Jura de la Constitución"
+  },
+  {
+   "date": "2027-08-25",
+   "name": "Declaratoria de la Independencia"
+  },
+  {
+   "date": "2027-12-25",
+   "name": "Día de la Familia"
+  }
+ ]
+}

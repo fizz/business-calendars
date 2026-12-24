@@ -12,9 +12,10 @@ on:
 
 permissions:
   contents: write
+  actions: write # start the PyPI release
 
 env:
-  COUNTRIES: US IN
+  CALENDARS: src/business_calendars/calendars
 
 jobs:
   refresh:
@@ -34,9 +35,8 @@ jobs:
         id: build
         run: |
           mkdir -p .old
-          cp calendars/*.json .old/ 2>/dev/null || true
-          # shellcheck disable=SC2086
-          uv run scripts/build.py $COUNTRIES | tee build.log
+          cp "$CALENDARS"/*.json .old/
+          uv run scripts/build.py | tee build.log
           if [ -s build.log ]; then echo "changed=true" >> "$GITHUB_OUTPUT"; fi
 
       - name: Commit, tag and release
@@ -44,7 +44,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          NOTES=$(for F in calendars/*.json; do
+          NOTES=$(for F in "$CALENDARS"/*.json; do
             C=$(basename "$F" .json)
             python scripts/compare.py ".old/$C.json" "$F" --label "${C^^}" || true
           done)
@@ -58,7 +58,8 @@ jobs:
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add calendars/
+          uv version "${NEXT#v}"
+          git add "$CALENDARS" pyproject.toml
           git commit -m "Refresh the calendars" -m "$NOTES"
           git tag -a "$NEXT" -m "$NEXT"
           git push origin HEAD:main "$NEXT"
@@ -66,3 +67,5 @@ jobs:
           printf 'Calendars changed. Rebuilt from %s.\n\n%s\n\nA date added to the current month changes that month'"'"'s business-day count.\n' \
             "$(tail -1 build.log | sed 's/.*(\(python-holidays [^,]*\).*/\1/')" "$NOTES" > notes.md
           gh release create "$NEXT" --title "$NEXT: calendars" --notes-file notes.md
+          # A release made with GITHUB_TOKEN starts no other workflow, so start this one.
+          gh workflow run release.yml --ref "$NEXT"

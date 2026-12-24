@@ -1,0 +1,175 @@
+{
+ "country": "Palau",
+ "weekend": [
+  "Saturday",
+  "Sunday"
+ ],
+ "years": [
+  2025,
+  2026,
+  2027
+ ],
+ "workdays": [],
+ "holidays": [
+  {
+   "date": "2025-01-01",
+   "name": "New Year's Day"
+  },
+  {
+   "date": "2025-03-14",
+   "name": "Youth Day (observed)"
+  },
+  {
+   "date": "2025-03-15",
+   "name": "Youth Day"
+  },
+  {
+   "date": "2025-05-05",
+   "name": "Senior Citizens Day"
+  },
+  {
+   "date": "2025-06-01",
+   "name": "President's Day"
+  },
+  {
+   "date": "2025-06-02",
+   "name": "President's Day (observed)"
+  },
+  {
+   "date": "2025-07-09",
+   "name": "Constitution Day"
+  },
+  {
+   "date": "2025-09-01",
+   "name": "Labor Day"
+  },
+  {
+   "date": "2025-10-01",
+   "name": "Independence Day"
+  },
+  {
+   "date": "2025-10-24",
+   "name": "United Nations Day"
+  },
+  {
+   "date": "2025-11-27",
+   "name": "Thanksgiving Day"
+  },
+  {
+   "date": "2025-11-28",
+   "name": "Family Day"
+  },
+  {
+   "date": "2025-12-25",
+   "name": "Christmas Day"
+  },
+  {
+   "date": "2026-01-01",
+   "name": "New Year's Day"
+  },
+  {
+   "date": "2026-03-15",
+   "name": "Youth Day"
+  },
+  {
+   "date": "2026-03-16",
+   "name": "Youth Day (observed)"
+  },
+  {
+   "date": "2026-05-05",
+   "name": "Senior Citizens Day"
+  },
+  {
+   "date": "2026-06-01",
+   "name": "President's Day"
+  },
+  {
+   "date": "2026-07-09",
+   "name": "Constitution Day"
+  },
+  {
+   "date": "2026-09-07",
+   "name": "Labor Day"
+  },
+  {
+   "date": "2026-10-01",
+   "name": "Independence Day"
+  },
+  {
+   "date": "2026-10-23",
+   "name": "United Nations Day (observed)"
+  },
+  {
+   "date": "2026-10-24",
+   "name": "United Nations Day"
+  },
+  {
+   "date": "2026-11-26",
+   "name": "Thanksgiving Day"
+  },
+  {
+   "date": "2026-11-27",
+   "name": "Family Day"
+  },
+  {
+   "date": "2026-12-25",
+   "name": "Christmas Day"
+  },
+  {
+   "date": "2027-01-01",
+   "name": "New Year's Day"
+  },
+  {
+   "date": "2027-03-15",
+   "name": "Youth Day"
+  },
+  {
+   "date": "2027-05-05",
+   "name": "Senior Citizens Day"
+  },
+  {
+   "date": "2027-06-01",
+   "name": "President's Day"
+  },
+  {
+   "date": "2027-07-09",
+   "name": "Constitution Day"
+  },
+  {
+   "date": "2027-09-06",
+   "name": "Labor Day"
+  },
+  {
+   "date": "2027-10-01",
+   "name": "Independence Day"
+  },
+  {
+   "date": "2027-10-24",
+   "name": "United Nations Day"
+  },
+  {
+   "date": "2027-10-25",
+   "name": "United Nations Day (observed)"
+  },
+  {
+   "date": "2027-11-25",
+   "name": "Thanksgiving Day"
+  },
+  {
+   "date": "2027-11-26",
+   "name": "Family Day"
+  },
+  {
+   "date": "2027-12-24",
+   "name": "Christmas Day (observed)"
+  },
+  {
+   "date": "2027-12-25",
+   "name": "Christmas Day"
+  },
+  {
+   "date": "2027-12-31",
+   "name": "New Year's Day (observed)"
+  }
+ ]
+}

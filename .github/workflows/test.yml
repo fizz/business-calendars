@@ -35,3 +35,16 @@ jobs:
         run: |
           test "$BUSINESS" = false
           test "$REASON" = "Veterans Day"
+
+      - name: The action answers for two countries and a shop
+        id: friday
+        uses: ./
+        with:
+          calendars: us eg ps:sun
+          when: '2026-11-06'
+
+      - name: Check who is off on Friday
+        env:
+          REASON: ${{ steps.friday.outputs.reason }}
+        run: |
+          test "$REASON" = "eg: Friday"

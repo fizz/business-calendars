@@ -1,0 +1,199 @@
+{
+ "country": "Mauritius",
+ "weekend": [
+  "Saturday",
+  "Sunday"
+ ],
+ "years": [
+  2025,
+  2026,
+  2027
+ ],
+ "workdays": [],
+ "holidays": [
+  {
+   "date": "2025-01-01",
+   "name": "New Year's Day"
+  },
+  {
+   "date": "2025-01-02",
+   "name": "Day after New Year's Day"
+  },
+  {
+   "date": "2025-01-29",
+   "name": "Chinese Spring Festival"
+  },
+  {
+   "date": "2025-02-01",
+   "name": "Abolition of Slavery"
+  },
+  {
+   "date": "2025-02-11",
+   "name": "Thaipoosam Cavadee"
+  },
+  {
+   "date": "2025-02-26",
+   "name": "Maha Shivaratree"
+  },
+  {
+   "date": "2025-03-12",
+   "name": "Independence and Republic Day"
+  },
+  {
+   "date": "2025-03-30",
+   "name": "Ougadi"
+  },
+  {
+   "date": "2025-04-01",
+   "name": "Eid-ul-Fitr"
+  },
+  {
+   "date": "2025-05-01",
+   "name": "Labour Day"
+  },
+  {
+   "date": "2025-08-28",
+   "name": "Ganesh Chaturthi"
+  },
+  {
+   "date": "2025-10-20",
+   "name": "Divali"
+  },
+  {
+   "date": "2025-11-01",
+   "name": "All Saints' Day"
+  },
+  {
+   "date": "2025-11-02",
+   "name": "Arrival of Indentured Labourers"
+  },
+  {
+   "date": "2025-12-25",
+   "name": "Christmas Day"
+  },
+  {
+   "date": "2026-01-01",
+   "name": "New Year's Day"
+  },
+  {
+   "date": "2026-01-02",
+   "name": "Day after New Year's Day"
+  },
+  {
+   "date": "2026-02-01",
+   "name": "Abolition of Slavery"
+  },
+  {
+   "date": "2026-02-02",
+   "name": "Thaipoosam Cavadee"
+  },
+  {
+   "date": "2026-02-15",
+   "name": "Maha Shivaratree"
+  },
+  {
+   "date": "2026-02-17",
+   "name": "Chinese Spring Festival"
+  },
+  {
+   "date": "2026-03-12",
+   "name": "Independence and Republic Day"
+  },
+  {
+   "date": "2026-03-19",
+   "name": "Ougadi"
+  },
+  {
+   "date": "2026-03-21",
+   "name": "Eid-ul-Fitr (estimated)"
+  },
+  {
+   "date": "2026-05-01",
+   "name": "Labour Day"
+  },
+  {
+   "date": "2026-08-15",
+   "name": "Assumption of the Blessed Virgin Mary"
+  },
+  {
+   "date": "2026-09-14",
+   "name": "Ganesh Chaturthi"
+  },
+  {
+   "date": "2026-11-02",
+   "name": "Arrival of Indentured Labourers"
+  },
+  {
+   "date": "2026-11-08",
+   "name": "Divali"
+  },
+  {
+   "date": "2026-11-09",
+   "name": "Divali (observed)"
+  },
+  {
+   "date": "2026-12-25",
+   "name": "Christmas Day"
+  },
+  {
+   "date": "2027-01-01",
+   "name": "New Year's Day"
+  },
+  {
+   "date": "2027-01-02",
+   "name": "Day after New Year's Day"
+  },
+  {
+   "date": "2027-01-22",
+   "name": "Thaipoosam Cavadee"
+  },
+  {
+   "date": "2027-02-01",
+   "name": "Abolition of Slavery"
+  },
+  {
+   "date": "2027-02-06",
+   "name": "Chinese Spring Festival"
+  },
+  {
+   "date": "2027-03-06",
+   "name": "Maha Shivaratree"
+  },
+  {
+   "date": "2027-03-10",
+   "name": "Eid-ul-Fitr (estimated)"
+  },
+  {
+   "date": "2027-03-12",
+   "name": "Independence and Republic Day"
+  },
+  {
+   "date": "2027-04-07",
+   "name": "Ougadi"
+  },
+  {
+   "date": "2027-05-01",
+   "name": "Labour Day"
+  },
+  {
+   "date": "2027-09-04",
+   "name": "Ganesh Chaturthi"
+  },
+  {
+   "date": "2027-10-29",
+   "name": "Divali"
+  },
+  {
+   "date": "2027-11-01",
+   "name": "All Saints' Day"
+  },
+  {
+   "date": "2027-11-02",
+   "name": "Arrival of Indentured Labourers"
+  },
+  {
+   "date": "2027-12-25",
+   "name": "Christmas Day"
+  }
+ ]
+}

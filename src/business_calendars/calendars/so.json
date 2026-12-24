@@ -1,0 +1,135 @@
+{
+ "country": "Somalia",
+ "weekend": [
+  "Saturday",
+  "Sunday"
+ ],
+ "years": [
+  2025,
+  2026,
+  2027
+ ],
+ "workdays": [],
+ "holidays": [
+  {
+   "date": "2025-01-01",
+   "name": "Maalinta Sannadka Cusub"
+  },
+  {
+   "date": "2025-01-27",
+   "name": "Isra iyo Micraaj (la qiyaasay)"
+  },
+  {
+   "date": "2025-03-30",
+   "name": "Ciidul Fitri (la qiyaasay)"
+  },
+  {
+   "date": "2025-05-01",
+   "name": "Maalinta Shaqaalaha"
+  },
+  {
+   "date": "2025-06-06",
+   "name": "Ciidul Adxa (la qiyaasay)"
+  },
+  {
+   "date": "2025-06-26",
+   "name": "Maalinta Xorriyadda; Sannadka Cusub ee Hijriga (la qiyaasay)"
+  },
+  {
+   "date": "2025-07-01",
+   "name": "Maalinta Jamhuuriyadda"
+  },
+  {
+   "date": "2025-07-05",
+   "name": "Caashuuraa (la qiyaasay)"
+  },
+  {
+   "date": "2025-09-04",
+   "name": "Mowliidka Nebiga (la qiyaasay)"
+  },
+  {
+   "date": "2026-01-01",
+   "name": "Maalinta Sannadka Cusub"
+  },
+  {
+   "date": "2026-01-16",
+   "name": "Isra iyo Micraaj (la qiyaasay)"
+  },
+  {
+   "date": "2026-03-20",
+   "name": "Ciidul Fitri (la qiyaasay)"
+  },
+  {
+   "date": "2026-05-01",
+   "name": "Maalinta Shaqaalaha"
+  },
+  {
+   "date": "2026-05-27",
+   "name": "Ciidul Adxa (la qiyaasay)"
+  },
+  {
+   "date": "2026-06-16",
+   "name": "Sannadka Cusub ee Hijriga (la qiyaasay)"
+  },
+  {
+   "date": "2026-06-25",
+   "name": "Caashuuraa (la qiyaasay)"
+  },
+  {
+   "date": "2026-06-26",
+   "name": "Maalinta Xorriyadda"
+  },
+  {
+   "date": "2026-07-01",
+   "name": "Maalinta Jamhuuriyadda"
+  },
+  {
+   "date": "2026-08-25",
+   "name": "Mowliidka Nebiga (la qiyaasay)"
+  },
+  {
+   "date": "2027-01-01",
+   "name": "Maalinta Sannadka Cusub"
+  },
+  {
+   "date": "2027-01-05",
+   "name": "Isra iyo Micraaj (la qiyaasay)"
+  },
+  {
+   "date": "2027-03-09",
+   "name": "Ciidul Fitri (la qiyaasay)"
+  },
+  {
+   "date": "2027-05-01",
+   "name": "Maalinta Shaqaalaha"
+  },
+  {
+   "date": "2027-05-16",
+   "name": "Ciidul Adxa (la qiyaasay)"
+  },
+  {
+   "date": "2027-06-06",
+   "name": "Sannadka Cusub ee Hijriga (la qiyaasay)"
+  },
+  {
+   "date": "2027-06-15",
+   "name": "Caashuuraa (la qiyaasay)"
+  },
+  {
+   "date": "2027-06-26",
+   "name": "Maalinta Xorriyadda"
+  },
+  {
+   "date": "2027-07-01",
+   "name": "Maalinta Jamhuuriyadda"
+  },
+  {
+   "date": "2027-08-14",
+   "name": "Mowliidka Nebiga (la qiyaasay)"
+  },
+  {
+   "date": "2027-12-25",
+   "name": "Isra iyo Micraaj (la qiyaasay)"
+  }
+ ]
+}
