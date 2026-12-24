@@ -39,6 +39,10 @@ class WeekendTest(unittest.TestCase):
     def test_saturday_is_a_workday_where_only_sunday_is_off(self):
         self.assertEqual(is_business_day(D(2026, 11, 7), load("hk")), (True, "business day"))
 
+    def test_the_vatican_rests_on_sunday_only(self):
+        self.assertTrue(is_business_day(D(2026, 11, 7), load("va"))[0])
+        self.assertEqual(is_business_day(D(2026, 11, 8), load("va")), (False, "Sunday"))
+
     def test_a_shop_can_keep_its_own_days_off(self):
         # A Christian shop in Palestine closes on Sunday and keeps the country's holidays.
         shop = load("ps:sun")

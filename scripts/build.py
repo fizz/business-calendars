@@ -36,6 +36,9 @@ WEEKENDS = {
     "PS": [(NOW, {4, 5})],  # the maintainer
     # https://www.trade.gov/country-commercial-guides/somalia-business-travel and https://moi.gov.so/contact.php
     "SO": [(NOW, {4, 5})],
+    # Regolamento del Personale della Curia Romana (2025), article 49:
+    # https://www.vatican.va/content/leo-xiv/it/motu_proprio/documents/20251123-regolamento-personale-curia-romana.html
+    "VA": [(NOW, {6})],
     # https://kathmandupost.com/national/2026/04/05/government-announces-two-day-weekend-amid-fuel-crisis
     "NP": [(dt.date(2026, 4, 5), {5}), (NOW, {5, 6})],
 }

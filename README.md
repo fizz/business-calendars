@@ -149,7 +149,7 @@ locals {
 
 The holidays come from [python-holidays](https://github.com/vacanza/holidays) (MIT), observed dates included, in each country's own language. Some dates follow the moon, so python-holidays estimates them and the real day can move.
 
-python-holidays sets a weekend for 30 countries and assumes Saturday and Sunday for the other 220. That is wrong for Palestine, Libya and Somalia, which rest on Friday and Saturday, and for Nepal before April 2026. This package corrects all four, and `scripts/build.py` has the source for each.
+python-holidays sets a weekend for 30 countries and assumes Saturday and Sunday for the other 220. That is wrong for Palestine, Libya and Somalia, which rest on Friday and Saturday, for the Vatican, which rests on Sunday only, and for Nepal before April 2026. This package corrects all five, and `scripts/build.py` has the source for each.
 
 Unicode keeps its own list of weekends, and it doesn't agree everywhere. It has Sunday only for India and Uganda, and Thursday and Friday for Afghanistan. Where they differ, I kept python-holidays, except for Libya. If your country's weekend is wrong here, open an issue.
 
