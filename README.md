@@ -19,12 +19,16 @@ uvx business-calendars --tz Africa/Cairo eg && ./send-the-report
 
 ## More than one country
 
-A day counts only when everyone is at work. A team in the US and Egypt shares Monday to Thursday:
+Is anyone at work, or is everyone? On Thanksgiving, a team in the US and India gets two answers:
 
 ```console
-$ uvx business-calendars --when 2026-11-08 us eg
-2026-11-08 us: Sunday
+$ uvx business-calendars --when 2026-11-26 --any us in
+2026-11-26 business day (in)
+$ uvx business-calendars --when 2026-11-26 --all us in
+2026-11-26 us: Thanksgiving Day
 ```
+
+Use `--any` before you shut something down, and `--all` before you book a meeting. With more than one country you must pick one. A wrong guess turns off a server that somebody in India is using.
 
 ## More than one week in a country
 
@@ -48,6 +52,25 @@ $ uvx business-calendars --when 2026-01-04 cn
 2026-01-04 business day
 ```
 
+Governments announce these days one year at a time. China published 2027 in November 2026. Until a year is known, the answer comes with a warning:
+
+```console
+$ uvx business-calendars --when 2027-11-02 hu
+2027-11-02 business day
+business-calendars: hu: 2027 is unconfirmed, so make-up workdays can be missing
+```
+
+## Weekends that change
+
+Nepal rested on Saturday only. In April 2026 a fuel shortage made its government add Sunday, so the same weekday has two answers in one year:
+
+```console
+$ uvx business-calendars --when 2026-03-29 np
+2026-03-29 business day
+$ uvx business-calendars --when 2026-04-12 np
+2026-04-12 Sunday
+```
+
 ## Count and list
 
 ```console
@@ -64,15 +87,16 @@ import datetime
 from business_calendars import load, is_business_day, next_business_day
 
 team = load("us", "eg")
-is_business_day(datetime.date(2026, 11, 8), team)   # (False, 'us: Sunday')
-next_business_day(datetime.date(2026, 11, 5), team)  # datetime.date(2026, 11, 9)
+is_business_day(datetime.date(2026, 11, 8), team, "all")    # (False, 'us: Sunday')
+is_business_day(datetime.date(2026, 11, 8), team, "any")    # (True, 'business day (eg)')
+next_business_day(datetime.date(2026, 11, 5), team, "all")  # datetime.date(2026, 11, 9)
 ```
 
 It uses only the standard library.
 
 ## GitHub Actions
 
-Run a job only on the evening before a business day:
+Run a job only on the evening before a day when somebody works:
 
 ```yaml
 on:
@@ -87,6 +111,7 @@ jobs:
         uses: fizz/business-calendars@<commit SHA> # vX.Y.Z
         with:
           calendars: us in
+          who: any
           when: tomorrow
           tz: America/Chicago
 
@@ -110,6 +135,8 @@ Pin a commit SHA, not a tag. Dependabot's `github-actions` updater moves the pin
 
 Pass the path in place of a country: `business-calendars office.json`. A file must say its weekend, because there is no weekend that everyone shares.
 
+If your weekend changed, add the old one and its last day: `"earlier_weekends": [{ "until": "2026-06-30", "days": ["Friday", "Saturday"] }]`.
+
 Terraform reads the same files:
 
 ```hcl
@@ -122,7 +149,7 @@ locals {
 
 The holidays come from [python-holidays](https://github.com/vacanza/holidays) (MIT), observed dates included, in each country's own language. Some dates follow the moon, so python-holidays estimates them and the real day can move.
 
-python-holidays sets a weekend for 30 countries and assumes Saturday and Sunday for the other 220. That is wrong for Palestine and Libya, which rest on Friday and Saturday, so this package corrects both.
+python-holidays sets a weekend for 30 countries and assumes Saturday and Sunday for the other 220. That is wrong for Palestine, Libya and Somalia, which rest on Friday and Saturday, and for Nepal before April 2026. This package corrects all four, and `scripts/build.py` has the source for each.
 
 Unicode keeps its own list of weekends, and it doesn't agree everywhere. It has Sunday only for India and Uganda, and Thursday and Friday for Afghanistan. Where they differ, I kept python-holidays, except for Libya. If your country's weekend is wrong here, open an issue.
 

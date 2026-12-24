@@ -20,6 +20,12 @@ class Calendar:
     holidays: dict = field(default_factory=dict)  # date -> name
     workdays: dict = field(default_factory=dict)  # weekend dates that are worked, date -> name
     years: frozenset = frozenset()  # empty when the file does not say
+    earlier_weekends: tuple = ()  # (last date, weekday numbers), oldest first
+    unconfirmed: frozenset = frozenset()  # years whose make-up workdays are not known yet
+
+    def weekend_on(self, day):
+        """The weekday numbers of the weekend that applied on day."""
+        return next((week for until, week in self.earlier_weekends if day <= until), self.weekend)
 
     def day_off(self, day):
         """Why nobody works on day, or None when it is a workday."""
@@ -27,7 +33,7 @@ class Calendar:
             raise ValueError(f"{self.name} has no holidays for {day.year}, only for {min(self.years)} to {max(self.years)}")
         if day in self.holidays:
             return self.holidays[day]
-        if day.weekday() in self.weekend and day not in self.workdays:
+        if day.weekday() in self.weekend_on(day) and day not in self.workdays:
             return WEEKDAYS[day.weekday()]
         return None
 
@@ -65,6 +71,7 @@ def _load_one(spec):
     if isinstance(content, list):
         content = {"holidays": content}
     weekend = days_off.split(",") if days_off else content.get("weekend")
+    earlier = [] if days_off else content.get("earlier_weekends", [])
     if weekend is None:
         raise ValueError(f"{place} does not say its weekend: add it to the file, or write {place}:sat,sun")
     return Calendar(
@@ -73,6 +80,8 @@ def _load_one(spec):
         holidays=_dates(content.get("holidays", []), "holiday"),
         workdays=_dates(content.get("workdays", []), "workday"),
         years=frozenset(content.get("years", [])),
+        earlier_weekends=tuple(sorted((dt.date.fromisoformat(one["until"]), _weekend(one["days"])) for one in earlier)),
+        unconfirmed=frozenset(content.get("unconfirmed", [])),
     )
 
 
@@ -83,27 +92,39 @@ def load(*specs):
     return [_load_one(spec) for spec in specs]
 
 
-def is_business_day(day, calendars):
-    """Return (is_business_day, reason). Everyone must work for the day to count."""
+def is_business_day(day, calendars, who=None):
+    """Return (is_business_day, reason).
+
+    With several calendars, who is "all" when everyone must work for the day to
+    count, or "any" when one of them is enough. There is no default: "all" shuts
+    things down while somebody works, and "any" books a meeting on a holiday.
+    """
+    if not calendars:
+        raise ValueError("name at least one country or calendar file")
+    if who not in ("any", "all") and (who or len(calendars) > 1):
+        raise ValueError("with several calendars, say any or all: does one of them at work make it a business day, or must all of them work?")
     off = [(one.name, one.day_off(day)) for one in calendars]
+    works = [name for name, reason in off if not reason]
     off = [(name, reason) for name, reason in off if reason]
     if not off:
         return True, "business day"
+    if works and who == "any":
+        return True, f"business day ({', '.join(works)})"
     if len(calendars) == 1:
         return False, off[0][1]
     return False, "; ".join(f"{name}: {reason}" for name, reason in off)
 
 
-def next_business_day(day, calendars):
+def next_business_day(day, calendars, who=None):
     """The first business day after day."""
     for _ in range(366):
         day += dt.timedelta(days=1)
-        if is_business_day(day, calendars)[0]:
+        if is_business_day(day, calendars, who)[0]:
             return day
     raise ValueError("no business day in the next 366 days")
 
 
-def business_days_in_month(year, month, calendars):
-    """How many days of the month everyone works."""
+def business_days_in_month(year, month, calendars, who=None):
+    """How many days of the month are business days."""
     last = _cal.monthrange(year, month)[1]
-    return sum(is_business_day(dt.date(year, month, d), calendars)[0] for d in range(1, last + 1))
+    return sum(is_business_day(dt.date(year, month, d), calendars, who)[0] for d in range(1, last + 1))

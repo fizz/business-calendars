@@ -3,11 +3,13 @@
  "weekend": [
   "Friday"
  ],
+ "earlier_weekends": [],
  "years": [
   2025,
   2026,
   2027
  ],
+ "unconfirmed": [],
  "workdays": [],
  "holidays": [
   {
