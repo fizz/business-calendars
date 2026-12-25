@@ -151,11 +151,11 @@ The holidays come from [python-holidays](https://github.com/vacanza/holidays) (M
 
 python-holidays sets a weekend for 30 countries and assumes Saturday and Sunday for the other 220. That is wrong for Palestine, Libya and Somalia, which rest on Friday and Saturday, for the Vatican, which rests on Sunday only, and for Nepal before April 2026. This package corrects all five, and `scripts/build.py` has the source for each.
 
-Unicode keeps its own list of weekends, and it doesn't agree everywhere. It has Sunday only for India and Uganda, and Thursday and Friday for Afghanistan. Where they differ, I kept python-holidays, except for Libya. If your country's weekend is wrong here, open an issue.
+Unicode keeps its own list of weekends, and it doesn't agree everywhere. It has Sunday only for India and Uganda, and Thursday and Friday for Afghanistan. Where they differ, I kept python-holidays, except for Libya. If your country's weekend is wrong here, open an issue with a link to a source, such as a labor law or a government notice.
 
 Each calendar has last year, this year and next year. A date outside those years is an error, not a business day.
 
-Countries add holidays in the middle of a year: Juneteenth was signed on 2021-06-17 and observed the next day. So the `Refresh` workflow rebuilds the calendars every day. When a date changes, it commits the calendars, tags the next patch version and publishes a release that lists the changed dates.
+Countries add holidays in the middle of a year: Juneteenth was signed on 2021-06-17 and observed the next day. So the `Refresh` workflow rebuilds the calendars every day. When a date changes, it runs the tests and opens a pull request that lists the changed dates. I read it, and the merge publishes the next patch version.
 
 ### holidaydb
 
@@ -171,7 +171,10 @@ business-calendars us-holidaydb.json:sat,sun
 
 ```sh
 PYTHONPATH=src python -m unittest discover -s tests -v
+PYTHONPATH=src uv run --no-project --with holidays python -m unittest tests.test_build -v
 ```
+
+The second line needs [uv](https://docs.astral.sh/uv/). One of its tests fails on the day python-holidays gets one of those five weekends right, so that the correction can go.
 
 ## License
 
