@@ -44,7 +44,7 @@ jobs:
           REASON: ${{ steps.day.outputs.reason }}
         run: |
           test "$BUSINESS" = false
-          test "$REASON" = "Veterans Day"
+          test "$REASON" = "us (United States): Veterans Day"
 
       - name: The action answers for two countries and a shop
         id: friday
@@ -58,7 +58,23 @@ jobs:
         env:
           REASON: ${{ steps.friday.outputs.reason }}
         run: |
-          test "$REASON" = "eg: weekend (Friday)"
+          test "$REASON" = "eg (Egypt): weekend (Friday)"
+
+      - name: The action answers for two countries that are off
+        id: saturday
+        uses: ./
+        with:
+          calendars: us eg
+          who: all
+          when: '2026-11-07'
+
+      - name: Check that both are on one line
+        env:
+          DATE: ${{ steps.saturday.outputs.date }}
+          REASON: ${{ steps.saturday.outputs.reason }}
+        run: |
+          test "$DATE" = 2026-11-07
+          test "$REASON" = "us (United States): weekend (Saturday); eg (Egypt): weekend (Saturday)"
 
       - name: The action says who works on Thanksgiving
         id: thanksgiving
@@ -74,7 +90,7 @@ jobs:
           REASON: ${{ steps.thanksgiving.outputs.reason }}
         run: |
           test "$BUSINESS" = true
-          test "$REASON" = "business day (in)"
+          test "$REASON" = "in (India): business day"
 
       - name: Two countries without any or all
         id: unclear

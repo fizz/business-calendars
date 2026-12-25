@@ -8,8 +8,9 @@ branding:
 inputs:
   calendars:
     description: >-
-      Country codes, separated by spaces or new lines, such as "us in". "ps:sun" replaces
-      a country's weekend. A path to your own calendar file works too.
+      Country codes or names, separated by spaces or new lines, such as "us in" or
+      "saudi-arabia". "ps:sun" replaces a country's weekend. A path to your own calendar
+      file works too.
     required: true
   who:
     description: >-
@@ -31,7 +32,7 @@ outputs:
     description: The day that was checked, YYYY-MM-DD
     value: ${{ steps.check.outputs.date }}
   reason:
-    description: '"business day", the weekend day, or the holiday name. With several calendars, it also says whose'
+    description: 'Each country that decides the answer, with "business day", the weekend day or the holiday, on one line: "us (United States): Thanksgiving Day"'
     value: ${{ steps.check.outputs.reason }}
 
 runs:
@@ -69,6 +70,7 @@ runs:
         [ "$RC" -le 1 ] || exit "$RC"
         {
           echo "date=${OUT%% *}"
-          echo "reason=${OUT#* }"
+          # One line for each country becomes one line in all, because an output holds one.
+          echo "reason=$(echo "$OUT" | awk '{ sub(/^[^ ]+ /, ""); printf "%s%s", between, $0; between = "; " }')"
           echo "business=$([ "$RC" -eq 0 ] && echo true || echo false)"
         } >> "$GITHUB_OUTPUT"
