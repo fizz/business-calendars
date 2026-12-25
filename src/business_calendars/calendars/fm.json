@@ -1,0 +1,141 @@
+{
+ "country": "Micronesia",
+ "weekend": [
+  "Saturday",
+  "Sunday"
+ ],
+ "earlier_weekends": [],
+ "years": [
+  2025,
+  2026,
+  2027
+ ],
+ "unconfirmed": [],
+ "workdays": [],
+ "holidays": [
+  {
+   "date": "2025-01-01",
+   "name": "New Year's Day"
+  },
+  {
+   "date": "2025-03-31",
+   "name": "Micronesian Culture and Tradition Day"
+  },
+  {
+   "date": "2025-05-09",
+   "name": "Federated States of Micronesia Day (observed)"
+  },
+  {
+   "date": "2025-05-10",
+   "name": "Federated States of Micronesia Day"
+  },
+  {
+   "date": "2025-10-24",
+   "name": "United Nations Day"
+  },
+  {
+   "date": "2025-11-03",
+   "name": "Independence Day"
+  },
+  {
+   "date": "2025-11-11",
+   "name": "FSM Veterans of Foreign Wars Day"
+  },
+  {
+   "date": "2025-11-23",
+   "name": "Presidents Day"
+  },
+  {
+   "date": "2025-11-24",
+   "name": "Presidents Day (observed)"
+  },
+  {
+   "date": "2025-12-25",
+   "name": "Christmas Day"
+  },
+  {
+   "date": "2026-01-01",
+   "name": "New Year's Day"
+  },
+  {
+   "date": "2026-03-31",
+   "name": "Micronesian Culture and Tradition Day"
+  },
+  {
+   "date": "2026-05-10",
+   "name": "Federated States of Micronesia Day"
+  },
+  {
+   "date": "2026-05-11",
+   "name": "Federated States of Micronesia Day (observed)"
+  },
+  {
+   "date": "2026-10-23",
+   "name": "United Nations Day (observed)"
+  },
+  {
+   "date": "2026-10-24",
+   "name": "United Nations Day"
+  },
+  {
+   "date": "2026-11-03",
+   "name": "Independence Day"
+  },
+  {
+   "date": "2026-11-11",
+   "name": "FSM Veterans of Foreign Wars Day"
+  },
+  {
+   "date": "2026-11-23",
+   "name": "Presidents Day"
+  },
+  {
+   "date": "2026-12-25",
+   "name": "Christmas Day"
+  },
+  {
+   "date": "2027-01-01",
+   "name": "New Year's Day"
+  },
+  {
+   "date": "2027-03-31",
+   "name": "Micronesian Culture and Tradition Day"
+  },
+  {
+   "date": "2027-05-10",
+   "name": "Federated States of Micronesia Day"
+  },
+  {
+   "date": "2027-10-24",
+   "name": "United Nations Day"
+  },
+  {
+   "date": "2027-10-25",
+   "name": "United Nations Day (observed)"
+  },
+  {
+   "date": "2027-11-03",
+   "name": "Independence Day"
+  },
+  {
+   "date": "2027-11-11",
+   "name": "FSM Veterans of Foreign Wars Day"
+  },
+  {
+   "date": "2027-11-23",
+   "name": "Presidents Day"
+  },
+  {
+   "date": "2027-12-24",
+   "name": "Christmas Day (observed)"
+  },
+  {
+   "date": "2027-12-25",
+   "name": "Christmas Day"
+  },
+  {
+   "date": "2027-12-31",
+   "name": "New Year's Day (observed)"
+  }
+ ]
+}

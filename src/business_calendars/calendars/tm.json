@@ -1,0 +1,181 @@
+{
+ "country": "Turkmenistan",
+ "weekend": [
+  "Saturday",
+  "Sunday"
+ ],
+ "earlier_weekends": [],
+ "years": [
+  2025,
+  2026,
+  2027
+ ],
+ "unconfirmed": [],
+ "workdays": [],
+ "holidays": [
+  {
+   "date": "2025-01-01",
+   "name": "Täze ýyl"
+  },
+  {
+   "date": "2025-03-08",
+   "name": "Halkara zenanlar güni"
+  },
+  {
+   "date": "2025-03-21",
+   "name": "Milli bahar baýramy"
+  },
+  {
+   "date": "2025-03-22",
+   "name": "Milli bahar baýramy"
+  },
+  {
+   "date": "2025-03-30",
+   "name": "Oraza baýramy"
+  },
+  {
+   "date": "2025-03-31",
+   "name": "Oraza baýramy (dynç güni)"
+  },
+  {
+   "date": "2025-05-18",
+   "name": "Türkmenistanyň Konstitusiýasynyň we Döwlet baýdagynyň güni"
+  },
+  {
+   "date": "2025-05-19",
+   "name": "Türkmenistanyň Konstitusiýasynyň we Döwlet baýdagynyň güni (dynç güni)"
+  },
+  {
+   "date": "2025-06-06",
+   "name": "Gurban baýramy"
+  },
+  {
+   "date": "2025-09-27",
+   "name": "Türkmenistanyň Garaşsyzlyk güni"
+  },
+  {
+   "date": "2025-10-06",
+   "name": "Hatyra güni"
+  },
+  {
+   "date": "2025-12-11",
+   "name": "Iş güni däl"
+  },
+  {
+   "date": "2025-12-12",
+   "name": "Halkara Bitaraplyk güni"
+  },
+  {
+   "date": "2025-12-13",
+   "name": "Iş güni däl"
+  },
+  {
+   "date": "2026-01-01",
+   "name": "Täze ýyl"
+  },
+  {
+   "date": "2026-03-08",
+   "name": "Halkara zenanlar güni"
+  },
+  {
+   "date": "2026-03-09",
+   "name": "Halkara zenanlar güni (dynç güni)"
+  },
+  {
+   "date": "2026-03-20",
+   "name": "Oraza baýramy (çak edilýär)"
+  },
+  {
+   "date": "2026-03-21",
+   "name": "Milli bahar baýramy"
+  },
+  {
+   "date": "2026-03-22",
+   "name": "Milli bahar baýramy"
+  },
+  {
+   "date": "2026-03-23",
+   "name": "Milli bahar baýramy (dynç güni)"
+  },
+  {
+   "date": "2026-05-18",
+   "name": "Türkmenistanyň Konstitusiýasynyň we Döwlet baýdagynyň güni"
+  },
+  {
+   "date": "2026-05-27",
+   "name": "Gurban baýramy (çak edilýär)"
+  },
+  {
+   "date": "2026-09-27",
+   "name": "Türkmenistanyň Garaşsyzlyk güni"
+  },
+  {
+   "date": "2026-09-28",
+   "name": "Iş güni däl"
+  },
+  {
+   "date": "2026-09-29",
+   "name": "Türkmenistanyň Garaşsyzlyk güni (dynç güni)"
+  },
+  {
+   "date": "2026-10-06",
+   "name": "Hatyra güni"
+  },
+  {
+   "date": "2026-12-12",
+   "name": "Halkara Bitaraplyk güni"
+  },
+  {
+   "date": "2027-01-01",
+   "name": "Täze ýyl"
+  },
+  {
+   "date": "2027-03-08",
+   "name": "Halkara zenanlar güni"
+  },
+  {
+   "date": "2027-03-09",
+   "name": "Oraza baýramy (çak edilýär)"
+  },
+  {
+   "date": "2027-03-21",
+   "name": "Milli bahar baýramy"
+  },
+  {
+   "date": "2027-03-22",
+   "name": "Milli bahar baýramy"
+  },
+  {
+   "date": "2027-03-23",
+   "name": "Milli bahar baýramy (dynç güni)"
+  },
+  {
+   "date": "2027-05-16",
+   "name": "Gurban baýramy (çak edilýär)"
+  },
+  {
+   "date": "2027-05-17",
+   "name": "Gurban baýramy (dynç güni, çak edilýär)"
+  },
+  {
+   "date": "2027-05-18",
+   "name": "Türkmenistanyň Konstitusiýasynyň we Döwlet baýdagynyň güni"
+  },
+  {
+   "date": "2027-09-27",
+   "name": "Türkmenistanyň Garaşsyzlyk güni"
+  },
+  {
+   "date": "2027-10-06",
+   "name": "Hatyra güni"
+  },
+  {
+   "date": "2027-12-12",
+   "name": "Halkara Bitaraplyk güni"
+  },
+  {
+   "date": "2027-12-13",
+   "name": "Halkara Bitaraplyk güni (dynç güni)"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "country": "Antarctica",
+ "weekend": [
+  "Saturday",
+  "Sunday"
+ ],
+ "earlier_weekends": [],
+ "years": [
+  2025,
+  2026,
+  2027
+ ],
+ "unconfirmed": [],
+ "workdays": [],
+ "holidays": [
+  {
+   "date": "2025-01-01",
+   "name": "New Year's Day"
+  },
+  {
+   "date": "2025-06-21",
+   "name": "Midwinter Day"
+  },
+  {
+   "date": "2025-12-01",
+   "name": "Antarctica Day"
+  },
+  {
+   "date": "2025-12-25",
+   "name": "Christmas Day"
+  },
+  {
+   "date": "2026-01-01",
+   "name": "New Year's Day"
+  },
+  {
+   "date": "2026-06-21",
+   "name": "Midwinter Day"
+  },
+  {
+   "date": "2026-12-01",
+   "name": "Antarctica Day"
+  },
+  {
+   "date": "2026-12-25",
+   "name": "Christmas Day"
+  },
+  {
+   "date": "2027-01-01",
+   "name": "New Year's Day"
+  },
+  {
+   "date": "2027-06-21",
+   "name": "Midwinter Day"
+  },
+  {
+   "date": "2027-12-01",
+   "name": "Antarctica Day"
+  },
+  {
+   "date": "2027-12-25",
+   "name": "Christmas Day"
+  }
+ ]
+}

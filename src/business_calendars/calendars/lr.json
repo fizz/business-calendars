@@ -1,0 +1,149 @@
+{
+ "country": "Liberia",
+ "weekend": [
+  "Saturday",
+  "Sunday"
+ ],
+ "earlier_weekends": [],
+ "years": [
+  2025,
+  2026,
+  2027
+ ],
+ "unconfirmed": [],
+ "workdays": [],
+ "holidays": [
+  {
+   "date": "2025-01-01",
+   "name": "New Year's Day"
+  },
+  {
+   "date": "2025-02-11",
+   "name": "Armed Forces Day"
+  },
+  {
+   "date": "2025-03-12",
+   "name": "Decoration Day"
+  },
+  {
+   "date": "2025-03-15",
+   "name": "J. J. Roberts Memorial Birthday"
+  },
+  {
+   "date": "2025-04-11",
+   "name": "Fasting and Prayer Day"
+  },
+  {
+   "date": "2025-05-14",
+   "name": "National Unification and Integration Day"
+  },
+  {
+   "date": "2025-07-26",
+   "name": "Independence Day"
+  },
+  {
+   "date": "2025-08-24",
+   "name": "National Flag Day"
+  },
+  {
+   "date": "2025-11-06",
+   "name": "Thanksgiving Day"
+  },
+  {
+   "date": "2025-11-29",
+   "name": "Tubman Administration Goodwill Day"
+  },
+  {
+   "date": "2025-12-25",
+   "name": "Christmas Day"
+  },
+  {
+   "date": "2026-01-01",
+   "name": "New Year's Day"
+  },
+  {
+   "date": "2026-02-11",
+   "name": "Armed Forces Day"
+  },
+  {
+   "date": "2026-03-11",
+   "name": "Decoration Day"
+  },
+  {
+   "date": "2026-03-15",
+   "name": "J. J. Roberts Memorial Birthday"
+  },
+  {
+   "date": "2026-04-10",
+   "name": "Fasting and Prayer Day"
+  },
+  {
+   "date": "2026-05-14",
+   "name": "National Unification and Integration Day"
+  },
+  {
+   "date": "2026-07-26",
+   "name": "Independence Day"
+  },
+  {
+   "date": "2026-08-24",
+   "name": "National Flag Day"
+  },
+  {
+   "date": "2026-11-05",
+   "name": "Thanksgiving Day"
+  },
+  {
+   "date": "2026-11-29",
+   "name": "Tubman Administration Goodwill Day"
+  },
+  {
+   "date": "2026-12-25",
+   "name": "Christmas Day"
+  },
+  {
+   "date": "2027-01-01",
+   "name": "New Year's Day"
+  },
+  {
+   "date": "2027-02-11",
+   "name": "Armed Forces Day"
+  },
+  {
+   "date": "2027-03-10",
+   "name": "Decoration Day"
+  },
+  {
+   "date": "2027-03-15",
+   "name": "J. J. Roberts Memorial Birthday"
+  },
+  {
+   "date": "2027-04-09",
+   "name": "Fasting and Prayer Day"
+  },
+  {
+   "date": "2027-05-14",
+   "name": "National Unification and Integration Day"
+  },
+  {
+   "date": "2027-07-26",
+   "name": "Independence Day"
+  },
+  {
+   "date": "2027-08-24",
+   "name": "National Flag Day"
+  },
+  {
+   "date": "2027-11-04",
+   "name": "Thanksgiving Day"
+  },
+  {
+   "date": "2027-11-29",
+   "name": "Tubman Administration Goodwill Day"
+  },
+  {
+   "date": "2027-12-25",
+   "name": "Christmas Day"
+  }
+ ]
+}

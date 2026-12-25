@@ -1,5 +1,5 @@
 name: Business calendars
-description: Say whether a day is a business day for a list of holiday calendars, so a job can run only on the eve of one
+description: Say whether a day is a business day in any country, with that country's own weekend and holidays
 author: Fizz Orange
 branding:
   icon: calendar
@@ -8,10 +8,14 @@ branding:
 inputs:
   calendars:
     description: >-
-      Holiday calendar files, separated by spaces or new lines. A date in any of them is
-      a holiday. Paths are relative to the workspace; this action's own calendars are
-      under calendars/ in the action, for example "us" or "in" as a short name.
+      Country codes, separated by spaces or new lines, such as "us in". "ps:sun" replaces
+      a country's weekend. A path to your own calendar file works too.
     required: true
+  who:
+    description: >-
+      Needed with more than one calendar. "any": a business day when at least one of them
+      works. "all": a business day only when all of them work.
+    default: ''
   when:
     description: tomorrow (default), today, or YYYY-MM-DD
     default: tomorrow
@@ -27,7 +31,7 @@ outputs:
     description: The day that was checked, YYYY-MM-DD
     value: ${{ steps.check.outputs.date }}
   reason:
-    description: '"business day", the weekday name, or the holiday name'
+    description: '"business day", the weekday name, or the holiday name. With several calendars, it also says whose'
     value: ${{ steps.check.outputs.reason }}
 
 runs:
@@ -45,21 +49,20 @@ runs:
       shell: bash
       env:
         CALENDARS: ${{ inputs.calendars }}
+        WHO: ${{ inputs.who }}
         WHEN: ${{ inputs.when }}
         TZ_NAME: ${{ inputs.tz }}
         ACTION_DIR: ${{ github.action_path }}
         PYTHON: ${{ steps.python.outputs.python-path }}
       run: |
-        FILES=()
-        for C in $CALENDARS; do
-          if [ -f "$C" ]; then FILES+=("$C")
-          elif [ -f "$ACTION_DIR/calendars/$C.json" ]; then FILES+=("$ACTION_DIR/calendars/$C.json")
-          else echo "::error::no calendar file or built-in calendar named $C"; exit 2
-          fi
-        done
+        case "$WHO" in
+          ''|any|all) ;;
+          *) echo "who must be any or all, not $WHO" >&2; exit 2 ;;
+        esac
         set +e
+        # shellcheck disable=SC2086
         OUT=$(PYTHONPATH="$ACTION_DIR/src" "$PYTHON" -m business_calendars.cli \
-          --tz "$TZ_NAME" --when "$WHEN" "${FILES[@]}")
+          --tz "$TZ_NAME" --when "$WHEN" ${WHO:+"--$WHO"} $CALENDARS)
         RC=$?
         set -e
         echo "$OUT"

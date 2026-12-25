@@ -1,0 +1,141 @@
+{
+ "country": "Cuba",
+ "weekend": [
+  "Saturday",
+  "Sunday"
+ ],
+ "earlier_weekends": [],
+ "years": [
+  2025,
+  2026,
+  2027
+ ],
+ "unconfirmed": [],
+ "workdays": [],
+ "holidays": [
+  {
+   "date": "2025-01-01",
+   "name": "Triunfo de la Revolución"
+  },
+  {
+   "date": "2025-01-02",
+   "name": "Día de la Victoria"
+  },
+  {
+   "date": "2025-04-18",
+   "name": "Viernes Santo"
+  },
+  {
+   "date": "2025-05-01",
+   "name": "Día Internacional de los Trabajadores"
+  },
+  {
+   "date": "2025-07-25",
+   "name": "Conmemoración del asalto a Moncada"
+  },
+  {
+   "date": "2025-07-26",
+   "name": "Día de la Rebeldía Nacional"
+  },
+  {
+   "date": "2025-07-27",
+   "name": "Conmemoración del asalto a Moncada"
+  },
+  {
+   "date": "2025-10-10",
+   "name": "Inicio de las Guerras de Independencia"
+  },
+  {
+   "date": "2025-12-25",
+   "name": "Día de Navidad"
+  },
+  {
+   "date": "2025-12-31",
+   "name": "Fiesta de Fin de Año"
+  },
+  {
+   "date": "2026-01-01",
+   "name": "Triunfo de la Revolución"
+  },
+  {
+   "date": "2026-01-02",
+   "name": "Día de la Victoria"
+  },
+  {
+   "date": "2026-04-03",
+   "name": "Viernes Santo"
+  },
+  {
+   "date": "2026-05-01",
+   "name": "Día Internacional de los Trabajadores"
+  },
+  {
+   "date": "2026-07-25",
+   "name": "Conmemoración del asalto a Moncada"
+  },
+  {
+   "date": "2026-07-26",
+   "name": "Día de la Rebeldía Nacional"
+  },
+  {
+   "date": "2026-07-27",
+   "name": "Conmemoración del asalto a Moncada"
+  },
+  {
+   "date": "2026-10-10",
+   "name": "Inicio de las Guerras de Independencia"
+  },
+  {
+   "date": "2026-12-25",
+   "name": "Día de Navidad"
+  },
+  {
+   "date": "2026-12-31",
+   "name": "Fiesta de Fin de Año"
+  },
+  {
+   "date": "2027-01-01",
+   "name": "Triunfo de la Revolución"
+  },
+  {
+   "date": "2027-01-02",
+   "name": "Día de la Victoria"
+  },
+  {
+   "date": "2027-03-26",
+   "name": "Viernes Santo"
+  },
+  {
+   "date": "2027-05-01",
+   "name": "Día Internacional de los Trabajadores"
+  },
+  {
+   "date": "2027-07-25",
+   "name": "Conmemoración del asalto a Moncada"
+  },
+  {
+   "date": "2027-07-26",
+   "name": "Día de la Rebeldía Nacional"
+  },
+  {
+   "date": "2027-07-27",
+   "name": "Conmemoración del asalto a Moncada"
+  },
+  {
+   "date": "2027-10-10",
+   "name": "Inicio de las Guerras de Independencia"
+  },
+  {
+   "date": "2027-10-11",
+   "name": "Inicio de las Guerras de Independencia (observado)"
+  },
+  {
+   "date": "2027-12-25",
+   "name": "Día de Navidad"
+  },
+  {
+   "date": "2027-12-31",
+   "name": "Fiesta de Fin de Año"
+  }
+ ]
+}

@@ -1,8 +1,8 @@
-# Refresh: rebuild the calendars from python-holidays every day. Countries add holidays
-# in the middle of a year (Juneteenth was signed on 2021-06-17 and observed the next
-# day), so a yearly rebuild is too slow. When a calendar changes, commit it, tag the
-# next patch version and publish a release that lists the changed dates. Consumers
-# pin a commit SHA, and Dependabot brings them the bump.
+# Rebuild the calendars from python-holidays every day. Countries add holidays in the
+# middle of a year (Juneteenth was signed on 2021-06-17 and observed the next day), so
+# a yearly rebuild is too slow. When a calendar changes, run the tests and open one
+# pull request that lists the changed dates. A later change updates the same pull
+# request. Its merge starts publish-refresh.yml, which releases the next patch version.
 name: Refresh
 
 on:
@@ -10,59 +10,90 @@ on:
     - cron: '23 6 * * *'
   workflow_dispatch:
 
-permissions:
-  contents: write
+permissions: {}
+
+concurrency: refresh
 
 env:
-  COUNTRIES: US IN
+  CALENDARS: src/business_calendars/calendars
+  BRANCH: refresh/calendars
 
 jobs:
   refresh:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write # push the branch
+      pull-requests: write # open the pull request
+      actions: write # start the tests on it
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          fetch-depth: 0
+          ref: main
+          persist-credentials: true # git push needs it
 
-      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
-          python-version: '3.12'
-
-      - uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+          enable-cache: false
 
       - name: Rebuild the calendars
         id: build
         run: |
-          mkdir -p .old
-          cp calendars/*.json .old/ 2>/dev/null || true
-          # shellcheck disable=SC2086
-          uv run scripts/build.py $COUNTRIES | tee build.log
-          if [ -s build.log ]; then echo "changed=true" >> "$GITHUB_OUTPUT"; fi
+          mkdir -p "$RUNNER_TEMP/old"
+          cp "$CALENDARS"/*.json "$RUNNER_TEMP/old/"
+          uv run scripts/build.py | tee "$RUNNER_TEMP/build.log"
+          if [ -s "$RUNNER_TEMP/build.log" ]; then echo "changed=true" >> "$GITHUB_OUTPUT"; fi
 
-      - name: Commit, tag and release
+      - name: Unit tests
+        if: steps.build.outputs.changed == 'true'
+        run: PYTHONPATH=src uv run --no-project python -m unittest discover -s tests
+
+      - name: Open or update the pull request
         if: steps.build.outputs.changed == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          NOTES=$(for F in calendars/*.json; do
-            C=$(basename "$F" .json)
-            python scripts/compare.py ".old/$C.json" "$F" --label "${C^^}" || true
-          done)
-          LAST=$(git tag --list 'v*' --sort=-v:refname | head -1)
-          if [ -z "$LAST" ]; then
-            NEXT=v0.1.0
-          else
-            IFS=. read -r MAJ MIN PAT <<< "${LAST#v}"
-            NEXT="v$MAJ.$MIN.$((PAT + 1))"
-          fi
+          NEXT=$(uv version --frozen --short --bump patch)
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add calendars/
-          git commit -m "Refresh the calendars" -m "$NOTES"
-          git tag -a "$NEXT" -m "$NEXT"
-          git push origin HEAD:main "$NEXT"
+          git switch -C "$BRANCH"
+          git add "$CALENDARS" pyproject.toml
+          # Stop when a pull request already offered these calendars, even one that was closed.
+          if git fetch --depth 1 origin "$BRANCH" && git diff --cached --quiet FETCH_HEAD; then
+            OFFERED=$(gh pr list --head "$BRANCH" --state all --json headRefOid --jq '.[].headRefOid')
+            if grep -qx "$(git rev-parse FETCH_HEAD)" <<< "$OFFERED"; then
+              echo "A pull request already offered these calendars."
+              exit 0
+            fi
+          fi
 
-          printf 'Calendars changed. Rebuilt from %s.\n\n%s\n\nA date added to the current month changes that month'"'"'s business-day count.\n' \
-            "$(tail -1 build.log | sed 's/.*(\(python-holidays [^,]*\).*/\1/')" "$NOTES" > notes.md
-          gh release create "$NEXT" --title "$NEXT: calendars" --notes-file notes.md
+          {
+            sed -n 's/.*(\(python-holidays [^,]*\).*/Rebuilt from \1./p' "$RUNNER_TEMP/build.log" | tail -1
+            echo
+            for F in "$CALENDARS"/*.json; do
+              C=$(basename "$F" .json)
+              uv run --no-project scripts/compare.py "$RUNNER_TEMP/old/$C.json" "$F" --label "${C^^}" || true
+            done
+            echo
+            echo "A date added to the current month changes that month's business-day count."
+          } > "$RUNNER_TEMP/notes.md"
+          {
+            echo "The merge publishes v$NEXT to PyPI."
+            echo
+            cat "$RUNNER_TEMP/notes.md"
+          } > "$RUNNER_TEMP/all.md"
+          head -c 60000 "$RUNNER_TEMP/all.md" > "$RUNNER_TEMP/body.md" # GitHub allows 65536
+
+          git commit -m "Refresh the calendars"
+          git push --force origin "$BRANCH"
+
+          TITLE="Publish v$NEXT: calendars changed"
+          NUMBER=$(gh pr list --head "$BRANCH" --base main --state open --json number --jq '.[0].number // empty')
+          if [ -n "$NUMBER" ]; then
+            gh pr edit "$NUMBER" --title "$TITLE" --body-file "$RUNNER_TEMP/body.md"
+          else
+            gh pr create --head "$BRANCH" --base main --title "$TITLE" --body-file "$RUNNER_TEMP/body.md"
+          fi
+          # A push made with GITHUB_TOKEN starts no other workflow, so start the tests.
+          gh workflow run test.yml --ref "$BRANCH"

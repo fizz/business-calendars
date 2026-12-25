@@ -1,0 +1,189 @@
+{
+ "country": "Côte d'Ivoire",
+ "weekend": [
+  "Saturday",
+  "Sunday"
+ ],
+ "earlier_weekends": [],
+ "years": [
+  2025,
+  2026,
+  2027
+ ],
+ "unconfirmed": [],
+ "workdays": [],
+ "holidays": [
+  {
+   "date": "2025-01-01",
+   "name": "1er janvier"
+  },
+  {
+   "date": "2025-03-27",
+   "name": "Lendemain de la Nuit du Destin"
+  },
+  {
+   "date": "2025-03-30",
+   "name": "Fête de fin du Ramadan"
+  },
+  {
+   "date": "2025-03-31",
+   "name": "Lendemain de la Fête de fin du Ramadan"
+  },
+  {
+   "date": "2025-04-21",
+   "name": "Lundi de Pâques"
+  },
+  {
+   "date": "2025-05-01",
+   "name": "Fête du travail"
+  },
+  {
+   "date": "2025-05-29",
+   "name": "Jour de l'Ascension"
+  },
+  {
+   "date": "2025-06-06",
+   "name": "Fête de la Tabaski"
+  },
+  {
+   "date": "2025-06-09",
+   "name": "Lundi de Pentecôte"
+  },
+  {
+   "date": "2025-08-07",
+   "name": "Fête Nationale"
+  },
+  {
+   "date": "2025-08-15",
+   "name": "Fête de l'Assomption"
+  },
+  {
+   "date": "2025-09-04",
+   "name": "Lendemain de l'Anniversaire de la Naissance du Prophète Mahomet"
+  },
+  {
+   "date": "2025-11-01",
+   "name": "Fête de la Toussaint"
+  },
+  {
+   "date": "2025-11-15",
+   "name": "Journée Nationale de la Paix"
+  },
+  {
+   "date": "2025-12-25",
+   "name": "Fête de Noël"
+  },
+  {
+   "date": "2026-01-01",
+   "name": "1er janvier"
+  },
+  {
+   "date": "2026-03-16",
+   "name": "Lendemain de la Nuit du Destin"
+  },
+  {
+   "date": "2026-03-20",
+   "name": "Fête de fin du Ramadan"
+  },
+  {
+   "date": "2026-04-06",
+   "name": "Lundi de Pâques"
+  },
+  {
+   "date": "2026-05-01",
+   "name": "Fête du travail"
+  },
+  {
+   "date": "2026-05-14",
+   "name": "Jour de l'Ascension"
+  },
+  {
+   "date": "2026-05-25",
+   "name": "Lundi de Pentecôte"
+  },
+  {
+   "date": "2026-05-27",
+   "name": "Fête de la Tabaski"
+  },
+  {
+   "date": "2026-08-07",
+   "name": "Fête Nationale"
+  },
+  {
+   "date": "2026-08-15",
+   "name": "Fête de l'Assomption"
+  },
+  {
+   "date": "2026-08-25",
+   "name": "Lendemain de l'Anniversaire de la Naissance du Prophète Mahomet"
+  },
+  {
+   "date": "2026-11-01",
+   "name": "Fête de la Toussaint"
+  },
+  {
+   "date": "2026-11-15",
+   "name": "Journée Nationale de la Paix"
+  },
+  {
+   "date": "2026-12-25",
+   "name": "Fête de Noël"
+  },
+  {
+   "date": "2027-01-01",
+   "name": "1er janvier"
+  },
+  {
+   "date": "2027-03-06",
+   "name": "Lendemain de la Nuit du Destin"
+  },
+  {
+   "date": "2027-03-09",
+   "name": "Fête de fin du Ramadan"
+  },
+  {
+   "date": "2027-03-29",
+   "name": "Lundi de Pâques"
+  },
+  {
+   "date": "2027-05-01",
+   "name": "Fête du travail"
+  },
+  {
+   "date": "2027-05-06",
+   "name": "Jour de l'Ascension"
+  },
+  {
+   "date": "2027-05-16",
+   "name": "Fête de la Tabaski"
+  },
+  {
+   "date": "2027-05-17",
+   "name": "Lendemain de la Fête de la Tabaski; Lundi de Pentecôte"
+  },
+  {
+   "date": "2027-08-07",
+   "name": "Fête Nationale"
+  },
+  {
+   "date": "2027-08-14",
+   "name": "Lendemain de l'Anniversaire de la Naissance du Prophète Mahomet"
+  },
+  {
+   "date": "2027-08-15",
+   "name": "Fête de l'Assomption"
+  },
+  {
+   "date": "2027-11-01",
+   "name": "Fête de la Toussaint"
+  },
+  {
+   "date": "2027-11-15",
+   "name": "Journée Nationale de la Paix"
+  },
+  {
+   "date": "2027-12-25",
+   "name": "Fête de Noël"
+  }
+ ]
+}

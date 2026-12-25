@@ -1,0 +1,221 @@
+{
+ "country": "Guyana",
+ "weekend": [
+  "Saturday",
+  "Sunday"
+ ],
+ "earlier_weekends": [],
+ "years": [
+  2025,
+  2026,
+  2027
+ ],
+ "unconfirmed": [],
+ "workdays": [],
+ "holidays": [
+  {
+   "date": "2025-01-01",
+   "name": "New Year's Day"
+  },
+  {
+   "date": "2025-02-23",
+   "name": "Republic Day"
+  },
+  {
+   "date": "2025-03-14",
+   "name": "Phagwah"
+  },
+  {
+   "date": "2025-04-18",
+   "name": "Good Friday"
+  },
+  {
+   "date": "2025-04-21",
+   "name": "Easter Monday"
+  },
+  {
+   "date": "2025-05-01",
+   "name": "Labour Day"
+  },
+  {
+   "date": "2025-05-05",
+   "name": "Arrival Day"
+  },
+  {
+   "date": "2025-05-26",
+   "name": "Independence Day"
+  },
+  {
+   "date": "2025-06-07",
+   "name": "Eid-Ul-Azha"
+  },
+  {
+   "date": "2025-07-07",
+   "name": "CARICOM Day"
+  },
+  {
+   "date": "2025-08-01",
+   "name": "Emancipation Day"
+  },
+  {
+   "date": "2025-09-05",
+   "name": "Youman Nabi"
+  },
+  {
+   "date": "2025-10-20",
+   "name": "Deepavali"
+  },
+  {
+   "date": "2025-12-25",
+   "name": "Christmas Day"
+  },
+  {
+   "date": "2025-12-26",
+   "name": "Day After Christmas"
+  },
+  {
+   "date": "2026-01-01",
+   "name": "New Year's Day"
+  },
+  {
+   "date": "2026-02-23",
+   "name": "Republic Day"
+  },
+  {
+   "date": "2026-03-03",
+   "name": "Phagwah"
+  },
+  {
+   "date": "2026-04-03",
+   "name": "Good Friday"
+  },
+  {
+   "date": "2026-04-06",
+   "name": "Easter Monday"
+  },
+  {
+   "date": "2026-05-01",
+   "name": "Labour Day"
+  },
+  {
+   "date": "2026-05-05",
+   "name": "Arrival Day"
+  },
+  {
+   "date": "2026-05-26",
+   "name": "Independence Day"
+  },
+  {
+   "date": "2026-05-28",
+   "name": "Eid-Ul-Azha (estimated)"
+  },
+  {
+   "date": "2026-07-06",
+   "name": "CARICOM Day"
+  },
+  {
+   "date": "2026-08-01",
+   "name": "Emancipation Day"
+  },
+  {
+   "date": "2026-08-26",
+   "name": "Youman Nabi (estimated)"
+  },
+  {
+   "date": "2026-11-08",
+   "name": "Deepavali"
+  },
+  {
+   "date": "2026-11-09",
+   "name": "Deepavali (observed)"
+  },
+  {
+   "date": "2026-12-25",
+   "name": "Christmas Day"
+  },
+  {
+   "date": "2026-12-26",
+   "name": "Day After Christmas"
+  },
+  {
+   "date": "2026-12-28",
+   "name": "Day After Christmas (observed)"
+  },
+  {
+   "date": "2027-01-01",
+   "name": "New Year's Day"
+  },
+  {
+   "date": "2027-02-23",
+   "name": "Republic Day"
+  },
+  {
+   "date": "2027-03-22",
+   "name": "Phagwah"
+  },
+  {
+   "date": "2027-03-26",
+   "name": "Good Friday"
+  },
+  {
+   "date": "2027-03-29",
+   "name": "Easter Monday"
+  },
+  {
+   "date": "2027-05-01",
+   "name": "Labour Day"
+  },
+  {
+   "date": "2027-05-05",
+   "name": "Arrival Day"
+  },
+  {
+   "date": "2027-05-17",
+   "name": "Eid-Ul-Azha (estimated)"
+  },
+  {
+   "date": "2027-05-26",
+   "name": "Independence Day"
+  },
+  {
+   "date": "2027-07-05",
+   "name": "CARICOM Day"
+  },
+  {
+   "date": "2027-08-01",
+   "name": "Emancipation Day"
+  },
+  {
+   "date": "2027-08-02",
+   "name": "Emancipation Day (observed)"
+  },
+  {
+   "date": "2027-08-15",
+   "name": "Youman Nabi (estimated)"
+  },
+  {
+   "date": "2027-08-16",
+   "name": "Youman Nabi (observed, estimated)"
+  },
+  {
+   "date": "2027-10-29",
+   "name": "Deepavali"
+  },
+  {
+   "date": "2027-12-25",
+   "name": "Christmas Day"
+  },
+  {
+   "date": "2027-12-26",
+   "name": "Day After Christmas"
+  },
+  {
+   "date": "2027-12-27",
+   "name": "Christmas Day (observed)"
+  },
+  {
+   "date": "2027-12-28",
+   "name": "Day After Christmas (observed)"
+  }
+ ]
+}

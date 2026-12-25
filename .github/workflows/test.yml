@@ -4,6 +4,7 @@ on:
   pull_request:
   push:
     branches: [main]
+  workflow_dispatch: # refresh.yml starts this on its pull request
 
 permissions:
   contents: read
@@ -13,6 +14,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
 
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
@@ -20,6 +23,13 @@ jobs:
 
       - name: Unit tests
         run: PYTHONPATH=src python -m unittest discover -s tests -v
+
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          enable-cache: false
+
+      - name: The builder, against the newest python-holidays
+        run: PYTHONPATH=src uv run --no-project --with holidays python -m unittest tests.test_build -v
 
       - name: The action answers for a fixed day
         id: day
@@ -35,3 +45,46 @@ jobs:
         run: |
           test "$BUSINESS" = false
           test "$REASON" = "Veterans Day"
+
+      - name: The action answers for two countries and a shop
+        id: friday
+        uses: ./
+        with:
+          calendars: us eg ps:sun
+          who: all
+          when: '2026-11-06'
+
+      - name: Check who is off on Friday
+        env:
+          REASON: ${{ steps.friday.outputs.reason }}
+        run: |
+          test "$REASON" = "eg: Friday"
+
+      - name: The action says who works on Thanksgiving
+        id: thanksgiving
+        uses: ./
+        with:
+          calendars: us in
+          who: any
+          when: '2026-11-26'
+
+      - name: Check that India works on Thanksgiving
+        env:
+          BUSINESS: ${{ steps.thanksgiving.outputs.business }}
+          REASON: ${{ steps.thanksgiving.outputs.reason }}
+        run: |
+          test "$BUSINESS" = true
+          test "$REASON" = "business day (in)"
+
+      - name: Two countries without any or all
+        id: unclear
+        continue-on-error: true
+        uses: ./
+        with:
+          calendars: us in
+          when: '2026-11-26'
+
+      - name: Check that it refused to guess
+        env:
+          OUTCOME: ${{ steps.unclear.outcome }}
+        run: test "$OUTCOME" = failure

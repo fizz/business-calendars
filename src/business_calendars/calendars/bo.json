@@ -1,0 +1,165 @@
+{
+ "country": "Bolivia",
+ "weekend": [
+  "Saturday",
+  "Sunday"
+ ],
+ "earlier_weekends": [],
+ "years": [
+  2025,
+  2026,
+  2027
+ ],
+ "unconfirmed": [],
+ "workdays": [],
+ "holidays": [
+  {
+   "date": "2025-01-01",
+   "name": "Año Nuevo"
+  },
+  {
+   "date": "2025-01-22",
+   "name": "Día de la Creación del Estado Plurinacional de Bolivia"
+  },
+  {
+   "date": "2025-03-03",
+   "name": "Carnaval"
+  },
+  {
+   "date": "2025-03-04",
+   "name": "Carnaval"
+  },
+  {
+   "date": "2025-04-18",
+   "name": "Viernes Santo"
+  },
+  {
+   "date": "2025-05-01",
+   "name": "Día del Trabajo"
+  },
+  {
+   "date": "2025-06-19",
+   "name": "Corpus Christi"
+  },
+  {
+   "date": "2025-06-21",
+   "name": "Año Nuevo Aymara Amazónico"
+  },
+  {
+   "date": "2025-08-06",
+   "name": "Día de la Independencia de Bolivia"
+  },
+  {
+   "date": "2025-10-17",
+   "name": "Día de la Dignidad Nacional"
+  },
+  {
+   "date": "2025-11-02",
+   "name": "Día de Todos los Difuntos"
+  },
+  {
+   "date": "2025-12-25",
+   "name": "Navidad"
+  },
+  {
+   "date": "2026-01-01",
+   "name": "Año Nuevo"
+  },
+  {
+   "date": "2026-01-22",
+   "name": "Día de la Creación del Estado Plurinacional de Bolivia"
+  },
+  {
+   "date": "2026-02-16",
+   "name": "Carnaval"
+  },
+  {
+   "date": "2026-02-17",
+   "name": "Carnaval"
+  },
+  {
+   "date": "2026-04-03",
+   "name": "Viernes Santo"
+  },
+  {
+   "date": "2026-05-01",
+   "name": "Día del Trabajo"
+  },
+  {
+   "date": "2026-06-04",
+   "name": "Corpus Christi"
+  },
+  {
+   "date": "2026-06-21",
+   "name": "Año Nuevo Aymara Amazónico"
+  },
+  {
+   "date": "2026-06-22",
+   "name": "Año Nuevo Aymara Amazónico (observado)"
+  },
+  {
+   "date": "2026-08-06",
+   "name": "Día de la Independencia de Bolivia"
+  },
+  {
+   "date": "2026-10-17",
+   "name": "Día de la Dignidad Nacional"
+  },
+  {
+   "date": "2026-11-02",
+   "name": "Día de Todos los Difuntos"
+  },
+  {
+   "date": "2026-12-25",
+   "name": "Navidad"
+  },
+  {
+   "date": "2027-01-01",
+   "name": "Año Nuevo"
+  },
+  {
+   "date": "2027-01-22",
+   "name": "Día de la Creación del Estado Plurinacional de Bolivia"
+  },
+  {
+   "date": "2027-02-08",
+   "name": "Carnaval"
+  },
+  {
+   "date": "2027-02-09",
+   "name": "Carnaval"
+  },
+  {
+   "date": "2027-03-26",
+   "name": "Viernes Santo"
+  },
+  {
+   "date": "2027-05-01",
+   "name": "Día del Trabajo"
+  },
+  {
+   "date": "2027-05-27",
+   "name": "Corpus Christi"
+  },
+  {
+   "date": "2027-06-21",
+   "name": "Año Nuevo Aymara Amazónico"
+  },
+  {
+   "date": "2027-08-06",
+   "name": "Día de la Independencia de Bolivia"
+  },
+  {
+   "date": "2027-10-17",
+   "name": "Día de la Dignidad Nacional"
+  },
+  {
+   "date": "2027-11-02",
+   "name": "Día de Todos los Difuntos"
+  },
+  {
+   "date": "2027-12-25",
+   "name": "Navidad"
+  }
+ ]
+}

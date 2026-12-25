@@ -1,0 +1,196 @@
+{
+ "country": "Uzbekistan",
+ "weekend": [
+  "Saturday",
+  "Sunday"
+ ],
+ "earlier_weekends": [],
+ "years": [
+  2025,
+  2026,
+  2027
+ ],
+ "unconfirmed": [
+  2027
+ ],
+ "workdays": [
+  {
+   "date": "2025-01-04",
+   "name": "make-up workday"
+  },
+  {
+   "date": "2026-12-12",
+   "name": "make-up workday"
+  }
+ ],
+ "holidays": [
+  {
+   "date": "2025-01-01",
+   "name": "Yangi yil"
+  },
+  {
+   "date": "2025-01-02",
+   "name": "Dam olish kuni (04/01 2025 dan koʻchirilgan)"
+  },
+  {
+   "date": "2025-03-08",
+   "name": "Xotin-qizlar kuni"
+  },
+  {
+   "date": "2025-03-10",
+   "name": "Xotin-qizlar kuni (koʻchirilgan)"
+  },
+  {
+   "date": "2025-03-21",
+   "name": "Navroʻz bayrami"
+  },
+  {
+   "date": "2025-03-30",
+   "name": "Roʻza hayit"
+  },
+  {
+   "date": "2025-03-31",
+   "name": "Roʻza hayit (koʻchirilgan)"
+  },
+  {
+   "date": "2025-05-09",
+   "name": "Xotira va qadrlash kuni"
+  },
+  {
+   "date": "2025-06-06",
+   "name": "Qurbon hayit"
+  },
+  {
+   "date": "2025-09-01",
+   "name": "Mustaqillik kuni"
+  },
+  {
+   "date": "2025-10-01",
+   "name": "Oʻqituvchi va murabbiylar kuni"
+  },
+  {
+   "date": "2025-12-08",
+   "name": "Oʻzbekiston Respublikasi Konstitutsiyasi kuni"
+  },
+  {
+   "date": "2025-12-31",
+   "name": "Prezidentining farmoni bilan qoʻshimcha dam olish kuni"
+  },
+  {
+   "date": "2026-01-01",
+   "name": "Yangi yil"
+  },
+  {
+   "date": "2026-01-02",
+   "name": "Prezidentining farmoni bilan qoʻshimcha dam olish kuni"
+  },
+  {
+   "date": "2026-03-08",
+   "name": "Xotin-qizlar kuni"
+  },
+  {
+   "date": "2026-03-09",
+   "name": "Xotin-qizlar kuni (koʻchirilgan)"
+  },
+  {
+   "date": "2026-03-20",
+   "name": "Roʻza hayit"
+  },
+  {
+   "date": "2026-03-21",
+   "name": "Navroʻz bayrami"
+  },
+  {
+   "date": "2026-03-23",
+   "name": "Navroʻz bayrami (koʻchirilgan)"
+  },
+  {
+   "date": "2026-05-09",
+   "name": "Xotira va qadrlash kuni"
+  },
+  {
+   "date": "2026-05-11",
+   "name": "Xotira va qadrlash kuni (koʻchirilgan)"
+  },
+  {
+   "date": "2026-05-27",
+   "name": "Qurbon hayit"
+  },
+  {
+   "date": "2026-05-28",
+   "name": "Prezidentining farmoni bilan qoʻshimcha dam olish kuni"
+  },
+  {
+   "date": "2026-05-29",
+   "name": "Prezidentining farmoni bilan qoʻshimcha dam olish kuni"
+  },
+  {
+   "date": "2026-08-31",
+   "name": "Prezidentining farmoni bilan qoʻshimcha dam olish kuni"
+  },
+  {
+   "date": "2026-09-01",
+   "name": "Mustaqillik kuni"
+  },
+  {
+   "date": "2026-10-01",
+   "name": "Oʻqituvchi va murabbiylar kuni"
+  },
+  {
+   "date": "2026-12-08",
+   "name": "Oʻzbekiston Respublikasi Konstitutsiyasi kuni"
+  },
+  {
+   "date": "2026-12-31",
+   "name": "Dam olish kuni (12/12 2026 dan koʻchirilgan)"
+  },
+  {
+   "date": "2027-01-01",
+   "name": "Yangi yil"
+  },
+  {
+   "date": "2027-03-08",
+   "name": "Xotin-qizlar kuni"
+  },
+  {
+   "date": "2027-03-09",
+   "name": "Roʻza hayit (taxminiy)"
+  },
+  {
+   "date": "2027-03-21",
+   "name": "Navroʻz bayrami"
+  },
+  {
+   "date": "2027-03-22",
+   "name": "Navroʻz bayrami (koʻchirilgan)"
+  },
+  {
+   "date": "2027-05-09",
+   "name": "Xotira va qadrlash kuni"
+  },
+  {
+   "date": "2027-05-10",
+   "name": "Xotira va qadrlash kuni (koʻchirilgan)"
+  },
+  {
+   "date": "2027-05-16",
+   "name": "Qurbon hayit (taxminiy)"
+  },
+  {
+   "date": "2027-05-17",
+   "name": "Qurbon hayit (koʻchirilgan, taxminiy)"
+  },
+  {
+   "date": "2027-09-01",
+   "name": "Mustaqillik kuni"
+  },
+  {
+   "date": "2027-10-01",
+   "name": "Oʻqituvchi va murabbiylar kuni"
+  },
+  {
+   "date": "2027-12-08",
+   "name": "Oʻzbekiston Respublikasi Konstitutsiyasi kuni"
+  }
+ ]
+}

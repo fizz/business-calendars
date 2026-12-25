@@ -1,0 +1,43 @@
+# When the Refresh pull request merges, release the version it names. Every other
+# version is released by hand, with gh release create.
+name: Publish refresh
+
+on:
+  pull_request:
+    types: [closed]
+    branches: [main]
+
+permissions: {}
+
+jobs:
+  release:
+    if: >-
+      github.event.pull_request.merged
+      && github.event.pull_request.head.ref == 'refresh/calendars'
+      && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write # make the tag and the release
+      actions: write # start release.yml
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.pull_request.merge_commit_sha }}
+          persist-credentials: false
+
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          enable-cache: false
+
+      - name: Release the version
+        env:
+          GH_TOKEN: ${{ github.token }}
+          COMMIT: ${{ github.event.pull_request.merge_commit_sha }}
+          BODY: ${{ github.event.pull_request.body }}
+        run: |
+          TAG="v$(uv version --short)"
+          printf '%s\n' "$BODY" | tail -n +3 > "$RUNNER_TEMP/notes.md" # without the line about the merge
+          gh release create "$TAG" --target "$COMMIT" --title "$TAG: calendars" --notes-file "$RUNNER_TEMP/notes.md"
+          # A release made with GITHUB_TOKEN starts no other workflow, so start this one.
+          gh workflow run release.yml --ref "$TAG"

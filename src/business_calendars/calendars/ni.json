@@ -1,0 +1,137 @@
+{
+ "country": "Nicaragua",
+ "weekend": [
+  "Saturday",
+  "Sunday"
+ ],
+ "earlier_weekends": [],
+ "years": [
+  2025,
+  2026,
+  2027
+ ],
+ "unconfirmed": [],
+ "workdays": [],
+ "holidays": [
+  {
+   "date": "2025-01-01",
+   "name": "Año Nuevo"
+  },
+  {
+   "date": "2025-04-17",
+   "name": "Jueves Santo"
+  },
+  {
+   "date": "2025-04-18",
+   "name": "Viernes Santo"
+  },
+  {
+   "date": "2025-05-01",
+   "name": "Día del Trabajo"
+  },
+  {
+   "date": "2025-05-30",
+   "name": "Día de la Madre"
+  },
+  {
+   "date": "2025-07-19",
+   "name": "Día de la Revolución"
+  },
+  {
+   "date": "2025-09-14",
+   "name": "Batalla de San Jacinto"
+  },
+  {
+   "date": "2025-09-15",
+   "name": "Día de la Independencia"
+  },
+  {
+   "date": "2025-12-08",
+   "name": "Concepción de María"
+  },
+  {
+   "date": "2025-12-25",
+   "name": "Navidad"
+  },
+  {
+   "date": "2026-01-01",
+   "name": "Año Nuevo"
+  },
+  {
+   "date": "2026-04-02",
+   "name": "Jueves Santo"
+  },
+  {
+   "date": "2026-04-03",
+   "name": "Viernes Santo"
+  },
+  {
+   "date": "2026-05-01",
+   "name": "Día del Trabajo"
+  },
+  {
+   "date": "2026-05-30",
+   "name": "Día de la Madre"
+  },
+  {
+   "date": "2026-07-19",
+   "name": "Día de la Revolución"
+  },
+  {
+   "date": "2026-09-14",
+   "name": "Batalla de San Jacinto"
+  },
+  {
+   "date": "2026-09-15",
+   "name": "Día de la Independencia"
+  },
+  {
+   "date": "2026-12-08",
+   "name": "Concepción de María"
+  },
+  {
+   "date": "2026-12-25",
+   "name": "Navidad"
+  },
+  {
+   "date": "2027-01-01",
+   "name": "Año Nuevo"
+  },
+  {
+   "date": "2027-03-25",
+   "name": "Jueves Santo"
+  },
+  {
+   "date": "2027-03-26",
+   "name": "Viernes Santo"
+  },
+  {
+   "date": "2027-05-01",
+   "name": "Día del Trabajo"
+  },
+  {
+   "date": "2027-05-30",
+   "name": "Día de la Madre"
+  },
+  {
+   "date": "2027-07-19",
+   "name": "Día de la Revolución"
+  },
+  {
+   "date": "2027-09-14",
+   "name": "Batalla de San Jacinto"
+  },
+  {
+   "date": "2027-09-15",
+   "name": "Día de la Independencia"
+  },
+  {
+   "date": "2027-12-08",
+   "name": "Concepción de María"
+  },
+  {
+   "date": "2027-12-25",
+   "name": "Navidad"
+  }
+ ]
+}
