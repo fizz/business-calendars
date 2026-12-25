@@ -2,8 +2,11 @@
 
 import calendar as _cal
 import datetime as dt
+import difflib
+import functools
 import json
 import re
+import unicodedata
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -22,6 +25,12 @@ class Calendar:
     years: frozenset = frozenset()  # empty when the file does not say
     earlier_weekends: tuple = ()  # (last date, weekday numbers), oldest first
     unconfirmed: frozenset = frozenset()  # years whose make-up workdays are not known yet
+    country: str = ""  # empty when your own file does not say
+
+    @property
+    def label(self):
+        """The code with its country, so that "ag" can't pass for Algeria."""
+        return f"{self.name} ({self.country})" if self.country else self.name
 
     def weekend_on(self, day):
         """The weekday numbers of the weekend that applied on day."""
@@ -41,6 +50,43 @@ class Calendar:
 def countries():
     """The code of every built-in calendar."""
     return sorted(page.stem for page in BUILT_IN.glob("*.json"))
+
+
+def _letters(words):
+    """Only the letters, without accents or case: "Côte d'Ivoire" is "cotedivoire"."""
+    return "".join(letter for letter in unicodedata.normalize("NFKD", words).casefold() if letter.isalpha())
+
+
+@functools.cache
+def _country_names():
+    """The name of every built-in calendar, by code, in the order of the names."""
+    names = {code: json.loads((BUILT_IN / f"{code}.json").read_text(encoding="utf-8"))["country"] for code in countries()}
+    return dict(sorted(names.items(), key=lambda pair: _letters(pair[1])))
+
+
+def _suggestions(typed):
+    """Codes of the countries that typed can mean: by initials, by the start of a word, or misspelled."""
+    typed, names = _letters(typed), _country_names()
+    if not typed:
+        return []
+    words = {code: [_letters(word) for word in re.split(r"[\s,]+", name)] for code, name in names.items()}
+    initials = [code for code, parts in words.items()
+                if len(parts) > 1 and typed == "".join(part[0] for part in parts if part not in ("and", "of", "the"))]
+    starts = [code for code, name in names.items()
+              if _letters(name).startswith(typed) or any(part.startswith(typed) for part in words[code])]
+    if found := list(dict.fromkeys(initials + starts)):
+        return found if len(found) <= 6 else []
+    close = difflib.get_close_matches(typed, [_letters(name) for name in names.values()], n=3, cutoff=0.8)
+    return [code for code, name in names.items() if _letters(name) in close]
+
+
+def _unknown(places):
+    lines = []
+    for place in places:
+        found = [f"{code} ({_country_names()[code]})" for code in _suggestions(place)]
+        guess = f": did you mean {' or '.join(filter(None, [', '.join(found[:-1]), found[-1]]))}?" if found else ""
+        lines.append(f"no country or calendar file named {place!r}{guess}")
+    return "\n".join([*lines, "run business-calendars --list for every country and its code"])
 
 
 def _weekend(names):
@@ -63,15 +109,20 @@ def _name(entry, unnamed):
     return f"{name} ({own})" if own else name
 
 
-def _load_one(spec):
+def _find(spec):
+    """(place, its days off, its file) for "ps", "palestine:sun" or "office.json". The file is None when there is none."""
     place, days_off = str(spec), ""
     if own_week := re.fullmatch(r"(.+):([A-Za-z,]+)", place):
         place, days_off = own_week.groups()
-    page = BUILT_IN / f"{place.lower()}.json"
-    if not (place.isalpha() and page.exists()):
-        page = Path(place)
-        if not page.is_file():
-            raise ValueError(f"no country code or calendar file named {place!r}: business-calendars --list prints the codes")
+    if place.isalpha() and (page := BUILT_IN / f"{place.lower()}.json").exists():
+        return place, days_off, page
+    if Path(place).is_file():
+        return place, days_off, Path(place)
+    code = next((code for code, name in _country_names().items() if _letters(name) == _letters(place)), None)
+    return place, days_off, code and BUILT_IN / f"{code}.json"
+
+
+def _load_one(place, days_off, page):
     content = json.loads(page.read_text(encoding="utf-8"))
     if isinstance(content, list):
         content = {"holidays": content}
@@ -87,14 +138,32 @@ def _load_one(spec):
         years=frozenset(content.get("years", [])),
         earlier_weekends=tuple(sorted((dt.date.fromisoformat(one["until"]), _weekend(one["days"])) for one in earlier)),
         unconfirmed=frozenset(content.get("unconfirmed", [])),
+        country=content.get("country", ""),
     )
 
 
 def load(*specs):
-    """One Calendar for each country code or file. "ps:sun" replaces the weekend of "ps"."""
+    """One Calendar for each country code, country name or file. "ps:sun" replaces the weekend of "ps"."""
     if not specs:
         raise ValueError("name at least one country or calendar file")
-    return [_load_one(spec) for spec in specs]
+    found = [_find(spec) for spec in specs]
+    if unknown := [place for place, _, page in found if page is None]:
+        raise ValueError(_unknown(dict.fromkeys(unknown)))
+    return [_load_one(*one) for one in found]
+
+
+def answers(day, calendars, who=None):
+    """Like is_business_day, with a list: one reason for each country that decides the answer."""
+    if not calendars:
+        raise ValueError("name at least one country or calendar file")
+    if who not in ("any", "all") and (who or len(calendars) > 1):
+        raise ValueError("with several calendars, say any or all: does one of them at work make it a business day, or must all of them work?")
+    found = [(one.label, one.day_off(day)) for one in calendars]
+    off = [f"{label}: {reason}" for label, reason in found if reason]
+    works = [f"{label}: business day" for label, reason in found if not reason]
+    if not off or (works and who == "any"):
+        return True, works
+    return False, off
 
 
 def is_business_day(day, calendars, who=None):
@@ -104,20 +173,8 @@ def is_business_day(day, calendars, who=None):
     count, or "any" when one of them is enough. There is no default: "all" shuts
     things down while somebody works, and "any" books a meeting on a holiday.
     """
-    if not calendars:
-        raise ValueError("name at least one country or calendar file")
-    if who not in ("any", "all") and (who or len(calendars) > 1):
-        raise ValueError("with several calendars, say any or all: does one of them at work make it a business day, or must all of them work?")
-    off = [(one.name, one.day_off(day)) for one in calendars]
-    works = [name for name, reason in off if not reason]
-    off = [(name, reason) for name, reason in off if reason]
-    if not off:
-        return True, "business day"
-    if works and who == "any":
-        return True, f"business day ({', '.join(works)})"
-    if len(calendars) == 1:
-        return False, off[0][1]
-    return False, "; ".join(f"{name}: {reason}" for name, reason in off)
+    works, reasons = answers(day, calendars, who)
+    return works, "; ".join(reasons)
 
 
 def next_business_day(day, calendars, who=None):

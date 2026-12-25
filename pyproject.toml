@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "business-calendars"
-version = "1.0.1"
+version = "1.1.0"
 description = "Business days for every country, each with its own weekend, holidays and make-up workdays."
 readme = "README.md"
 requires-python = ">=3.11"

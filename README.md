@@ -6,9 +6,9 @@ Is tomorrow a business day? In Cairo, a Friday isn't, and a Sunday is. Most code
 
 ```console
 $ uvx business-calendars --when 2026-11-06 eg
-2026-11-06 weekend (Friday)
+2026-11-06 eg (Egypt): weekend (Friday)
 $ uvx business-calendars --when 2026-11-08 eg
-2026-11-08 business day
+2026-11-08 eg (Egypt): business day
 ```
 
 Exit code 0 is a business day, 1 is any other day, and 2 is bad input, so a script can use it:
@@ -23,12 +23,34 @@ Is anyone at work, or is everyone? On Thanksgiving, a team in the US and India g
 
 ```console
 $ uvx business-calendars --when 2026-11-26 --any us in
-2026-11-26 business day (in)
+2026-11-26 in (India): business day
 $ uvx business-calendars --when 2026-11-26 --all us in
-2026-11-26 us: Thanksgiving Day
+2026-11-26 us (United States): Thanksgiving Day
 ```
 
-Use `--any` before you shut something down, and `--all` before you book a meeting. With more than one country you must pick one. A wrong guess turns off a server that somebody in India is using.
+`--any` lists who works, and `--all` lists who is off. Use `--any` before you shut something down, and `--all` before you book a meeting. With more than one country you must pick one. A wrong guess turns off a server that somebody in India is using.
+
+## Codes and names
+
+The codes are ISO 3166-1, and some of them surprise you: `ag` is not Algeria, and `mo` is not Morocco. A name works too. For two words, write a hyphen between them:
+
+```console
+$ uvx business-calendars --when 2026-05-27 --all algeria saudi-arabia ae
+2026-05-27 dz (Algeria): Eid al-Adha (estimated) (عيد الأضحى (تقديري))
+2026-05-27 sa (Saudi Arabia): Eid al-Adha Holiday (عطلة عيد الأضحى)
+2026-05-27 ae (United Arab Emirates): Eid al-Adha (عيد الأضحى)
+```
+
+Each country gets its own line, with the name next to the code. So if you type `ag` for Algeria, the answer says Antigua and Barbuda.
+
+A code that doesn't exist is an error, and the message lists the countries you could mean:
+
+```console
+$ uvx business-calendars --all jo ku uk
+business-calendars: no country or calendar file named 'ku': did you mean kw (Kuwait)?
+business-calendars: no country or calendar file named 'uk': did you mean gb (United Kingdom) or ua (Ukraine)?
+business-calendars: run business-calendars --list for every country and its code
+```
 
 ## More than one week in a country
 
@@ -36,9 +58,9 @@ A country's weekend is not everyone's weekend. Palestine rests on Friday and Sat
 
 ```console
 $ uvx business-calendars --when 2026-11-08 ps:sun
-2026-11-08 weekend (Sunday)
+2026-11-08 ps (Palestine): weekend (Sunday)
 $ uvx business-calendars --when 2026-11-08 ps
-2026-11-08 business day
+2026-11-08 ps (Palestine): business day
 ```
 
 `ps:fri,sun` works too.
@@ -49,14 +71,14 @@ China moves some workdays to a weekend to make a holiday longer. So do Hungary, 
 
 ```console
 $ uvx business-calendars --when 2026-01-04 cn
-2026-01-04 business day
+2026-01-04 cn (China): business day
 ```
 
 Governments announce these days one year at a time. China published 2027 in November 2026. Until a year is known, the answer comes with a warning:
 
 ```console
 $ uvx business-calendars --when 2027-11-02 hu
-2027-11-02 business day
+2027-11-02 hu (Hungary): business day
 business-calendars: hu: 2027 is unconfirmed, so make-up workdays can be missing
 ```
 
@@ -66,9 +88,9 @@ Nepal rested on Saturday only. In April 2026 a fuel shortage made its government
 
 ```console
 $ uvx business-calendars --when 2026-03-29 np
-2026-03-29 business day
+2026-03-29 np (Nepal): business day
 $ uvx business-calendars --when 2026-04-12 np
-2026-04-12 weekend (Sunday)
+2026-04-12 np (Nepal): weekend (Sunday)
 ```
 
 ## Count and list
@@ -87,8 +109,8 @@ import datetime
 from business_calendars import load, is_business_day, next_business_day
 
 team = load("us", "eg")
-is_business_day(datetime.date(2026, 11, 8), team, "all")    # (False, 'us: weekend (Sunday)')
-is_business_day(datetime.date(2026, 11, 8), team, "any")    # (True, 'business day (eg)')
+is_business_day(datetime.date(2026, 11, 8), team, "all")    # (False, 'us (United States): weekend (Sunday)')
+is_business_day(datetime.date(2026, 11, 8), team, "any")    # (True, 'eg (Egypt): business day')
 next_business_day(datetime.date(2026, 11, 5), team, "all")  # datetime.date(2026, 11, 9)
 ```
 
