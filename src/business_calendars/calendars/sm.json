@@ -15,219 +15,273 @@
  "holidays": [
   {
    "date": "2025-01-01",
-   "name": "Capodanno"
+   "name": "New Year's Day",
+   "local_name": "Capodanno"
   },
   {
    "date": "2025-01-06",
-   "name": "Epifania"
+   "name": "Epiphany",
+   "local_name": "Epifania"
   },
   {
    "date": "2025-02-05",
-   "name": "Anniversario della Liberazione della Repubblica e Festa di Sant'Agata"
+   "name": "Anniversary of the Liberation of the Republic and Feast of Saint Agatha",
+   "local_name": "Anniversario della Liberazione della Repubblica e Festa di Sant'Agata"
   },
   {
    "date": "2025-03-25",
-   "name": "Anniversario dell'Arengo"
+   "name": "Anniversary of the Arengo",
+   "local_name": "Anniversario dell'Arengo"
   },
   {
    "date": "2025-04-01",
-   "name": "Investitura Capitani Reggenti"
+   "name": "Investiture of Captains Regent",
+   "local_name": "Investitura Capitani Reggenti"
   },
   {
    "date": "2025-04-20",
-   "name": "Pasqua"
+   "name": "Easter Sunday",
+   "local_name": "Pasqua"
   },
   {
    "date": "2025-04-21",
-   "name": "Lunedì dell'angelo"
+   "name": "Easter Monday",
+   "local_name": "Lunedì dell'angelo"
   },
   {
    "date": "2025-05-01",
-   "name": "Festa dei lavoratori"
+   "name": "Workers' Day",
+   "local_name": "Festa dei lavoratori"
   },
   {
    "date": "2025-06-19",
-   "name": "Corpus Domini"
+   "name": "Corpus Christi",
+   "local_name": "Corpus Domini"
   },
   {
    "date": "2025-07-28",
-   "name": "Anniversario della Caduta del Fascismo e Festa della Libertà"
+   "name": "Anniversary of the Fall of Fascism and Freedom Day",
+   "local_name": "Anniversario della Caduta del Fascismo e Festa della Libertà"
   },
   {
    "date": "2025-08-15",
-   "name": "Assunzione della B.V. Maria"
+   "name": "Assumption Day",
+   "local_name": "Assunzione della B.V. Maria"
   },
   {
    "date": "2025-09-03",
-   "name": "San Marino, Anniversario di Fondazione della Repubblica"
+   "name": "Saint Marinus' Day, Anniversary of the Founding of the Republic",
+   "local_name": "San Marino, Anniversario di Fondazione della Repubblica"
   },
   {
    "date": "2025-10-01",
-   "name": "Investitura Capitani Reggenti"
+   "name": "Investiture of Captains Regent",
+   "local_name": "Investitura Capitani Reggenti"
   },
   {
    "date": "2025-11-01",
-   "name": "Tutti i Santi"
+   "name": "All Saints' Day",
+   "local_name": "Tutti i Santi"
   },
   {
    "date": "2025-11-02",
-   "name": "Commemorazione dei defunti"
+   "name": "Commemoration of the Dead",
+   "local_name": "Commemorazione dei defunti"
   },
   {
    "date": "2025-12-08",
-   "name": "Immacolata Concezione"
+   "name": "Immaculate Conception",
+   "local_name": "Immacolata Concezione"
   },
   {
    "date": "2025-12-25",
-   "name": "Natale"
+   "name": "Christmas Day",
+   "local_name": "Natale"
   },
   {
    "date": "2025-12-26",
-   "name": "Santo Stefano"
+   "name": "Saint Stephen's Day",
+   "local_name": "Santo Stefano"
   },
   {
    "date": "2026-01-01",
-   "name": "Capodanno"
+   "name": "New Year's Day",
+   "local_name": "Capodanno"
   },
   {
    "date": "2026-01-06",
-   "name": "Epifania"
+   "name": "Epiphany",
+   "local_name": "Epifania"
   },
   {
    "date": "2026-02-05",
-   "name": "Anniversario della Liberazione della Repubblica e Festa di Sant'Agata"
+   "name": "Anniversary of the Liberation of the Republic and Feast of Saint Agatha",
+   "local_name": "Anniversario della Liberazione della Repubblica e Festa di Sant'Agata"
   },
   {
    "date": "2026-03-25",
-   "name": "Anniversario dell'Arengo"
+   "name": "Anniversary of the Arengo",
+   "local_name": "Anniversario dell'Arengo"
   },
   {
    "date": "2026-04-01",
-   "name": "Investitura Capitani Reggenti"
+   "name": "Investiture of Captains Regent",
+   "local_name": "Investitura Capitani Reggenti"
   },
   {
    "date": "2026-04-05",
-   "name": "Pasqua"
+   "name": "Easter Sunday",
+   "local_name": "Pasqua"
   },
   {
    "date": "2026-04-06",
-   "name": "Lunedì dell'angelo"
+   "name": "Easter Monday",
+   "local_name": "Lunedì dell'angelo"
   },
   {
    "date": "2026-05-01",
-   "name": "Festa dei lavoratori"
+   "name": "Workers' Day",
+   "local_name": "Festa dei lavoratori"
   },
   {
    "date": "2026-06-04",
-   "name": "Corpus Domini"
+   "name": "Corpus Christi",
+   "local_name": "Corpus Domini"
   },
   {
    "date": "2026-07-28",
-   "name": "Anniversario della Caduta del Fascismo e Festa della Libertà"
+   "name": "Anniversary of the Fall of Fascism and Freedom Day",
+   "local_name": "Anniversario della Caduta del Fascismo e Festa della Libertà"
   },
   {
    "date": "2026-08-15",
-   "name": "Assunzione della B.V. Maria"
+   "name": "Assumption Day",
+   "local_name": "Assunzione della B.V. Maria"
   },
   {
    "date": "2026-09-03",
-   "name": "San Marino, Anniversario di Fondazione della Repubblica"
+   "name": "Saint Marinus' Day, Anniversary of the Founding of the Republic",
+   "local_name": "San Marino, Anniversario di Fondazione della Repubblica"
   },
   {
    "date": "2026-10-01",
-   "name": "Investitura Capitani Reggenti"
+   "name": "Investiture of Captains Regent",
+   "local_name": "Investitura Capitani Reggenti"
   },
   {
    "date": "2026-11-01",
-   "name": "Tutti i Santi"
+   "name": "All Saints' Day",
+   "local_name": "Tutti i Santi"
   },
   {
    "date": "2026-11-02",
-   "name": "Commemorazione dei defunti"
+   "name": "Commemoration of the Dead",
+   "local_name": "Commemorazione dei defunti"
   },
   {
    "date": "2026-12-08",
-   "name": "Immacolata Concezione"
+   "name": "Immaculate Conception",
+   "local_name": "Immacolata Concezione"
   },
   {
    "date": "2026-12-25",
-   "name": "Natale"
+   "name": "Christmas Day",
+   "local_name": "Natale"
   },
   {
    "date": "2026-12-26",
-   "name": "Santo Stefano"
+   "name": "Saint Stephen's Day",
+   "local_name": "Santo Stefano"
   },
   {
    "date": "2027-01-01",
-   "name": "Capodanno"
+   "name": "New Year's Day",
+   "local_name": "Capodanno"
   },
   {
    "date": "2027-01-06",
-   "name": "Epifania"
+   "name": "Epiphany",
+   "local_name": "Epifania"
   },
   {
    "date": "2027-02-05",
-   "name": "Anniversario della Liberazione della Repubblica e Festa di Sant'Agata"
+   "name": "Anniversary of the Liberation of the Republic and Feast of Saint Agatha",
+   "local_name": "Anniversario della Liberazione della Repubblica e Festa di Sant'Agata"
   },
   {
    "date": "2027-03-25",
-   "name": "Anniversario dell'Arengo"
+   "name": "Anniversary of the Arengo",
+   "local_name": "Anniversario dell'Arengo"
   },
   {
    "date": "2027-03-28",
-   "name": "Pasqua"
+   "name": "Easter Sunday",
+   "local_name": "Pasqua"
   },
   {
    "date": "2027-03-29",
-   "name": "Lunedì dell'angelo"
+   "name": "Easter Monday",
+   "local_name": "Lunedì dell'angelo"
   },
   {
    "date": "2027-04-01",
-   "name": "Investitura Capitani Reggenti"
+   "name": "Investiture of Captains Regent",
+   "local_name": "Investitura Capitani Reggenti"
   },
   {
    "date": "2027-05-01",
-   "name": "Festa dei lavoratori"
+   "name": "Workers' Day",
+   "local_name": "Festa dei lavoratori"
   },
   {
    "date": "2027-05-27",
-   "name": "Corpus Domini"
+   "name": "Corpus Christi",
+   "local_name": "Corpus Domini"
   },
   {
    "date": "2027-07-28",
-   "name": "Anniversario della Caduta del Fascismo e Festa della Libertà"
+   "name": "Anniversary of the Fall of Fascism and Freedom Day",
+   "local_name": "Anniversario della Caduta del Fascismo e Festa della Libertà"
   },
   {
    "date": "2027-08-15",
-   "name": "Assunzione della B.V. Maria"
+   "name": "Assumption Day",
+   "local_name": "Assunzione della B.V. Maria"
   },
   {
    "date": "2027-09-03",
-   "name": "San Marino, Anniversario di Fondazione della Repubblica"
+   "name": "Saint Marinus' Day, Anniversary of the Founding of the Republic",
+   "local_name": "San Marino, Anniversario di Fondazione della Repubblica"
   },
   {
    "date": "2027-10-01",
-   "name": "Investitura Capitani Reggenti"
+   "name": "Investiture of Captains Regent",
+   "local_name": "Investitura Capitani Reggenti"
   },
   {
    "date": "2027-11-01",
-   "name": "Tutti i Santi"
+   "name": "All Saints' Day",
+   "local_name": "Tutti i Santi"
   },
   {
    "date": "2027-11-02",
-   "name": "Commemorazione dei defunti"
+   "name": "Commemoration of the Dead",
+   "local_name": "Commemorazione dei defunti"
   },
   {
    "date": "2027-12-08",
-   "name": "Immacolata Concezione"
+   "name": "Immaculate Conception",
+   "local_name": "Immacolata Concezione"
   },
   {
    "date": "2027-12-25",
-   "name": "Natale"
+   "name": "Christmas Day",
+   "local_name": "Natale"
   },
   {
    "date": "2027-12-26",
-   "name": "Santo Stefano"
+   "name": "Saint Stephen's Day",
+   "local_name": "Santo Stefano"
   }
  ]
 }

@@ -15,147 +15,183 @@
  "holidays": [
   {
    "date": "2025-01-01",
-   "name": "Nieuwjaar"
+   "name": "New Year's Day",
+   "local_name": "Nieuwjaar"
   },
   {
    "date": "2025-04-20",
-   "name": "Pasen"
+   "name": "Easter Sunday",
+   "local_name": "Pasen"
   },
   {
    "date": "2025-04-21",
-   "name": "Paasmaandag"
+   "name": "Easter Monday",
+   "local_name": "Paasmaandag"
   },
   {
    "date": "2025-05-01",
-   "name": "Dag van de Arbeid"
+   "name": "Labor Day",
+   "local_name": "Dag van de Arbeid"
   },
   {
    "date": "2025-05-29",
-   "name": "O. L. H. Hemelvaart"
+   "name": "Ascension Day",
+   "local_name": "O. L. H. Hemelvaart"
   },
   {
    "date": "2025-06-08",
-   "name": "Pinksteren"
+   "name": "Pentecost",
+   "local_name": "Pinksteren"
   },
   {
    "date": "2025-06-09",
-   "name": "Pinkstermaandag"
+   "name": "Pentecost Monday",
+   "local_name": "Pinkstermaandag"
   },
   {
    "date": "2025-07-21",
-   "name": "Nationale feestdag"
+   "name": "National Day",
+   "local_name": "Nationale feestdag"
   },
   {
    "date": "2025-08-15",
-   "name": "O. L. V. Hemelvaart"
+   "name": "Assumption Day",
+   "local_name": "O. L. V. Hemelvaart"
   },
   {
    "date": "2025-11-01",
-   "name": "Allerheiligen"
+   "name": "All Saints' Day",
+   "local_name": "Allerheiligen"
   },
   {
    "date": "2025-11-11",
-   "name": "Wapenstilstand"
+   "name": "Armistice Day",
+   "local_name": "Wapenstilstand"
   },
   {
    "date": "2025-12-25",
-   "name": "Kerstmis"
+   "name": "Christmas Day",
+   "local_name": "Kerstmis"
   },
   {
    "date": "2026-01-01",
-   "name": "Nieuwjaar"
+   "name": "New Year's Day",
+   "local_name": "Nieuwjaar"
   },
   {
    "date": "2026-04-05",
-   "name": "Pasen"
+   "name": "Easter Sunday",
+   "local_name": "Pasen"
   },
   {
    "date": "2026-04-06",
-   "name": "Paasmaandag"
+   "name": "Easter Monday",
+   "local_name": "Paasmaandag"
   },
   {
    "date": "2026-05-01",
-   "name": "Dag van de Arbeid"
+   "name": "Labor Day",
+   "local_name": "Dag van de Arbeid"
   },
   {
    "date": "2026-05-14",
-   "name": "O. L. H. Hemelvaart"
+   "name": "Ascension Day",
+   "local_name": "O. L. H. Hemelvaart"
   },
   {
    "date": "2026-05-24",
-   "name": "Pinksteren"
+   "name": "Pentecost",
+   "local_name": "Pinksteren"
   },
   {
    "date": "2026-05-25",
-   "name": "Pinkstermaandag"
+   "name": "Pentecost Monday",
+   "local_name": "Pinkstermaandag"
   },
   {
    "date": "2026-07-21",
-   "name": "Nationale feestdag"
+   "name": "National Day",
+   "local_name": "Nationale feestdag"
   },
   {
    "date": "2026-08-15",
-   "name": "O. L. V. Hemelvaart"
+   "name": "Assumption Day",
+   "local_name": "O. L. V. Hemelvaart"
   },
   {
    "date": "2026-11-01",
-   "name": "Allerheiligen"
+   "name": "All Saints' Day",
+   "local_name": "Allerheiligen"
   },
   {
    "date": "2026-11-11",
-   "name": "Wapenstilstand"
+   "name": "Armistice Day",
+   "local_name": "Wapenstilstand"
   },
   {
    "date": "2026-12-25",
-   "name": "Kerstmis"
+   "name": "Christmas Day",
+   "local_name": "Kerstmis"
   },
   {
    "date": "2027-01-01",
-   "name": "Nieuwjaar"
+   "name": "New Year's Day",
+   "local_name": "Nieuwjaar"
   },
   {
    "date": "2027-03-28",
-   "name": "Pasen"
+   "name": "Easter Sunday",
+   "local_name": "Pasen"
   },
   {
    "date": "2027-03-29",
-   "name": "Paasmaandag"
+   "name": "Easter Monday",
+   "local_name": "Paasmaandag"
   },
   {
    "date": "2027-05-01",
-   "name": "Dag van de Arbeid"
+   "name": "Labor Day",
+   "local_name": "Dag van de Arbeid"
   },
   {
    "date": "2027-05-06",
-   "name": "O. L. H. Hemelvaart"
+   "name": "Ascension Day",
+   "local_name": "O. L. H. Hemelvaart"
   },
   {
    "date": "2027-05-16",
-   "name": "Pinksteren"
+   "name": "Pentecost",
+   "local_name": "Pinksteren"
   },
   {
    "date": "2027-05-17",
-   "name": "Pinkstermaandag"
+   "name": "Pentecost Monday",
+   "local_name": "Pinkstermaandag"
   },
   {
    "date": "2027-07-21",
-   "name": "Nationale feestdag"
+   "name": "National Day",
+   "local_name": "Nationale feestdag"
   },
   {
    "date": "2027-08-15",
-   "name": "O. L. V. Hemelvaart"
+   "name": "Assumption Day",
+   "local_name": "O. L. V. Hemelvaart"
   },
   {
    "date": "2027-11-01",
-   "name": "Allerheiligen"
+   "name": "All Saints' Day",
+   "local_name": "Allerheiligen"
   },
   {
    "date": "2027-11-11",
-   "name": "Wapenstilstand"
+   "name": "Armistice Day",
+   "local_name": "Wapenstilstand"
   },
   {
    "date": "2027-12-25",
-   "name": "Kerstmis"
+   "name": "Christmas Day",
+   "local_name": "Kerstmis"
   }
  ]
 }

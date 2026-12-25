@@ -15,183 +15,228 @@
  "holidays": [
   {
    "date": "2025-01-01",
-   "name": "Nieuwjaarsdag"
+   "name": "New Year's Day",
+   "local_name": "Nieuwjaarsdag"
   },
   {
    "date": "2025-01-29",
-   "name": "Chinees Nieuwjaar"
+   "name": "Chinese New Year",
+   "local_name": "Chinees Nieuwjaar"
   },
   {
    "date": "2025-03-14",
-   "name": "Holi-Phagwa"
+   "name": "Holi",
+   "local_name": "Holi-Phagwa"
   },
   {
    "date": "2025-03-31",
-   "name": "Ied-Ul-Fitre"
+   "name": "Eid al-Fitr",
+   "local_name": "Ied-Ul-Fitre"
   },
   {
    "date": "2025-04-18",
-   "name": "Goede vrijdag"
+   "name": "Good Friday",
+   "local_name": "Goede vrijdag"
   },
   {
    "date": "2025-04-21",
-   "name": "Tweede paasdag"
+   "name": "Easter Monday",
+   "local_name": "Tweede paasdag"
   },
   {
    "date": "2025-05-01",
-   "name": "Dag van de Arbeid"
+   "name": "Labor Day",
+   "local_name": "Dag van de Arbeid"
   },
   {
    "date": "2025-06-07",
-   "name": "Ied-Ul-Adha"
+   "name": "Eid al-Adha",
+   "local_name": "Ied-Ul-Adha"
   },
   {
    "date": "2025-07-01",
-   "name": "Dag der Vrijheden"
+   "name": "Day of Freedoms",
+   "local_name": "Dag der Vrijheden"
   },
   {
    "date": "2025-08-09",
-   "name": "Dag der Inheemsen"
+   "name": "Indigenous People Day",
+   "local_name": "Dag der Inheemsen"
   },
   {
    "date": "2025-10-10",
-   "name": "Dag der Marrons"
+   "name": "Day of the Maroons",
+   "local_name": "Dag der Marrons"
   },
   {
    "date": "2025-10-20",
-   "name": "Divali"
+   "name": "Diwali",
+   "local_name": "Divali"
   },
   {
    "date": "2025-11-25",
-   "name": "Onafhankelijkheidsdag"
+   "name": "Independence Day",
+   "local_name": "Onafhankelijkheidsdag"
   },
   {
    "date": "2025-12-25",
-   "name": "Eerste kerstdag"
+   "name": "Christmas Day",
+   "local_name": "Eerste kerstdag"
   },
   {
    "date": "2025-12-26",
-   "name": "Tweede kerstdag"
+   "name": "Second Day of Christmas",
+   "local_name": "Tweede kerstdag"
   },
   {
    "date": "2026-01-01",
-   "name": "Nieuwjaarsdag"
+   "name": "New Year's Day",
+   "local_name": "Nieuwjaarsdag"
   },
   {
    "date": "2026-02-17",
-   "name": "Chinees Nieuwjaar"
+   "name": "Chinese New Year",
+   "local_name": "Chinees Nieuwjaar"
   },
   {
    "date": "2026-03-03",
-   "name": "Holi-Phagwa"
+   "name": "Holi",
+   "local_name": "Holi-Phagwa"
   },
   {
    "date": "2026-03-20",
-   "name": "Ied-Ul-Fitre (geschat)"
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "Ied-Ul-Fitre (geschat)"
   },
   {
    "date": "2026-04-03",
-   "name": "Goede vrijdag"
+   "name": "Good Friday",
+   "local_name": "Goede vrijdag"
   },
   {
    "date": "2026-04-06",
-   "name": "Tweede paasdag"
+   "name": "Easter Monday",
+   "local_name": "Tweede paasdag"
   },
   {
    "date": "2026-05-01",
-   "name": "Dag van de Arbeid"
+   "name": "Labor Day",
+   "local_name": "Dag van de Arbeid"
   },
   {
    "date": "2026-05-27",
-   "name": "Ied-Ul-Adha (geschat)"
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "Ied-Ul-Adha (geschat)"
   },
   {
    "date": "2026-07-01",
-   "name": "Dag der Vrijheden"
+   "name": "Day of Freedoms",
+   "local_name": "Dag der Vrijheden"
   },
   {
    "date": "2026-08-09",
-   "name": "Dag der Inheemsen"
+   "name": "Indigenous People Day",
+   "local_name": "Dag der Inheemsen"
   },
   {
    "date": "2026-10-10",
-   "name": "Dag der Marrons"
+   "name": "Day of the Maroons",
+   "local_name": "Dag der Marrons"
   },
   {
    "date": "2026-11-08",
-   "name": "Divali"
+   "name": "Diwali",
+   "local_name": "Divali"
   },
   {
    "date": "2026-11-25",
-   "name": "Onafhankelijkheidsdag"
+   "name": "Independence Day",
+   "local_name": "Onafhankelijkheidsdag"
   },
   {
    "date": "2026-12-25",
-   "name": "Eerste kerstdag"
+   "name": "Christmas Day",
+   "local_name": "Eerste kerstdag"
   },
   {
    "date": "2026-12-26",
-   "name": "Tweede kerstdag"
+   "name": "Second Day of Christmas",
+   "local_name": "Tweede kerstdag"
   },
   {
    "date": "2027-01-01",
-   "name": "Nieuwjaarsdag"
+   "name": "New Year's Day",
+   "local_name": "Nieuwjaarsdag"
   },
   {
    "date": "2027-02-06",
-   "name": "Chinees Nieuwjaar"
+   "name": "Chinese New Year",
+   "local_name": "Chinees Nieuwjaar"
   },
   {
    "date": "2027-03-09",
-   "name": "Ied-Ul-Fitre (geschat)"
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "Ied-Ul-Fitre (geschat)"
   },
   {
    "date": "2027-03-22",
-   "name": "Holi-Phagwa"
+   "name": "Holi",
+   "local_name": "Holi-Phagwa"
   },
   {
    "date": "2027-03-26",
-   "name": "Goede vrijdag"
+   "name": "Good Friday",
+   "local_name": "Goede vrijdag"
   },
   {
    "date": "2027-03-29",
-   "name": "Tweede paasdag"
+   "name": "Easter Monday",
+   "local_name": "Tweede paasdag"
   },
   {
    "date": "2027-05-01",
-   "name": "Dag van de Arbeid"
+   "name": "Labor Day",
+   "local_name": "Dag van de Arbeid"
   },
   {
    "date": "2027-05-16",
-   "name": "Ied-Ul-Adha (geschat)"
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "Ied-Ul-Adha (geschat)"
   },
   {
    "date": "2027-07-01",
-   "name": "Dag der Vrijheden"
+   "name": "Day of Freedoms",
+   "local_name": "Dag der Vrijheden"
   },
   {
    "date": "2027-08-09",
-   "name": "Dag der Inheemsen"
+   "name": "Indigenous People Day",
+   "local_name": "Dag der Inheemsen"
   },
   {
    "date": "2027-10-10",
-   "name": "Dag der Marrons"
+   "name": "Day of the Maroons",
+   "local_name": "Dag der Marrons"
   },
   {
    "date": "2027-10-28",
-   "name": "Divali"
+   "name": "Diwali",
+   "local_name": "Divali"
   },
   {
    "date": "2027-11-25",
-   "name": "Onafhankelijkheidsdag"
+   "name": "Independence Day",
+   "local_name": "Onafhankelijkheidsdag"
   },
   {
    "date": "2027-12-25",
-   "name": "Eerste kerstdag"
+   "name": "Christmas Day",
+   "local_name": "Eerste kerstdag"
   },
   {
    "date": "2027-12-26",
-   "name": "Tweede kerstdag"
+   "name": "Second Day of Christmas",
+   "local_name": "Tweede kerstdag"
   }
  ]
 }

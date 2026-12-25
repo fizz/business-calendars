@@ -15,135 +15,168 @@
  "holidays": [
   {
    "date": "2025-01-01",
-   "name": "Ano Novo"
+   "name": "New Year's Day",
+   "local_name": "Ano Novo"
   },
   {
    "date": "2025-01-20",
-   "name": "Dia dos Heróis Nacionais"
+   "name": "National Heroes' Day",
+   "local_name": "Dia dos Heróis Nacionais"
   },
   {
    "date": "2025-01-23",
-   "name": "Dia do Início da Luta Armada"
+   "name": "Day of the Beginning of the Armed Struggle",
+   "local_name": "Dia do Início da Luta Armada"
   },
   {
    "date": "2025-03-08",
-   "name": "Dia Internacional da Mulher"
+   "name": "International Women's Day",
+   "local_name": "Dia Internacional da Mulher"
   },
   {
    "date": "2025-03-30",
-   "name": "Korité"
+   "name": "Eid al-Fitr",
+   "local_name": "Korité"
   },
   {
    "date": "2025-04-20",
-   "name": "Páscoa"
+   "name": "Easter Sunday",
+   "local_name": "Páscoa"
   },
   {
    "date": "2025-05-01",
-   "name": "Dia do Trabalhador"
+   "name": "Worker's Day",
+   "local_name": "Dia do Trabalhador"
   },
   {
    "date": "2025-06-06",
-   "name": "Tabaski"
+   "name": "Eid al-Adha",
+   "local_name": "Tabaski"
   },
   {
    "date": "2025-08-03",
-   "name": "Dia de Pidjiguiti"
+   "name": "Pidjiguiti Day",
+   "local_name": "Dia de Pidjiguiti"
   },
   {
    "date": "2025-09-24",
-   "name": "Dia da Independência"
+   "name": "Independence Day",
+   "local_name": "Dia da Independência"
   },
   {
    "date": "2025-12-25",
-   "name": "Dia de Natal"
+   "name": "Christmas Day",
+   "local_name": "Dia de Natal"
   },
   {
    "date": "2026-01-01",
-   "name": "Ano Novo"
+   "name": "New Year's Day",
+   "local_name": "Ano Novo"
   },
   {
    "date": "2026-01-20",
-   "name": "Dia dos Heróis Nacionais"
+   "name": "National Heroes' Day",
+   "local_name": "Dia dos Heróis Nacionais"
   },
   {
    "date": "2026-01-23",
-   "name": "Dia do Início da Luta Armada"
+   "name": "Day of the Beginning of the Armed Struggle",
+   "local_name": "Dia do Início da Luta Armada"
   },
   {
    "date": "2026-03-08",
-   "name": "Dia Internacional da Mulher"
+   "name": "International Women's Day",
+   "local_name": "Dia Internacional da Mulher"
   },
   {
    "date": "2026-03-20",
-   "name": "Korité (prevista)"
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "Korité (prevista)"
   },
   {
    "date": "2026-04-05",
-   "name": "Páscoa"
+   "name": "Easter Sunday",
+   "local_name": "Páscoa"
   },
   {
    "date": "2026-05-01",
-   "name": "Dia do Trabalhador"
+   "name": "Worker's Day",
+   "local_name": "Dia do Trabalhador"
   },
   {
    "date": "2026-05-27",
-   "name": "Tabaski (prevista)"
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "Tabaski (prevista)"
   },
   {
    "date": "2026-08-03",
-   "name": "Dia de Pidjiguiti"
+   "name": "Pidjiguiti Day",
+   "local_name": "Dia de Pidjiguiti"
   },
   {
    "date": "2026-09-24",
-   "name": "Dia da Independência"
+   "name": "Independence Day",
+   "local_name": "Dia da Independência"
   },
   {
    "date": "2026-12-25",
-   "name": "Dia de Natal"
+   "name": "Christmas Day",
+   "local_name": "Dia de Natal"
   },
   {
    "date": "2027-01-01",
-   "name": "Ano Novo"
+   "name": "New Year's Day",
+   "local_name": "Ano Novo"
   },
   {
    "date": "2027-01-20",
-   "name": "Dia dos Heróis Nacionais"
+   "name": "National Heroes' Day",
+   "local_name": "Dia dos Heróis Nacionais"
   },
   {
    "date": "2027-01-23",
-   "name": "Dia do Início da Luta Armada"
+   "name": "Day of the Beginning of the Armed Struggle",
+   "local_name": "Dia do Início da Luta Armada"
   },
   {
    "date": "2027-03-08",
-   "name": "Dia Internacional da Mulher"
+   "name": "International Women's Day",
+   "local_name": "Dia Internacional da Mulher"
   },
   {
    "date": "2027-03-09",
-   "name": "Korité (prevista)"
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "Korité (prevista)"
   },
   {
    "date": "2027-03-28",
-   "name": "Páscoa"
+   "name": "Easter Sunday",
+   "local_name": "Páscoa"
   },
   {
    "date": "2027-05-01",
-   "name": "Dia do Trabalhador"
+   "name": "Worker's Day",
+   "local_name": "Dia do Trabalhador"
   },
   {
    "date": "2027-05-16",
-   "name": "Tabaski (prevista)"
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "Tabaski (prevista)"
   },
   {
    "date": "2027-08-03",
-   "name": "Dia de Pidjiguiti"
+   "name": "Pidjiguiti Day",
+   "local_name": "Dia de Pidjiguiti"
   },
   {
    "date": "2027-09-24",
-   "name": "Dia da Independência"
+   "name": "Independence Day",
+   "local_name": "Dia da Independência"
   },
   {
    "date": "2027-12-25",
-   "name": "Dia de Natal"
+   "name": "Christmas Day",
+   "local_name": "Dia de Natal"
   }
  ]
 }

@@ -15,87 +15,108 @@
  "holidays": [
   {
    "date": "2025-01-01",
-   "name": "Año Nuevo"
+   "name": "New Year's Day",
+   "local_name": "Año Nuevo"
   },
   {
    "date": "2025-02-03",
-   "name": "Día de la Constitución"
+   "name": "Constitution Day",
+   "local_name": "Día de la Constitución"
   },
   {
    "date": "2025-03-17",
-   "name": "Natalicio de Benito Juárez"
+   "name": "Benito Juárez's birthday",
+   "local_name": "Natalicio de Benito Juárez"
   },
   {
    "date": "2025-05-01",
-   "name": "Día del Trabajo"
+   "name": "Labor Day",
+   "local_name": "Día del Trabajo"
   },
   {
    "date": "2025-09-16",
-   "name": "Día de la Independencia"
+   "name": "Independence Day",
+   "local_name": "Día de la Independencia"
   },
   {
    "date": "2025-11-17",
-   "name": "Día de la Revolución"
+   "name": "Revolution Day",
+   "local_name": "Día de la Revolución"
   },
   {
    "date": "2025-12-25",
-   "name": "Navidad"
+   "name": "Christmas Day",
+   "local_name": "Navidad"
   },
   {
    "date": "2026-01-01",
-   "name": "Año Nuevo"
+   "name": "New Year's Day",
+   "local_name": "Año Nuevo"
   },
   {
    "date": "2026-02-02",
-   "name": "Día de la Constitución"
+   "name": "Constitution Day",
+   "local_name": "Día de la Constitución"
   },
   {
    "date": "2026-03-16",
-   "name": "Natalicio de Benito Juárez"
+   "name": "Benito Juárez's birthday",
+   "local_name": "Natalicio de Benito Juárez"
   },
   {
    "date": "2026-05-01",
-   "name": "Día del Trabajo"
+   "name": "Labor Day",
+   "local_name": "Día del Trabajo"
   },
   {
    "date": "2026-09-16",
-   "name": "Día de la Independencia"
+   "name": "Independence Day",
+   "local_name": "Día de la Independencia"
   },
   {
    "date": "2026-11-16",
-   "name": "Día de la Revolución"
+   "name": "Revolution Day",
+   "local_name": "Día de la Revolución"
   },
   {
    "date": "2026-12-25",
-   "name": "Navidad"
+   "name": "Christmas Day",
+   "local_name": "Navidad"
   },
   {
    "date": "2027-01-01",
-   "name": "Año Nuevo"
+   "name": "New Year's Day",
+   "local_name": "Año Nuevo"
   },
   {
    "date": "2027-02-01",
-   "name": "Día de la Constitución"
+   "name": "Constitution Day",
+   "local_name": "Día de la Constitución"
   },
   {
    "date": "2027-03-15",
-   "name": "Natalicio de Benito Juárez"
+   "name": "Benito Juárez's birthday",
+   "local_name": "Natalicio de Benito Juárez"
   },
   {
    "date": "2027-05-01",
-   "name": "Día del Trabajo"
+   "name": "Labor Day",
+   "local_name": "Día del Trabajo"
   },
   {
    "date": "2027-09-16",
-   "name": "Día de la Independencia"
+   "name": "Independence Day",
+   "local_name": "Día de la Independencia"
   },
   {
    "date": "2027-11-15",
-   "name": "Día de la Revolución"
+   "name": "Revolution Day",
+   "local_name": "Día de la Revolución"
   },
   {
    "date": "2027-12-25",
-   "name": "Navidad"
+   "name": "Christmas Day",
+   "local_name": "Navidad"
   }
  ]
 }

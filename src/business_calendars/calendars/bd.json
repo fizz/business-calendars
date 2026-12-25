@@ -15,223 +15,278 @@
  "holidays": [
   {
    "date": "2025-02-15",
-   "name": "শবে বরাত"
+   "name": "Shab-e-Barat",
+   "local_name": "শবে বরাত"
   },
   {
    "date": "2025-02-21",
-   "name": "শহীদ দিবস ও আন্তর্জাতিক মাতৃভাষা দিবস"
+   "name": "Shaheed Day and International Mother Language Day",
+   "local_name": "শহীদ দিবস ও আন্তর্জাতিক মাতৃভাষা দিবস"
   },
   {
    "date": "2025-03-26",
-   "name": "স্বাধীনতা দিবস"
+   "name": "Independence Day",
+   "local_name": "স্বাধীনতা দিবস"
   },
   {
    "date": "2025-03-28",
-   "name": "জুমাতুল বিদা; শবে কদর"
+   "name": "Jumu'atul-Wida; Shab-e-Qadr",
+   "local_name": "জুমাতুল বিদা; শবে কদর"
   },
   {
    "date": "2025-03-31",
-   "name": "ঈদুল ফিতর"
+   "name": "Eid-ul-Fitr",
+   "local_name": "ঈদুল ফিতর"
   },
   {
    "date": "2025-04-01",
-   "name": "ঈদুল ফিতর"
+   "name": "Eid-ul-Fitr",
+   "local_name": "ঈদুল ফিতর"
   },
   {
    "date": "2025-04-02",
-   "name": "ঈদুল ফিতর"
+   "name": "Eid-ul-Fitr",
+   "local_name": "ঈদুল ফিতর"
   },
   {
    "date": "2025-04-14",
-   "name": "পহেলা বৈশাখ"
+   "name": "Pohela Boishakh",
+   "local_name": "পহেলা বৈশাখ"
   },
   {
    "date": "2025-05-01",
-   "name": "মে দিবস"
+   "name": "May Day",
+   "local_name": "মে দিবস"
   },
   {
    "date": "2025-06-07",
-   "name": "ঈদুল আজহা"
+   "name": "Eid-ul-Adha",
+   "local_name": "ঈদুল আজহা"
   },
   {
    "date": "2025-06-08",
-   "name": "ঈদুল আজহা"
+   "name": "Eid-ul-Adha",
+   "local_name": "ঈদুল আজহা"
   },
   {
    "date": "2025-06-09",
-   "name": "ঈদুল আজহা"
+   "name": "Eid-ul-Adha",
+   "local_name": "ঈদুল আজহা"
   },
   {
    "date": "2025-07-06",
-   "name": "আশুরা"
+   "name": "Ashura",
+   "local_name": "আশুরা"
   },
   {
    "date": "2025-08-05",
-   "name": "জুলাই গণ-অভ্যুত্থান দিবস"
+   "name": "July Mass Uprising Day",
+   "local_name": "জুলাই গণ-অভ্যুত্থান দিবস"
   },
   {
    "date": "2025-09-06",
-   "name": "ঈদে মিলাদুন্নবী"
+   "name": "Eid-e-Miladunnabi",
+   "local_name": "ঈদে মিলাদুন্নবী"
   },
   {
    "date": "2025-12-16",
-   "name": "বিজয় দিবস"
+   "name": "Victory Day",
+   "local_name": "বিজয় দিবস"
   },
   {
    "date": "2025-12-25",
-   "name": "বড়দিন"
+   "name": "Christmas Day",
+   "local_name": "বড়দিন"
   },
   {
    "date": "2026-02-04",
-   "name": "শবে বরাত"
+   "name": "Shab-e-Barat",
+   "local_name": "শবে বরাত"
   },
   {
    "date": "2026-02-21",
-   "name": "শহীদ দিবস ও আন্তর্জাতিক মাতৃভাষা দিবস"
+   "name": "Shaheed Day and International Mother Language Day",
+   "local_name": "শহীদ দিবস ও আন্তর্জাতিক মাতৃভাষা দিবস"
   },
   {
    "date": "2026-03-17",
-   "name": "শবে কদর"
+   "name": "Shab-e-Qadr",
+   "local_name": "শবে কদর"
   },
   {
    "date": "2026-03-20",
-   "name": "জুমাতুল বিদা"
+   "name": "Jumu'atul-Wida",
+   "local_name": "জুমাতুল বিদা"
   },
   {
    "date": "2026-03-21",
-   "name": "ঈদুল ফিতর"
+   "name": "Eid-ul-Fitr",
+   "local_name": "ঈদুল ফিতর"
   },
   {
    "date": "2026-03-22",
-   "name": "ঈদুল ফিতর"
+   "name": "Eid-ul-Fitr",
+   "local_name": "ঈদুল ফিতর"
   },
   {
    "date": "2026-03-23",
-   "name": "ঈদুল ফিতর"
+   "name": "Eid-ul-Fitr",
+   "local_name": "ঈদুল ফিতর"
   },
   {
    "date": "2026-03-26",
-   "name": "স্বাধীনতা দিবস"
+   "name": "Independence Day",
+   "local_name": "স্বাধীনতা দিবস"
   },
   {
    "date": "2026-04-14",
-   "name": "পহেলা বৈশাখ"
+   "name": "Pohela Boishakh",
+   "local_name": "পহেলা বৈশাখ"
   },
   {
    "date": "2026-05-01",
-   "name": "মে দিবস"
+   "name": "May Day",
+   "local_name": "মে দিবস"
   },
   {
    "date": "2026-05-28",
-   "name": "ঈদুল আজহা"
+   "name": "Eid-ul-Adha",
+   "local_name": "ঈদুল আজহা"
   },
   {
    "date": "2026-05-29",
-   "name": "ঈদুল আজহা"
+   "name": "Eid-ul-Adha",
+   "local_name": "ঈদুল আজহা"
   },
   {
    "date": "2026-05-30",
-   "name": "ঈদুল আজহা"
+   "name": "Eid-ul-Adha",
+   "local_name": "ঈদুল আজহা"
   },
   {
    "date": "2026-06-26",
-   "name": "আশুরা"
+   "name": "Ashura",
+   "local_name": "আশুরা"
   },
   {
    "date": "2026-08-05",
-   "name": "জুলাই গণ-অভ্যুত্থান দিবস"
+   "name": "July Mass Uprising Day",
+   "local_name": "জুলাই গণ-অভ্যুত্থান দিবস"
   },
   {
    "date": "2026-08-26",
-   "name": "ঈদে মিলাদুন্নবী"
+   "name": "Eid-e-Miladunnabi",
+   "local_name": "ঈদে মিলাদুন্নবী"
   },
   {
    "date": "2026-11-07",
-   "name": "জাতীয় বিপ্লব ও সংহতি দিবস"
+   "name": "National Revolution and Solidarity Day",
+   "local_name": "জাতীয় বিপ্লব ও সংহতি দিবস"
   },
   {
    "date": "2026-12-16",
-   "name": "বিজয় দিবস"
+   "name": "Victory Day",
+   "local_name": "বিজয় দিবস"
   },
   {
    "date": "2026-12-25",
-   "name": "বড়দিন"
+   "name": "Christmas Day",
+   "local_name": "বড়দিন"
   },
   {
    "date": "2027-01-24",
-   "name": "শবে বরাত"
+   "name": "Shab-e-Barat",
+   "local_name": "শবে বরাত"
   },
   {
    "date": "2027-02-21",
-   "name": "শহীদ দিবস ও আন্তর্জাতিক মাতৃভাষা দিবস"
+   "name": "Shaheed Day and International Mother Language Day",
+   "local_name": "শহীদ দিবস ও আন্তর্জাতিক মাতৃভাষা দিবস"
   },
   {
    "date": "2027-03-05",
-   "name": "জুমাতুল বিদা"
+   "name": "Jumu'atul-Wida",
+   "local_name": "জুমাতুল বিদা"
   },
   {
    "date": "2027-03-07",
-   "name": "শবে কদর"
+   "name": "Shab-e-Qadr",
+   "local_name": "শবে কদর"
   },
   {
    "date": "2027-03-10",
-   "name": "ঈদুল ফিতর"
+   "name": "Eid-ul-Fitr",
+   "local_name": "ঈদুল ফিতর"
   },
   {
    "date": "2027-03-11",
-   "name": "ঈদুল ফিতর"
+   "name": "Eid-ul-Fitr",
+   "local_name": "ঈদুল ফিতর"
   },
   {
    "date": "2027-03-12",
-   "name": "ঈদুল ফিতর"
+   "name": "Eid-ul-Fitr",
+   "local_name": "ঈদুল ফিতর"
   },
   {
    "date": "2027-03-26",
-   "name": "স্বাধীনতা দিবস"
+   "name": "Independence Day",
+   "local_name": "স্বাধীনতা দিবস"
   },
   {
    "date": "2027-04-14",
-   "name": "পহেলা বৈশাখ"
+   "name": "Pohela Boishakh",
+   "local_name": "পহেলা বৈশাখ"
   },
   {
    "date": "2027-05-01",
-   "name": "মে দিবস"
+   "name": "May Day",
+   "local_name": "মে দিবস"
   },
   {
    "date": "2027-05-17",
-   "name": "ঈদুল আজহা"
+   "name": "Eid-ul-Adha",
+   "local_name": "ঈদুল আজহা"
   },
   {
    "date": "2027-05-18",
-   "name": "ঈদুল আজহা"
+   "name": "Eid-ul-Adha",
+   "local_name": "ঈদুল আজহা"
   },
   {
    "date": "2027-05-19",
-   "name": "ঈদুল আজহা"
+   "name": "Eid-ul-Adha",
+   "local_name": "ঈদুল আজহা"
   },
   {
    "date": "2027-06-16",
-   "name": "আশুরা"
+   "name": "Ashura",
+   "local_name": "আশুরা"
   },
   {
    "date": "2027-08-05",
-   "name": "জুলাই গণ-অভ্যুত্থান দিবস"
+   "name": "July Mass Uprising Day",
+   "local_name": "জুলাই গণ-অভ্যুত্থান দিবস"
   },
   {
    "date": "2027-08-15",
-   "name": "ঈদে মিলাদুন্নবী"
+   "name": "Eid-e-Miladunnabi",
+   "local_name": "ঈদে মিলাদুন্নবী"
   },
   {
    "date": "2027-11-07",
-   "name": "জাতীয় বিপ্লব ও সংহতি দিবস"
+   "name": "National Revolution and Solidarity Day",
+   "local_name": "জাতীয় বিপ্লব ও সংহতি দিবস"
   },
   {
    "date": "2027-12-16",
-   "name": "বিজয় দিবস"
+   "name": "Victory Day",
+   "local_name": "বিজয় দিবস"
   },
   {
    "date": "2027-12-25",
-   "name": "বড়দিন"
+   "name": "Christmas Day",
+   "local_name": "বড়দিন"
   }
  ]
 }

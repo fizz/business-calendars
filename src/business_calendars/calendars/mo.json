@@ -15,123 +15,153 @@
  "holidays": [
   {
    "date": "2025-01-01",
-   "name": "元旦"
+   "name": "New Year's Day",
+   "local_name": "元旦"
   },
   {
    "date": "2025-01-29",
-   "name": "農曆正月初一"
+   "name": "Lunar New Year's Day",
+   "local_name": "農曆正月初一"
   },
   {
    "date": "2025-01-30",
-   "name": "農曆正月初二"
+   "name": "The second day of Lunar New Year",
+   "local_name": "農曆正月初二"
   },
   {
    "date": "2025-01-31",
-   "name": "農曆正月初三"
+   "name": "The third day of Lunar New Year",
+   "local_name": "農曆正月初三"
   },
   {
    "date": "2025-04-04",
-   "name": "清明節"
+   "name": "Ching Ming Festival",
+   "local_name": "清明節"
   },
   {
    "date": "2025-05-01",
-   "name": "勞動節"
+   "name": "Labour Day",
+   "local_name": "勞動節"
   },
   {
    "date": "2025-10-01",
-   "name": "中華人民共和國國慶日"
+   "name": "National Day of the People's Republic of China",
+   "local_name": "中華人民共和國國慶日"
   },
   {
    "date": "2025-10-07",
-   "name": "中秋節翌日"
+   "name": "The Day following Chong Chao (Mid-Autumn) Festival",
+   "local_name": "中秋節翌日"
   },
   {
    "date": "2025-10-29",
-   "name": "重陽節"
+   "name": "Chung Yeung Festival (Festival of Ancestors)",
+   "local_name": "重陽節"
   },
   {
    "date": "2025-12-20",
-   "name": "澳門特別行政區成立紀念日"
+   "name": "Macao S.A.R. Establishment Day",
+   "local_name": "澳門特別行政區成立紀念日"
   },
   {
    "date": "2026-01-01",
-   "name": "元旦"
+   "name": "New Year's Day",
+   "local_name": "元旦"
   },
   {
    "date": "2026-02-17",
-   "name": "農曆正月初一"
+   "name": "Lunar New Year's Day",
+   "local_name": "農曆正月初一"
   },
   {
    "date": "2026-02-18",
-   "name": "農曆正月初二"
+   "name": "The second day of Lunar New Year",
+   "local_name": "農曆正月初二"
   },
   {
    "date": "2026-02-19",
-   "name": "農曆正月初三"
+   "name": "The third day of Lunar New Year",
+   "local_name": "農曆正月初三"
   },
   {
    "date": "2026-04-05",
-   "name": "清明節"
+   "name": "Ching Ming Festival",
+   "local_name": "清明節"
   },
   {
    "date": "2026-05-01",
-   "name": "勞動節"
+   "name": "Labour Day",
+   "local_name": "勞動節"
   },
   {
    "date": "2026-09-26",
-   "name": "中秋節翌日"
+   "name": "The Day following Chong Chao (Mid-Autumn) Festival",
+   "local_name": "中秋節翌日"
   },
   {
    "date": "2026-10-01",
-   "name": "中華人民共和國國慶日"
+   "name": "National Day of the People's Republic of China",
+   "local_name": "中華人民共和國國慶日"
   },
   {
    "date": "2026-10-18",
-   "name": "重陽節"
+   "name": "Chung Yeung Festival (Festival of Ancestors)",
+   "local_name": "重陽節"
   },
   {
    "date": "2026-12-20",
-   "name": "澳門特別行政區成立紀念日"
+   "name": "Macao S.A.R. Establishment Day",
+   "local_name": "澳門特別行政區成立紀念日"
   },
   {
    "date": "2027-01-01",
-   "name": "元旦"
+   "name": "New Year's Day",
+   "local_name": "元旦"
   },
   {
    "date": "2027-02-06",
-   "name": "農曆正月初一"
+   "name": "Lunar New Year's Day",
+   "local_name": "農曆正月初一"
   },
   {
    "date": "2027-02-07",
-   "name": "農曆正月初二"
+   "name": "The second day of Lunar New Year",
+   "local_name": "農曆正月初二"
   },
   {
    "date": "2027-02-08",
-   "name": "農曆正月初三"
+   "name": "The third day of Lunar New Year",
+   "local_name": "農曆正月初三"
   },
   {
    "date": "2027-04-05",
-   "name": "清明節"
+   "name": "Ching Ming Festival",
+   "local_name": "清明節"
   },
   {
    "date": "2027-05-01",
-   "name": "勞動節"
+   "name": "Labour Day",
+   "local_name": "勞動節"
   },
   {
    "date": "2027-09-16",
-   "name": "中秋節翌日"
+   "name": "The Day following Chong Chao (Mid-Autumn) Festival",
+   "local_name": "中秋節翌日"
   },
   {
    "date": "2027-10-01",
-   "name": "中華人民共和國國慶日"
+   "name": "National Day of the People's Republic of China",
+   "local_name": "中華人民共和國國慶日"
   },
   {
    "date": "2027-10-08",
-   "name": "重陽節"
+   "name": "Chung Yeung Festival (Festival of Ancestors)",
+   "local_name": "重陽節"
   },
   {
    "date": "2027-12-20",
-   "name": "澳門特別行政區成立紀念日"
+   "name": "Macao S.A.R. Establishment Day",
+   "local_name": "澳門特別行政區成立紀念日"
   }
  ]
 }

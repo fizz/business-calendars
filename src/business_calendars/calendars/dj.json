@@ -15,159 +15,198 @@
  "holidays": [
   {
    "date": "2025-01-01",
-   "name": "Nouvel an"
+   "name": "New Year's Day",
+   "local_name": "Nouvel an"
   },
   {
    "date": "2025-01-27",
-   "name": "Al Isra et Al Mirague (estimé)"
+   "name": "Isra' and Mi'raj (estimated)",
+   "local_name": "Al Isra et Al Mirague (estimé)"
   },
   {
    "date": "2025-03-30",
-   "name": "Eid al-Fitr (estimé)"
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "Eid al-Fitr (estimé)"
   },
   {
    "date": "2025-03-31",
-   "name": "Eid al-Fitr deuxième jour (estimé)"
+   "name": "Eid al-Fitr Holiday (estimated)",
+   "local_name": "Eid al-Fitr deuxième jour (estimé)"
   },
   {
    "date": "2025-05-01",
-   "name": "Fête du travail"
+   "name": "Labor Day",
+   "local_name": "Fête du travail"
   },
   {
    "date": "2025-06-05",
-   "name": "Arafat (estimé)"
+   "name": "Day of Arafah (estimated)",
+   "local_name": "Arafat (estimé)"
   },
   {
    "date": "2025-06-06",
-   "name": "Eid al-Adha (estimé)"
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "Eid al-Adha (estimé)"
   },
   {
    "date": "2025-06-07",
-   "name": "Eid al-Adha deuxième jour (estimé)"
+   "name": "Eid al-Adha Holiday (estimated)",
+   "local_name": "Eid al-Adha deuxième jour (estimé)"
   },
   {
    "date": "2025-06-26",
-   "name": "Nouvel an musulman (estimé)"
+   "name": "Islamic New Year (estimated)",
+   "local_name": "Nouvel an musulman (estimé)"
   },
   {
    "date": "2025-06-27",
-   "name": "Fête de l'indépendance"
+   "name": "Independence Day",
+   "local_name": "Fête de l'indépendance"
   },
   {
    "date": "2025-06-28",
-   "name": "Fête de l'indépendance deuxième jour"
+   "name": "Independence Day Holiday",
+   "local_name": "Fête de l'indépendance deuxième jour"
   },
   {
    "date": "2025-09-04",
-   "name": "Anniversaire du prophète Muhammad (estimé)"
+   "name": "Prophet Muhammad's Birthday (estimated)",
+   "local_name": "Anniversaire du prophète Muhammad (estimé)"
   },
   {
    "date": "2025-12-25",
-   "name": "Noël"
+   "name": "Christmas Day",
+   "local_name": "Noël"
   },
   {
    "date": "2026-01-01",
-   "name": "Nouvel an"
+   "name": "New Year's Day",
+   "local_name": "Nouvel an"
   },
   {
    "date": "2026-01-16",
-   "name": "Al Isra et Al Mirague (estimé)"
+   "name": "Isra' and Mi'raj (estimated)",
+   "local_name": "Al Isra et Al Mirague (estimé)"
   },
   {
    "date": "2026-03-20",
-   "name": "Eid al-Fitr (estimé)"
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "Eid al-Fitr (estimé)"
   },
   {
    "date": "2026-03-21",
-   "name": "Eid al-Fitr deuxième jour (estimé)"
+   "name": "Eid al-Fitr Holiday (estimated)",
+   "local_name": "Eid al-Fitr deuxième jour (estimé)"
   },
   {
    "date": "2026-05-01",
-   "name": "Fête du travail"
+   "name": "Labor Day",
+   "local_name": "Fête du travail"
   },
   {
    "date": "2026-05-26",
-   "name": "Arafat (estimé)"
+   "name": "Day of Arafah (estimated)",
+   "local_name": "Arafat (estimé)"
   },
   {
    "date": "2026-05-27",
-   "name": "Eid al-Adha (estimé)"
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "Eid al-Adha (estimé)"
   },
   {
    "date": "2026-05-28",
-   "name": "Eid al-Adha deuxième jour (estimé)"
+   "name": "Eid al-Adha Holiday (estimated)",
+   "local_name": "Eid al-Adha deuxième jour (estimé)"
   },
   {
    "date": "2026-06-16",
-   "name": "Nouvel an musulman (estimé)"
+   "name": "Islamic New Year (estimated)",
+   "local_name": "Nouvel an musulman (estimé)"
   },
   {
    "date": "2026-06-27",
-   "name": "Fête de l'indépendance"
+   "name": "Independence Day",
+   "local_name": "Fête de l'indépendance"
   },
   {
    "date": "2026-06-28",
-   "name": "Fête de l'indépendance deuxième jour"
+   "name": "Independence Day Holiday",
+   "local_name": "Fête de l'indépendance deuxième jour"
   },
   {
    "date": "2026-08-25",
-   "name": "Anniversaire du prophète Muhammad (estimé)"
+   "name": "Prophet Muhammad's Birthday (estimated)",
+   "local_name": "Anniversaire du prophète Muhammad (estimé)"
   },
   {
    "date": "2026-12-25",
-   "name": "Noël"
+   "name": "Christmas Day",
+   "local_name": "Noël"
   },
   {
    "date": "2027-01-01",
-   "name": "Nouvel an"
+   "name": "New Year's Day",
+   "local_name": "Nouvel an"
   },
   {
    "date": "2027-01-05",
-   "name": "Al Isra et Al Mirague (estimé)"
+   "name": "Isra' and Mi'raj (estimated)",
+   "local_name": "Al Isra et Al Mirague (estimé)"
   },
   {
    "date": "2027-03-09",
-   "name": "Eid al-Fitr (estimé)"
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "Eid al-Fitr (estimé)"
   },
   {
    "date": "2027-03-10",
-   "name": "Eid al-Fitr deuxième jour (estimé)"
+   "name": "Eid al-Fitr Holiday (estimated)",
+   "local_name": "Eid al-Fitr deuxième jour (estimé)"
   },
   {
    "date": "2027-05-01",
-   "name": "Fête du travail"
+   "name": "Labor Day",
+   "local_name": "Fête du travail"
   },
   {
    "date": "2027-05-15",
-   "name": "Arafat (estimé)"
+   "name": "Day of Arafah (estimated)",
+   "local_name": "Arafat (estimé)"
   },
   {
    "date": "2027-05-16",
-   "name": "Eid al-Adha (estimé)"
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "Eid al-Adha (estimé)"
   },
   {
    "date": "2027-05-17",
-   "name": "Eid al-Adha deuxième jour (estimé)"
+   "name": "Eid al-Adha Holiday (estimated)",
+   "local_name": "Eid al-Adha deuxième jour (estimé)"
   },
   {
    "date": "2027-06-06",
-   "name": "Nouvel an musulman (estimé)"
+   "name": "Islamic New Year (estimated)",
+   "local_name": "Nouvel an musulman (estimé)"
   },
   {
    "date": "2027-06-27",
-   "name": "Fête de l'indépendance"
+   "name": "Independence Day",
+   "local_name": "Fête de l'indépendance"
   },
   {
    "date": "2027-06-28",
-   "name": "Fête de l'indépendance deuxième jour"
+   "name": "Independence Day Holiday",
+   "local_name": "Fête de l'indépendance deuxième jour"
   },
   {
    "date": "2027-08-14",
-   "name": "Anniversaire du prophète Muhammad (estimé)"
+   "name": "Prophet Muhammad's Birthday (estimated)",
+   "local_name": "Anniversaire du prophète Muhammad (estimé)"
   },
   {
    "date": "2027-12-25",
-   "name": "Al Isra et Al Mirague (estimé); Noël"
+   "name": "Christmas Day; Isra' and Mi'raj (estimated)",
+   "local_name": "Al Isra et Al Mirague (estimé); Noël"
   }
  ]
 }

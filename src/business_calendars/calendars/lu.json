@@ -15,135 +15,168 @@
  "holidays": [
   {
    "date": "2025-01-01",
-   "name": "Neijoerschdag"
+   "name": "New Year's Day",
+   "local_name": "Neijoerschdag"
   },
   {
    "date": "2025-04-21",
-   "name": "Ouschterméindeg"
+   "name": "Easter Monday",
+   "local_name": "Ouschterméindeg"
   },
   {
    "date": "2025-05-01",
-   "name": "Dag vun der Aarbecht"
+   "name": "Labor Day",
+   "local_name": "Dag vun der Aarbecht"
   },
   {
    "date": "2025-05-09",
-   "name": "Europadag"
+   "name": "Europe Day",
+   "local_name": "Europadag"
   },
   {
    "date": "2025-05-29",
-   "name": "Christi Himmelfaart"
+   "name": "Ascension Day",
+   "local_name": "Christi Himmelfaart"
   },
   {
    "date": "2025-06-09",
-   "name": "Péngschtméindeg"
+   "name": "Pentecost Monday",
+   "local_name": "Péngschtméindeg"
   },
   {
    "date": "2025-06-23",
-   "name": "Nationalfeierdag"
+   "name": "National Day",
+   "local_name": "Nationalfeierdag"
   },
   {
    "date": "2025-08-15",
-   "name": "Léiffrawëschdag"
+   "name": "Assumption Day",
+   "local_name": "Léiffrawëschdag"
   },
   {
    "date": "2025-11-01",
-   "name": "Allerhellgen"
+   "name": "All Saints' Day",
+   "local_name": "Allerhellgen"
   },
   {
    "date": "2025-12-25",
-   "name": "Chrëschtdag"
+   "name": "Christmas Day",
+   "local_name": "Chrëschtdag"
   },
   {
    "date": "2025-12-26",
-   "name": "Stiefesdag"
+   "name": "Saint Stephen's Day",
+   "local_name": "Stiefesdag"
   },
   {
    "date": "2026-01-01",
-   "name": "Neijoerschdag"
+   "name": "New Year's Day",
+   "local_name": "Neijoerschdag"
   },
   {
    "date": "2026-04-06",
-   "name": "Ouschterméindeg"
+   "name": "Easter Monday",
+   "local_name": "Ouschterméindeg"
   },
   {
    "date": "2026-05-01",
-   "name": "Dag vun der Aarbecht"
+   "name": "Labor Day",
+   "local_name": "Dag vun der Aarbecht"
   },
   {
    "date": "2026-05-09",
-   "name": "Europadag"
+   "name": "Europe Day",
+   "local_name": "Europadag"
   },
   {
    "date": "2026-05-14",
-   "name": "Christi Himmelfaart"
+   "name": "Ascension Day",
+   "local_name": "Christi Himmelfaart"
   },
   {
    "date": "2026-05-25",
-   "name": "Péngschtméindeg"
+   "name": "Pentecost Monday",
+   "local_name": "Péngschtméindeg"
   },
   {
    "date": "2026-06-23",
-   "name": "Nationalfeierdag"
+   "name": "National Day",
+   "local_name": "Nationalfeierdag"
   },
   {
    "date": "2026-08-15",
-   "name": "Léiffrawëschdag"
+   "name": "Assumption Day",
+   "local_name": "Léiffrawëschdag"
   },
   {
    "date": "2026-11-01",
-   "name": "Allerhellgen"
+   "name": "All Saints' Day",
+   "local_name": "Allerhellgen"
   },
   {
    "date": "2026-12-25",
-   "name": "Chrëschtdag"
+   "name": "Christmas Day",
+   "local_name": "Chrëschtdag"
   },
   {
    "date": "2026-12-26",
-   "name": "Stiefesdag"
+   "name": "Saint Stephen's Day",
+   "local_name": "Stiefesdag"
   },
   {
    "date": "2027-01-01",
-   "name": "Neijoerschdag"
+   "name": "New Year's Day",
+   "local_name": "Neijoerschdag"
   },
   {
    "date": "2027-03-29",
-   "name": "Ouschterméindeg"
+   "name": "Easter Monday",
+   "local_name": "Ouschterméindeg"
   },
   {
    "date": "2027-05-01",
-   "name": "Dag vun der Aarbecht"
+   "name": "Labor Day",
+   "local_name": "Dag vun der Aarbecht"
   },
   {
    "date": "2027-05-06",
-   "name": "Christi Himmelfaart"
+   "name": "Ascension Day",
+   "local_name": "Christi Himmelfaart"
   },
   {
    "date": "2027-05-09",
-   "name": "Europadag"
+   "name": "Europe Day",
+   "local_name": "Europadag"
   },
   {
    "date": "2027-05-17",
-   "name": "Péngschtméindeg"
+   "name": "Pentecost Monday",
+   "local_name": "Péngschtméindeg"
   },
   {
    "date": "2027-06-23",
-   "name": "Nationalfeierdag"
+   "name": "National Day",
+   "local_name": "Nationalfeierdag"
   },
   {
    "date": "2027-08-15",
-   "name": "Léiffrawëschdag"
+   "name": "Assumption Day",
+   "local_name": "Léiffrawëschdag"
   },
   {
    "date": "2027-11-01",
-   "name": "Allerhellgen"
+   "name": "All Saints' Day",
+   "local_name": "Allerhellgen"
   },
   {
    "date": "2027-12-25",
-   "name": "Chrëschtdag"
+   "name": "Christmas Day",
+   "local_name": "Chrëschtdag"
   },
   {
    "date": "2027-12-26",
-   "name": "Stiefesdag"
+   "name": "Saint Stephen's Day",
+   "local_name": "Stiefesdag"
   }
  ]
 }

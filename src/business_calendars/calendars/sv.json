@@ -15,135 +15,168 @@
  "holidays": [
   {
    "date": "2025-01-01",
-   "name": "Año Nuevo"
+   "name": "New Year's Day",
+   "local_name": "Año Nuevo"
   },
   {
    "date": "2025-04-17",
-   "name": "Jueves Santo"
+   "name": "Maundy Thursday",
+   "local_name": "Jueves Santo"
   },
   {
    "date": "2025-04-18",
-   "name": "Viernes Santo"
+   "name": "Good Friday",
+   "local_name": "Viernes Santo"
   },
   {
    "date": "2025-04-19",
-   "name": "Sábado Santo"
+   "name": "Holy Saturday",
+   "local_name": "Sábado Santo"
   },
   {
    "date": "2025-05-01",
-   "name": "Día del Trabajo"
+   "name": "Labor Day",
+   "local_name": "Día del Trabajo"
   },
   {
    "date": "2025-05-10",
-   "name": "Día de la Madre"
+   "name": "Mother's Day",
+   "local_name": "Día de la Madre"
   },
   {
    "date": "2025-06-17",
-   "name": "Día del Padre"
+   "name": "Father's Day",
+   "local_name": "Día del Padre"
   },
   {
    "date": "2025-08-06",
-   "name": "Celebración del Divino Salvador del Mundo"
+   "name": "Celebrations of San Salvador",
+   "local_name": "Celebración del Divino Salvador del Mundo"
   },
   {
    "date": "2025-09-15",
-   "name": "Día de la Independencia"
+   "name": "Independence Day",
+   "local_name": "Día de la Independencia"
   },
   {
    "date": "2025-11-02",
-   "name": "Día de los Difuntos"
+   "name": "All Souls' Day",
+   "local_name": "Día de los Difuntos"
   },
   {
    "date": "2025-12-25",
-   "name": "Navidad"
+   "name": "Christmas Day",
+   "local_name": "Navidad"
   },
   {
    "date": "2026-01-01",
-   "name": "Año Nuevo"
+   "name": "New Year's Day",
+   "local_name": "Año Nuevo"
   },
   {
    "date": "2026-04-02",
-   "name": "Jueves Santo"
+   "name": "Maundy Thursday",
+   "local_name": "Jueves Santo"
   },
   {
    "date": "2026-04-03",
-   "name": "Viernes Santo"
+   "name": "Good Friday",
+   "local_name": "Viernes Santo"
   },
   {
    "date": "2026-04-04",
-   "name": "Sábado Santo"
+   "name": "Holy Saturday",
+   "local_name": "Sábado Santo"
   },
   {
    "date": "2026-05-01",
-   "name": "Día del Trabajo"
+   "name": "Labor Day",
+   "local_name": "Día del Trabajo"
   },
   {
    "date": "2026-05-10",
-   "name": "Día de la Madre"
+   "name": "Mother's Day",
+   "local_name": "Día de la Madre"
   },
   {
    "date": "2026-06-17",
-   "name": "Día del Padre"
+   "name": "Father's Day",
+   "local_name": "Día del Padre"
   },
   {
    "date": "2026-08-06",
-   "name": "Celebración del Divino Salvador del Mundo"
+   "name": "Celebrations of San Salvador",
+   "local_name": "Celebración del Divino Salvador del Mundo"
   },
   {
    "date": "2026-09-15",
-   "name": "Día de la Independencia"
+   "name": "Independence Day",
+   "local_name": "Día de la Independencia"
   },
   {
    "date": "2026-11-02",
-   "name": "Día de los Difuntos"
+   "name": "All Souls' Day",
+   "local_name": "Día de los Difuntos"
   },
   {
    "date": "2026-12-25",
-   "name": "Navidad"
+   "name": "Christmas Day",
+   "local_name": "Navidad"
   },
   {
    "date": "2027-01-01",
-   "name": "Año Nuevo"
+   "name": "New Year's Day",
+   "local_name": "Año Nuevo"
   },
   {
    "date": "2027-03-25",
-   "name": "Jueves Santo"
+   "name": "Maundy Thursday",
+   "local_name": "Jueves Santo"
   },
   {
    "date": "2027-03-26",
-   "name": "Viernes Santo"
+   "name": "Good Friday",
+   "local_name": "Viernes Santo"
   },
   {
    "date": "2027-03-27",
-   "name": "Sábado Santo"
+   "name": "Holy Saturday",
+   "local_name": "Sábado Santo"
   },
   {
    "date": "2027-05-01",
-   "name": "Día del Trabajo"
+   "name": "Labor Day",
+   "local_name": "Día del Trabajo"
   },
   {
    "date": "2027-05-10",
-   "name": "Día de la Madre"
+   "name": "Mother's Day",
+   "local_name": "Día de la Madre"
   },
   {
    "date": "2027-06-17",
-   "name": "Día del Padre"
+   "name": "Father's Day",
+   "local_name": "Día del Padre"
   },
   {
    "date": "2027-08-06",
-   "name": "Celebración del Divino Salvador del Mundo"
+   "name": "Celebrations of San Salvador",
+   "local_name": "Celebración del Divino Salvador del Mundo"
   },
   {
    "date": "2027-09-15",
-   "name": "Día de la Independencia"
+   "name": "Independence Day",
+   "local_name": "Día de la Independencia"
   },
   {
    "date": "2027-11-02",
-   "name": "Día de los Difuntos"
+   "name": "All Souls' Day",
+   "local_name": "Día de los Difuntos"
   },
   {
    "date": "2027-12-25",
-   "name": "Navidad"
+   "name": "Christmas Day",
+   "local_name": "Navidad"
   }
  ]
 }

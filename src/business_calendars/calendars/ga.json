@@ -15,207 +15,258 @@
  "holidays": [
   {
    "date": "2025-01-01",
-   "name": "Jour de l'an"
+   "name": "New Year's Day",
+   "local_name": "Jour de l'an"
   },
   {
    "date": "2025-03-30",
-   "name": "Fin du Ramadan"
+   "name": "Eid al-Fitr",
+   "local_name": "Fin du Ramadan"
   },
   {
    "date": "2025-04-11",
-   "name": "Jour férié"
+   "name": "Public Holiday",
+   "local_name": "Jour férié"
   },
   {
    "date": "2025-04-12",
-   "name": "Jour férié"
+   "name": "Public Holiday",
+   "local_name": "Jour férié"
   },
   {
    "date": "2025-04-17",
-   "name": "Journée des droits de la femme"
+   "name": "Women's Rights Day",
+   "local_name": "Journée des droits de la femme"
   },
   {
    "date": "2025-04-20",
-   "name": "Pâques"
+   "name": "Easter Sunday",
+   "local_name": "Pâques"
   },
   {
    "date": "2025-04-21",
-   "name": "Lundi de Pâques"
+   "name": "Easter Monday",
+   "local_name": "Lundi de Pâques"
   },
   {
    "date": "2025-05-01",
-   "name": "Fête du Travail"
+   "name": "Labor Day",
+   "local_name": "Fête du Travail"
   },
   {
    "date": "2025-05-02",
-   "name": "Jour férié"
+   "name": "Public Holiday",
+   "local_name": "Jour férié"
   },
   {
    "date": "2025-05-29",
-   "name": "Ascension"
+   "name": "Ascension Day",
+   "local_name": "Ascension"
   },
   {
    "date": "2025-06-06",
-   "name": "Fête du sacrifice"
+   "name": "Eid al-Adha",
+   "local_name": "Fête du sacrifice"
   },
   {
    "date": "2025-06-08",
-   "name": "Pentecôte"
+   "name": "Pentecost",
+   "local_name": "Pentecôte"
   },
   {
    "date": "2025-06-09",
-   "name": "Lundi de Pentecôte"
+   "name": "Pentecost Monday",
+   "local_name": "Lundi de Pentecôte"
   },
   {
    "date": "2025-08-15",
-   "name": "Assomption de Marie"
+   "name": "Assumption Day",
+   "local_name": "Assomption de Marie"
   },
   {
    "date": "2025-08-16",
-   "name": "Jour de l'indépendance"
+   "name": "Independence Day",
+   "local_name": "Jour de l'indépendance"
   },
   {
    "date": "2025-08-17",
-   "name": "Fête de l'indépendance"
+   "name": "Independence Day Holiday",
+   "local_name": "Fête de l'indépendance"
   },
   {
    "date": "2025-08-30",
-   "name": "Journée de la Libération"
+   "name": "Liberation Day",
+   "local_name": "Journée de la Libération"
   },
   {
    "date": "2025-09-27",
-   "name": "Jour férié"
+   "name": "Public Holiday",
+   "local_name": "Jour férié"
   },
   {
    "date": "2025-11-01",
-   "name": "Toussaint"
+   "name": "All Saints' Day",
+   "local_name": "Toussaint"
   },
   {
    "date": "2025-12-25",
-   "name": "Noël"
+   "name": "Christmas Day",
+   "local_name": "Noël"
   },
   {
    "date": "2026-01-01",
-   "name": "Jour de l'an"
+   "name": "New Year's Day",
+   "local_name": "Jour de l'an"
   },
   {
    "date": "2026-03-20",
-   "name": "Fin du Ramadan (estimé)"
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "Fin du Ramadan (estimé)"
   },
   {
    "date": "2026-04-05",
-   "name": "Pâques"
+   "name": "Easter Sunday",
+   "local_name": "Pâques"
   },
   {
    "date": "2026-04-06",
-   "name": "Lundi de Pâques"
+   "name": "Easter Monday",
+   "local_name": "Lundi de Pâques"
   },
   {
    "date": "2026-04-17",
-   "name": "Journée des droits de la femme"
+   "name": "Women's Rights Day",
+   "local_name": "Journée des droits de la femme"
   },
   {
    "date": "2026-05-01",
-   "name": "Fête du Travail"
+   "name": "Labor Day",
+   "local_name": "Fête du Travail"
   },
   {
    "date": "2026-05-14",
-   "name": "Ascension"
+   "name": "Ascension Day",
+   "local_name": "Ascension"
   },
   {
    "date": "2026-05-24",
-   "name": "Pentecôte"
+   "name": "Pentecost",
+   "local_name": "Pentecôte"
   },
   {
    "date": "2026-05-25",
-   "name": "Lundi de Pentecôte"
+   "name": "Pentecost Monday",
+   "local_name": "Lundi de Pentecôte"
   },
   {
    "date": "2026-05-27",
-   "name": "Fête du sacrifice (estimé)"
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "Fête du sacrifice (estimé)"
   },
   {
    "date": "2026-08-15",
-   "name": "Assomption de Marie"
+   "name": "Assumption Day",
+   "local_name": "Assomption de Marie"
   },
   {
    "date": "2026-08-16",
-   "name": "Jour de l'indépendance"
+   "name": "Independence Day",
+   "local_name": "Jour de l'indépendance"
   },
   {
    "date": "2026-08-17",
-   "name": "Fête de l'indépendance"
+   "name": "Independence Day Holiday",
+   "local_name": "Fête de l'indépendance"
   },
   {
    "date": "2026-08-30",
-   "name": "Journée de la Libération"
+   "name": "Liberation Day",
+   "local_name": "Journée de la Libération"
   },
   {
    "date": "2026-11-01",
-   "name": "Toussaint"
+   "name": "All Saints' Day",
+   "local_name": "Toussaint"
   },
   {
    "date": "2026-12-25",
-   "name": "Noël"
+   "name": "Christmas Day",
+   "local_name": "Noël"
   },
   {
    "date": "2027-01-01",
-   "name": "Jour de l'an"
+   "name": "New Year's Day",
+   "local_name": "Jour de l'an"
   },
   {
    "date": "2027-03-09",
-   "name": "Fin du Ramadan (estimé)"
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "Fin du Ramadan (estimé)"
   },
   {
    "date": "2027-03-28",
-   "name": "Pâques"
+   "name": "Easter Sunday",
+   "local_name": "Pâques"
   },
   {
    "date": "2027-03-29",
-   "name": "Lundi de Pâques"
+   "name": "Easter Monday",
+   "local_name": "Lundi de Pâques"
   },
   {
    "date": "2027-04-17",
-   "name": "Journée des droits de la femme"
+   "name": "Women's Rights Day",
+   "local_name": "Journée des droits de la femme"
   },
   {
    "date": "2027-05-01",
-   "name": "Fête du Travail"
+   "name": "Labor Day",
+   "local_name": "Fête du Travail"
   },
   {
    "date": "2027-05-06",
-   "name": "Ascension"
+   "name": "Ascension Day",
+   "local_name": "Ascension"
   },
   {
    "date": "2027-05-16",
-   "name": "Fête du sacrifice (estimé); Pentecôte"
+   "name": "Eid al-Adha (estimated); Pentecost",
+   "local_name": "Fête du sacrifice (estimé); Pentecôte"
   },
   {
    "date": "2027-05-17",
-   "name": "Lundi de Pentecôte"
+   "name": "Pentecost Monday",
+   "local_name": "Lundi de Pentecôte"
   },
   {
    "date": "2027-08-15",
-   "name": "Assomption de Marie"
+   "name": "Assumption Day",
+   "local_name": "Assomption de Marie"
   },
   {
    "date": "2027-08-16",
-   "name": "Jour de l'indépendance"
+   "name": "Independence Day",
+   "local_name": "Jour de l'indépendance"
   },
   {
    "date": "2027-08-17",
-   "name": "Fête de l'indépendance"
+   "name": "Independence Day Holiday",
+   "local_name": "Fête de l'indépendance"
   },
   {
    "date": "2027-08-30",
-   "name": "Journée de la Libération"
+   "name": "Liberation Day",
+   "local_name": "Journée de la Libération"
   },
   {
    "date": "2027-11-01",
-   "name": "Toussaint"
+   "name": "All Saints' Day",
+   "local_name": "Toussaint"
   },
   {
    "date": "2027-12-25",
-   "name": "Noël"
+   "name": "Christmas Day",
+   "local_name": "Noël"
   }
  ]
 }

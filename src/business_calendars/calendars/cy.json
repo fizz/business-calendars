@@ -15,183 +15,228 @@
  "holidays": [
   {
    "date": "2025-01-01",
-   "name": "Πρωτοχρονιά"
+   "name": "New Year's Day",
+   "local_name": "Πρωτοχρονιά"
   },
   {
    "date": "2025-01-06",
-   "name": "Ημέρα των Θεοφανίων"
+   "name": "Epiphany",
+   "local_name": "Ημέρα των Θεοφανίων"
   },
   {
    "date": "2025-03-03",
-   "name": "Καθαρά Δευτέρα"
+   "name": "Green Monday",
+   "local_name": "Καθαρά Δευτέρα"
   },
   {
    "date": "2025-03-25",
-   "name": "Ημέρα της Ελληνικής Ανεξαρτησίας"
+   "name": "Greek Independence Day",
+   "local_name": "Ημέρα της Ελληνικής Ανεξαρτησίας"
   },
   {
    "date": "2025-04-01",
-   "name": "Εθνική Ημέρα Κύπρου"
+   "name": "Cyprus National Day",
+   "local_name": "Εθνική Ημέρα Κύπρου"
   },
   {
    "date": "2025-04-18",
-   "name": "Μεγάλη Παρασκευή"
+   "name": "Good Friday",
+   "local_name": "Μεγάλη Παρασκευή"
   },
   {
    "date": "2025-04-20",
-   "name": "Κυριακή του Πάσχα"
+   "name": "Easter Sunday",
+   "local_name": "Κυριακή του Πάσχα"
   },
   {
    "date": "2025-04-21",
-   "name": "Δευτέρα της Διακαινησίμου"
+   "name": "Easter Monday",
+   "local_name": "Δευτέρα της Διακαινησίμου"
   },
   {
    "date": "2025-05-01",
-   "name": "Πρωτομαγιά"
+   "name": "Labour Day",
+   "local_name": "Πρωτομαγιά"
   },
   {
    "date": "2025-06-09",
-   "name": "Δευτέρα του Αγίου Πνεύματος"
+   "name": "Pentecost",
+   "local_name": "Δευτέρα του Αγίου Πνεύματος"
   },
   {
    "date": "2025-08-15",
-   "name": "Κοίμηση της Θεοτόκου"
+   "name": "Dormition of the Mother of God",
+   "local_name": "Κοίμηση της Θεοτόκου"
   },
   {
    "date": "2025-10-01",
-   "name": "Ημέρα της Κυπριακής Ανεξαρτησίας"
+   "name": "Cyprus Independence Day",
+   "local_name": "Ημέρα της Κυπριακής Ανεξαρτησίας"
   },
   {
    "date": "2025-10-28",
-   "name": "Ημέρα του Όχι"
+   "name": "Ohi Day",
+   "local_name": "Ημέρα του Όχι"
   },
   {
    "date": "2025-12-25",
-   "name": "Χριστούγεννα"
+   "name": "Christmas Day",
+   "local_name": "Χριστούγεννα"
   },
   {
    "date": "2025-12-26",
-   "name": "Επομένη Χριστουγέννων"
+   "name": "Day After Christmas",
+   "local_name": "Επομένη Χριστουγέννων"
   },
   {
    "date": "2026-01-01",
-   "name": "Πρωτοχρονιά"
+   "name": "New Year's Day",
+   "local_name": "Πρωτοχρονιά"
   },
   {
    "date": "2026-01-06",
-   "name": "Ημέρα των Θεοφανίων"
+   "name": "Epiphany",
+   "local_name": "Ημέρα των Θεοφανίων"
   },
   {
    "date": "2026-02-23",
-   "name": "Καθαρά Δευτέρα"
+   "name": "Green Monday",
+   "local_name": "Καθαρά Δευτέρα"
   },
   {
    "date": "2026-03-25",
-   "name": "Ημέρα της Ελληνικής Ανεξαρτησίας"
+   "name": "Greek Independence Day",
+   "local_name": "Ημέρα της Ελληνικής Ανεξαρτησίας"
   },
   {
    "date": "2026-04-01",
-   "name": "Εθνική Ημέρα Κύπρου"
+   "name": "Cyprus National Day",
+   "local_name": "Εθνική Ημέρα Κύπρου"
   },
   {
    "date": "2026-04-10",
-   "name": "Μεγάλη Παρασκευή"
+   "name": "Good Friday",
+   "local_name": "Μεγάλη Παρασκευή"
   },
   {
    "date": "2026-04-12",
-   "name": "Κυριακή του Πάσχα"
+   "name": "Easter Sunday",
+   "local_name": "Κυριακή του Πάσχα"
   },
   {
    "date": "2026-04-13",
-   "name": "Δευτέρα της Διακαινησίμου"
+   "name": "Easter Monday",
+   "local_name": "Δευτέρα της Διακαινησίμου"
   },
   {
    "date": "2026-05-01",
-   "name": "Πρωτομαγιά"
+   "name": "Labour Day",
+   "local_name": "Πρωτομαγιά"
   },
   {
    "date": "2026-06-01",
-   "name": "Δευτέρα του Αγίου Πνεύματος"
+   "name": "Pentecost",
+   "local_name": "Δευτέρα του Αγίου Πνεύματος"
   },
   {
    "date": "2026-08-15",
-   "name": "Κοίμηση της Θεοτόκου"
+   "name": "Dormition of the Mother of God",
+   "local_name": "Κοίμηση της Θεοτόκου"
   },
   {
    "date": "2026-10-01",
-   "name": "Ημέρα της Κυπριακής Ανεξαρτησίας"
+   "name": "Cyprus Independence Day",
+   "local_name": "Ημέρα της Κυπριακής Ανεξαρτησίας"
   },
   {
    "date": "2026-10-28",
-   "name": "Ημέρα του Όχι"
+   "name": "Ohi Day",
+   "local_name": "Ημέρα του Όχι"
   },
   {
    "date": "2026-12-25",
-   "name": "Χριστούγεννα"
+   "name": "Christmas Day",
+   "local_name": "Χριστούγεννα"
   },
   {
    "date": "2026-12-26",
-   "name": "Επομένη Χριστουγέννων"
+   "name": "Day After Christmas",
+   "local_name": "Επομένη Χριστουγέννων"
   },
   {
    "date": "2027-01-01",
-   "name": "Πρωτοχρονιά"
+   "name": "New Year's Day",
+   "local_name": "Πρωτοχρονιά"
   },
   {
    "date": "2027-01-06",
-   "name": "Ημέρα των Θεοφανίων"
+   "name": "Epiphany",
+   "local_name": "Ημέρα των Θεοφανίων"
   },
   {
    "date": "2027-03-15",
-   "name": "Καθαρά Δευτέρα"
+   "name": "Green Monday",
+   "local_name": "Καθαρά Δευτέρα"
   },
   {
    "date": "2027-03-25",
-   "name": "Ημέρα της Ελληνικής Ανεξαρτησίας"
+   "name": "Greek Independence Day",
+   "local_name": "Ημέρα της Ελληνικής Ανεξαρτησίας"
   },
   {
    "date": "2027-04-01",
-   "name": "Εθνική Ημέρα Κύπρου"
+   "name": "Cyprus National Day",
+   "local_name": "Εθνική Ημέρα Κύπρου"
   },
   {
    "date": "2027-04-30",
-   "name": "Μεγάλη Παρασκευή"
+   "name": "Good Friday",
+   "local_name": "Μεγάλη Παρασκευή"
   },
   {
    "date": "2027-05-01",
-   "name": "Πρωτομαγιά"
+   "name": "Labour Day",
+   "local_name": "Πρωτομαγιά"
   },
   {
    "date": "2027-05-02",
-   "name": "Κυριακή του Πάσχα"
+   "name": "Easter Sunday",
+   "local_name": "Κυριακή του Πάσχα"
   },
   {
    "date": "2027-05-03",
-   "name": "Δευτέρα της Διακαινησίμου"
+   "name": "Easter Monday",
+   "local_name": "Δευτέρα της Διακαινησίμου"
   },
   {
    "date": "2027-06-21",
-   "name": "Δευτέρα του Αγίου Πνεύματος"
+   "name": "Pentecost",
+   "local_name": "Δευτέρα του Αγίου Πνεύματος"
   },
   {
    "date": "2027-08-15",
-   "name": "Κοίμηση της Θεοτόκου"
+   "name": "Dormition of the Mother of God",
+   "local_name": "Κοίμηση της Θεοτόκου"
   },
   {
    "date": "2027-10-01",
-   "name": "Ημέρα της Κυπριακής Ανεξαρτησίας"
+   "name": "Cyprus Independence Day",
+   "local_name": "Ημέρα της Κυπριακής Ανεξαρτησίας"
   },
   {
    "date": "2027-10-28",
-   "name": "Ημέρα του Όχι"
+   "name": "Ohi Day",
+   "local_name": "Ημέρα του Όχι"
   },
   {
    "date": "2027-12-25",
-   "name": "Χριστούγεννα"
+   "name": "Christmas Day",
+   "local_name": "Χριστούγεννα"
   },
   {
    "date": "2027-12-26",
-   "name": "Επομένη Χριστουγέννων"
+   "name": "Day After Christmas",
+   "local_name": "Επομένη Χριστουγέννων"
   }
  ]
 }

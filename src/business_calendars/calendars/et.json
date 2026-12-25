@@ -15,147 +15,183 @@
  "holidays": [
   {
    "date": "2025-01-07",
-   "name": "የገና ወይም የልደት በዓል"
+   "name": "Christmas Holiday",
+   "local_name": "የገና ወይም የልደት በዓል"
   },
   {
    "date": "2025-01-19",
-   "name": "የጥምቀት በዓል"
+   "name": "Epiphany",
+   "local_name": "የጥምቀት በዓል"
   },
   {
    "date": "2025-03-02",
-   "name": "የአድዋ ድል በዓል"
+   "name": "Adwa Victory Day",
+   "local_name": "የአድዋ ድል በዓል"
   },
   {
    "date": "2025-03-30",
-   "name": "የኢድ አልፈጥር"
+   "name": "Eid al-Fitr",
+   "local_name": "የኢድ አልፈጥር"
   },
   {
    "date": "2025-04-18",
-   "name": "የስቅለት በዓል"
+   "name": "Good Friday",
+   "local_name": "የስቅለት በዓል"
   },
   {
    "date": "2025-04-20",
-   "name": "የትንሳኤ(ፋሲካ) በዓል"
+   "name": "Easter",
+   "local_name": "የትንሳኤ(ፋሲካ) በዓል"
   },
   {
    "date": "2025-05-01",
-   "name": "የዓለም የሠራተኞች (የላብአደሮች) ቀን"
+   "name": "International Workers' Day",
+   "local_name": "የዓለም የሠራተኞች (የላብአደሮች) ቀን"
   },
   {
    "date": "2025-05-05",
-   "name": "የአርበኞች (የድል) ቀን በዓል"
+   "name": "Ethiopian Patriots' Victory Day",
+   "local_name": "የአርበኞች (የድል) ቀን በዓል"
   },
   {
    "date": "2025-06-06",
-   "name": "የኢድ አልአድሃ (አረፋ)"
+   "name": "Eid al-Adha",
+   "local_name": "የኢድ አልአድሃ (አረፋ)"
   },
   {
    "date": "2025-09-05",
-   "name": "የመውሊድ በዓል"
+   "name": "Mawlid",
+   "local_name": "የመውሊድ በዓል"
   },
   {
    "date": "2025-09-11",
-   "name": "የዘመን መለወጫ (እንቁጣጣሽ) በዓል"
+   "name": "New Year (Enkutatash)",
+   "local_name": "የዘመን መለወጫ (እንቁጣጣሽ) በዓል"
   },
   {
    "date": "2025-09-27",
-   "name": "የመስቀል በዓል"
+   "name": "Meskel Holiday",
+   "local_name": "የመስቀል በዓል"
   },
   {
    "date": "2026-01-07",
-   "name": "የገና ወይም የልደት በዓል"
+   "name": "Christmas Holiday",
+   "local_name": "የገና ወይም የልደት በዓል"
   },
   {
    "date": "2026-01-19",
-   "name": "የጥምቀት በዓል"
+   "name": "Epiphany",
+   "local_name": "የጥምቀት በዓል"
   },
   {
    "date": "2026-03-02",
-   "name": "የአድዋ ድል በዓል"
+   "name": "Adwa Victory Day",
+   "local_name": "የአድዋ ድል በዓል"
   },
   {
    "date": "2026-03-20",
-   "name": "የኢድ አልፈጥር (ግምት)"
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "የኢድ አልፈጥር (ግምት)"
   },
   {
    "date": "2026-04-10",
-   "name": "የስቅለት በዓል"
+   "name": "Good Friday",
+   "local_name": "የስቅለት በዓል"
   },
   {
    "date": "2026-04-12",
-   "name": "የትንሳኤ(ፋሲካ) በዓል"
+   "name": "Easter",
+   "local_name": "የትንሳኤ(ፋሲካ) በዓል"
   },
   {
    "date": "2026-05-01",
-   "name": "የዓለም የሠራተኞች (የላብአደሮች) ቀን"
+   "name": "International Workers' Day",
+   "local_name": "የዓለም የሠራተኞች (የላብአደሮች) ቀን"
   },
   {
    "date": "2026-05-05",
-   "name": "የአርበኞች (የድል) ቀን በዓል"
+   "name": "Ethiopian Patriots' Victory Day",
+   "local_name": "የአርበኞች (የድል) ቀን በዓል"
   },
   {
    "date": "2026-05-27",
-   "name": "የኢድ አልአድሃ (አረፋ) (ግምት)"
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "የኢድ አልአድሃ (አረፋ) (ግምት)"
   },
   {
    "date": "2026-08-25",
-   "name": "የመውሊድ በዓል (ግምት)"
+   "name": "Mawlid (estimated)",
+   "local_name": "የመውሊድ በዓል (ግምት)"
   },
   {
    "date": "2026-09-11",
-   "name": "የዘመን መለወጫ (እንቁጣጣሽ) በዓል"
+   "name": "New Year (Enkutatash)",
+   "local_name": "የዘመን መለወጫ (እንቁጣጣሽ) በዓል"
   },
   {
    "date": "2026-09-27",
-   "name": "የመስቀል በዓል"
+   "name": "Meskel Holiday",
+   "local_name": "የመስቀል በዓል"
   },
   {
    "date": "2027-01-07",
-   "name": "የገና ወይም የልደት በዓል"
+   "name": "Christmas Holiday",
+   "local_name": "የገና ወይም የልደት በዓል"
   },
   {
    "date": "2027-01-19",
-   "name": "የጥምቀት በዓል"
+   "name": "Epiphany",
+   "local_name": "የጥምቀት በዓል"
   },
   {
    "date": "2027-03-02",
-   "name": "የአድዋ ድል በዓል"
+   "name": "Adwa Victory Day",
+   "local_name": "የአድዋ ድል በዓል"
   },
   {
    "date": "2027-03-09",
-   "name": "የኢድ አልፈጥር (ግምት)"
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "የኢድ አልፈጥር (ግምት)"
   },
   {
    "date": "2027-04-30",
-   "name": "የስቅለት በዓል"
+   "name": "Good Friday",
+   "local_name": "የስቅለት በዓል"
   },
   {
    "date": "2027-05-01",
-   "name": "የዓለም የሠራተኞች (የላብአደሮች) ቀን"
+   "name": "International Workers' Day",
+   "local_name": "የዓለም የሠራተኞች (የላብአደሮች) ቀን"
   },
   {
    "date": "2027-05-02",
-   "name": "የትንሳኤ(ፋሲካ) በዓል"
+   "name": "Easter",
+   "local_name": "የትንሳኤ(ፋሲካ) በዓል"
   },
   {
    "date": "2027-05-05",
-   "name": "የአርበኞች (የድል) ቀን በዓል"
+   "name": "Ethiopian Patriots' Victory Day",
+   "local_name": "የአርበኞች (የድል) ቀን በዓል"
   },
   {
    "date": "2027-05-16",
-   "name": "የኢድ አልአድሃ (አረፋ) (ግምት)"
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "የኢድ አልአድሃ (አረፋ) (ግምት)"
   },
   {
    "date": "2027-08-14",
-   "name": "የመውሊድ በዓል (ግምት)"
+   "name": "Mawlid (estimated)",
+   "local_name": "የመውሊድ በዓል (ግምት)"
   },
   {
    "date": "2027-09-12",
-   "name": "የዘመን መለወጫ (እንቁጣጣሽ) በዓል"
+   "name": "New Year (Enkutatash)",
+   "local_name": "የዘመን መለወጫ (እንቁጣጣሽ) በዓል"
   },
   {
    "date": "2027-09-28",
-   "name": "የመስቀል በዓል"
+   "name": "Meskel Holiday",
+   "local_name": "የመስቀል በዓል"
   }
  ]
 }

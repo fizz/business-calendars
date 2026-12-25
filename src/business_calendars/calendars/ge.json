@@ -15,223 +15,278 @@
  "holidays": [
   {
    "date": "2025-01-01",
-   "name": "ახალი წელი"
+   "name": "New Year's Day",
+   "local_name": "ახალი წელი"
   },
   {
    "date": "2025-01-02",
-   "name": "ახალი წელი"
+   "name": "New Year's Day",
+   "local_name": "ახალი წელი"
   },
   {
    "date": "2025-01-07",
-   "name": "ქრისტეშობა"
+   "name": "Christmas Day",
+   "local_name": "ქრისტეშობა"
   },
   {
    "date": "2025-01-19",
-   "name": "ნათლისღება"
+   "name": "Epiphany",
+   "local_name": "ნათლისღება"
   },
   {
    "date": "2025-03-03",
-   "name": "დედის დღე"
+   "name": "Mother's Day",
+   "local_name": "დედის დღე"
   },
   {
    "date": "2025-03-08",
-   "name": "ქალთა საერთაშორისო დღე"
+   "name": "International Women's Day",
+   "local_name": "ქალთა საერთაშორისო დღე"
   },
   {
    "date": "2025-04-09",
-   "name": "ეროვნული ერთიანობის დღე"
+   "name": "National Unity Day",
+   "local_name": "ეროვნული ერთიანობის დღე"
   },
   {
    "date": "2025-04-18",
-   "name": "წითელი პარასკევი"
+   "name": "Good Friday",
+   "local_name": "წითელი პარასკევი"
   },
   {
    "date": "2025-04-19",
-   "name": "დიდი შაბათი"
+   "name": "Holy Saturday",
+   "local_name": "დიდი შაბათი"
   },
   {
    "date": "2025-04-20",
-   "name": "აღდგომა"
+   "name": "Easter Sunday",
+   "local_name": "აღდგომა"
   },
   {
    "date": "2025-04-21",
-   "name": "შავი ორშაბათი"
+   "name": "Easter Monday",
+   "local_name": "შავი ორშაბათი"
   },
   {
    "date": "2025-05-09",
-   "name": "ფაშიზმზე გამარჯვების დღე"
+   "name": "Day of Victory over Fascism",
+   "local_name": "ფაშიზმზე გამარჯვების დღე"
   },
   {
    "date": "2025-05-12",
-   "name": "წმინდა ანდრია პირველწოდებულის დღე"
+   "name": "Saint Andrew's Day",
+   "local_name": "წმინდა ანდრია პირველწოდებულის დღე"
   },
   {
    "date": "2025-05-17",
-   "name": "ოჯახის სიწმინდისა და მშობლების პატივისცემის დღე"
+   "name": "Day of Family Sanctity and Respect for Parents",
+   "local_name": "ოჯახის სიწმინდისა და მშობლების პატივისცემის დღე"
   },
   {
    "date": "2025-05-26",
-   "name": "დამოუკიდებლობის დღე"
+   "name": "Independence Day",
+   "local_name": "დამოუკიდებლობის დღე"
   },
   {
    "date": "2025-08-28",
-   "name": "მარიამობა"
+   "name": "Dormition of the Mother of God",
+   "local_name": "მარიამობა"
   },
   {
    "date": "2025-08-29",
-   "name": "უქმე დღე"
+   "name": "Public Holiday",
+   "local_name": "უქმე დღე"
   },
   {
    "date": "2025-10-14",
-   "name": "მცხეთობის"
+   "name": "Holiday of Svetitskhovloba, Robe of Jesus",
+   "local_name": "მცხეთობის"
   },
   {
    "date": "2025-11-23",
-   "name": "გიორგობა"
+   "name": "Saint George's Day",
+   "local_name": "გიორგობა"
   },
   {
    "date": "2026-01-01",
-   "name": "ახალი წელი"
+   "name": "New Year's Day",
+   "local_name": "ახალი წელი"
   },
   {
    "date": "2026-01-02",
-   "name": "ახალი წელი"
+   "name": "New Year's Day",
+   "local_name": "ახალი წელი"
   },
   {
    "date": "2026-01-07",
-   "name": "ქრისტეშობა"
+   "name": "Christmas Day",
+   "local_name": "ქრისტეშობა"
   },
   {
    "date": "2026-01-19",
-   "name": "ნათლისღება"
+   "name": "Epiphany",
+   "local_name": "ნათლისღება"
   },
   {
    "date": "2026-03-03",
-   "name": "დედის დღე"
+   "name": "Mother's Day",
+   "local_name": "დედის დღე"
   },
   {
    "date": "2026-03-08",
-   "name": "ქალთა საერთაშორისო დღე"
+   "name": "International Women's Day",
+   "local_name": "ქალთა საერთაშორისო დღე"
   },
   {
    "date": "2026-04-09",
-   "name": "ეროვნული ერთიანობის დღე"
+   "name": "National Unity Day",
+   "local_name": "ეროვნული ერთიანობის დღე"
   },
   {
    "date": "2026-04-10",
-   "name": "წითელი პარასკევი"
+   "name": "Good Friday",
+   "local_name": "წითელი პარასკევი"
   },
   {
    "date": "2026-04-11",
-   "name": "დიდი შაბათი"
+   "name": "Holy Saturday",
+   "local_name": "დიდი შაბათი"
   },
   {
    "date": "2026-04-12",
-   "name": "აღდგომა"
+   "name": "Easter Sunday",
+   "local_name": "აღდგომა"
   },
   {
    "date": "2026-04-13",
-   "name": "შავი ორშაბათი"
+   "name": "Easter Monday",
+   "local_name": "შავი ორშაბათი"
   },
   {
    "date": "2026-05-09",
-   "name": "ფაშიზმზე გამარჯვების დღე"
+   "name": "Day of Victory over Fascism",
+   "local_name": "ფაშიზმზე გამარჯვების დღე"
   },
   {
    "date": "2026-05-12",
-   "name": "წმინდა ანდრია პირველწოდებულის დღე"
+   "name": "Saint Andrew's Day",
+   "local_name": "წმინდა ანდრია პირველწოდებულის დღე"
   },
   {
    "date": "2026-05-17",
-   "name": "ოჯახის სიწმინდისა და მშობლების პატივისცემის დღე"
+   "name": "Day of Family Sanctity and Respect for Parents",
+   "local_name": "ოჯახის სიწმინდისა და მშობლების პატივისცემის დღე"
   },
   {
    "date": "2026-05-26",
-   "name": "დამოუკიდებლობის დღე"
+   "name": "Independence Day",
+   "local_name": "დამოუკიდებლობის დღე"
   },
   {
    "date": "2026-08-28",
-   "name": "მარიამობა"
+   "name": "Dormition of the Mother of God",
+   "local_name": "მარიამობა"
   },
   {
    "date": "2026-10-14",
-   "name": "მცხეთობის"
+   "name": "Holiday of Svetitskhovloba, Robe of Jesus",
+   "local_name": "მცხეთობის"
   },
   {
    "date": "2026-11-23",
-   "name": "გიორგობა"
+   "name": "Saint George's Day",
+   "local_name": "გიორგობა"
   },
   {
    "date": "2027-01-01",
-   "name": "ახალი წელი"
+   "name": "New Year's Day",
+   "local_name": "ახალი წელი"
   },
   {
    "date": "2027-01-02",
-   "name": "ახალი წელი"
+   "name": "New Year's Day",
+   "local_name": "ახალი წელი"
   },
   {
    "date": "2027-01-07",
-   "name": "ქრისტეშობა"
+   "name": "Christmas Day",
+   "local_name": "ქრისტეშობა"
   },
   {
    "date": "2027-01-19",
-   "name": "ნათლისღება"
+   "name": "Epiphany",
+   "local_name": "ნათლისღება"
   },
   {
    "date": "2027-03-03",
-   "name": "დედის დღე"
+   "name": "Mother's Day",
+   "local_name": "დედის დღე"
   },
   {
    "date": "2027-03-08",
-   "name": "ქალთა საერთაშორისო დღე"
+   "name": "International Women's Day",
+   "local_name": "ქალთა საერთაშორისო დღე"
   },
   {
    "date": "2027-04-09",
-   "name": "ეროვნული ერთიანობის დღე"
+   "name": "National Unity Day",
+   "local_name": "ეროვნული ერთიანობის დღე"
   },
   {
    "date": "2027-04-30",
-   "name": "წითელი პარასკევი"
+   "name": "Good Friday",
+   "local_name": "წითელი პარასკევი"
   },
   {
    "date": "2027-05-01",
-   "name": "დიდი შაბათი"
+   "name": "Holy Saturday",
+   "local_name": "დიდი შაბათი"
   },
   {
    "date": "2027-05-02",
-   "name": "აღდგომა"
+   "name": "Easter Sunday",
+   "local_name": "აღდგომა"
   },
   {
    "date": "2027-05-03",
-   "name": "შავი ორშაბათი"
+   "name": "Easter Monday",
+   "local_name": "შავი ორშაბათი"
   },
   {
    "date": "2027-05-09",
-   "name": "ფაშიზმზე გამარჯვების დღე"
+   "name": "Day of Victory over Fascism",
+   "local_name": "ფაშიზმზე გამარჯვების დღე"
   },
   {
    "date": "2027-05-12",
-   "name": "წმინდა ანდრია პირველწოდებულის დღე"
+   "name": "Saint Andrew's Day",
+   "local_name": "წმინდა ანდრია პირველწოდებულის დღე"
   },
   {
    "date": "2027-05-17",
-   "name": "ოჯახის სიწმინდისა და მშობლების პატივისცემის დღე"
+   "name": "Day of Family Sanctity and Respect for Parents",
+   "local_name": "ოჯახის სიწმინდისა და მშობლების პატივისცემის დღე"
   },
   {
    "date": "2027-05-26",
-   "name": "დამოუკიდებლობის დღე"
+   "name": "Independence Day",
+   "local_name": "დამოუკიდებლობის დღე"
   },
   {
    "date": "2027-08-28",
-   "name": "მარიამობა"
+   "name": "Dormition of the Mother of God",
+   "local_name": "მარიამობა"
   },
   {
    "date": "2027-10-14",
-   "name": "მცხეთობის"
+   "name": "Holiday of Svetitskhovloba, Robe of Jesus",
+   "local_name": "მცხეთობის"
   },
   {
    "date": "2027-11-23",
-   "name": "გიორგობა"
+   "name": "Saint George's Day",
+   "local_name": "გიორგობა"
   }
  ]
 }

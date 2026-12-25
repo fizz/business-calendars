@@ -15,195 +15,243 @@
  "holidays": [
   {
    "date": "2025-01-01",
-   "name": "Uudenvuodenpäivä"
+   "name": "New Year's Day",
+   "local_name": "Uudenvuodenpäivä"
   },
   {
    "date": "2025-01-06",
-   "name": "Loppiainen"
+   "name": "Epiphany",
+   "local_name": "Loppiainen"
   },
   {
    "date": "2025-04-18",
-   "name": "Pitkäperjantai"
+   "name": "Good Friday",
+   "local_name": "Pitkäperjantai"
   },
   {
    "date": "2025-04-20",
-   "name": "Pääsiäispäivä"
+   "name": "Easter Sunday",
+   "local_name": "Pääsiäispäivä"
   },
   {
    "date": "2025-04-21",
-   "name": "Toinen pääsiäispäivä"
+   "name": "Easter Monday",
+   "local_name": "Toinen pääsiäispäivä"
   },
   {
    "date": "2025-05-01",
-   "name": "Vappu"
+   "name": "May Day",
+   "local_name": "Vappu"
   },
   {
    "date": "2025-05-29",
-   "name": "Helatorstai"
+   "name": "Ascension Day",
+   "local_name": "Helatorstai"
   },
   {
    "date": "2025-06-08",
-   "name": "Helluntaipäivä"
+   "name": "Pentecost",
+   "local_name": "Helluntaipäivä"
   },
   {
    "date": "2025-06-09",
-   "name": "Ahvenanmaan itsehallintopäivä"
+   "name": "Åland's Autonomy Day",
+   "local_name": "Ahvenanmaan itsehallintopäivä"
   },
   {
    "date": "2025-06-20",
-   "name": "Juhannusaatto"
+   "name": "Midsummer Eve",
+   "local_name": "Juhannusaatto"
   },
   {
    "date": "2025-06-21",
-   "name": "Juhannuspäivä"
+   "name": "Midsummer Day",
+   "local_name": "Juhannuspäivä"
   },
   {
    "date": "2025-11-01",
-   "name": "Pyhäinpäivä"
+   "name": "All Saints' Day",
+   "local_name": "Pyhäinpäivä"
   },
   {
    "date": "2025-12-06",
-   "name": "Itsenäisyyspäivä"
+   "name": "Independence Day",
+   "local_name": "Itsenäisyyspäivä"
   },
   {
    "date": "2025-12-24",
-   "name": "Jouluaatto"
+   "name": "Christmas Eve",
+   "local_name": "Jouluaatto"
   },
   {
    "date": "2025-12-25",
-   "name": "Joulupäivä"
+   "name": "Christmas Day",
+   "local_name": "Joulupäivä"
   },
   {
    "date": "2025-12-26",
-   "name": "Tapaninpäivä"
+   "name": "Second Day of Christmas",
+   "local_name": "Tapaninpäivä"
   },
   {
    "date": "2026-01-01",
-   "name": "Uudenvuodenpäivä"
+   "name": "New Year's Day",
+   "local_name": "Uudenvuodenpäivä"
   },
   {
    "date": "2026-01-06",
-   "name": "Loppiainen"
+   "name": "Epiphany",
+   "local_name": "Loppiainen"
   },
   {
    "date": "2026-04-03",
-   "name": "Pitkäperjantai"
+   "name": "Good Friday",
+   "local_name": "Pitkäperjantai"
   },
   {
    "date": "2026-04-05",
-   "name": "Pääsiäispäivä"
+   "name": "Easter Sunday",
+   "local_name": "Pääsiäispäivä"
   },
   {
    "date": "2026-04-06",
-   "name": "Toinen pääsiäispäivä"
+   "name": "Easter Monday",
+   "local_name": "Toinen pääsiäispäivä"
   },
   {
    "date": "2026-05-01",
-   "name": "Vappu"
+   "name": "May Day",
+   "local_name": "Vappu"
   },
   {
    "date": "2026-05-14",
-   "name": "Helatorstai"
+   "name": "Ascension Day",
+   "local_name": "Helatorstai"
   },
   {
    "date": "2026-05-24",
-   "name": "Helluntaipäivä"
+   "name": "Pentecost",
+   "local_name": "Helluntaipäivä"
   },
   {
    "date": "2026-06-09",
-   "name": "Ahvenanmaan itsehallintopäivä"
+   "name": "Åland's Autonomy Day",
+   "local_name": "Ahvenanmaan itsehallintopäivä"
   },
   {
    "date": "2026-06-19",
-   "name": "Juhannusaatto"
+   "name": "Midsummer Eve",
+   "local_name": "Juhannusaatto"
   },
   {
    "date": "2026-06-20",
-   "name": "Juhannuspäivä"
+   "name": "Midsummer Day",
+   "local_name": "Juhannuspäivä"
   },
   {
    "date": "2026-10-31",
-   "name": "Pyhäinpäivä"
+   "name": "All Saints' Day",
+   "local_name": "Pyhäinpäivä"
   },
   {
    "date": "2026-12-06",
-   "name": "Itsenäisyyspäivä"
+   "name": "Independence Day",
+   "local_name": "Itsenäisyyspäivä"
   },
   {
    "date": "2026-12-24",
-   "name": "Jouluaatto"
+   "name": "Christmas Eve",
+   "local_name": "Jouluaatto"
   },
   {
    "date": "2026-12-25",
-   "name": "Joulupäivä"
+   "name": "Christmas Day",
+   "local_name": "Joulupäivä"
   },
   {
    "date": "2026-12-26",
-   "name": "Tapaninpäivä"
+   "name": "Second Day of Christmas",
+   "local_name": "Tapaninpäivä"
   },
   {
    "date": "2027-01-01",
-   "name": "Uudenvuodenpäivä"
+   "name": "New Year's Day",
+   "local_name": "Uudenvuodenpäivä"
   },
   {
    "date": "2027-01-06",
-   "name": "Loppiainen"
+   "name": "Epiphany",
+   "local_name": "Loppiainen"
   },
   {
    "date": "2027-03-26",
-   "name": "Pitkäperjantai"
+   "name": "Good Friday",
+   "local_name": "Pitkäperjantai"
   },
   {
    "date": "2027-03-28",
-   "name": "Pääsiäispäivä"
+   "name": "Easter Sunday",
+   "local_name": "Pääsiäispäivä"
   },
   {
    "date": "2027-03-29",
-   "name": "Toinen pääsiäispäivä"
+   "name": "Easter Monday",
+   "local_name": "Toinen pääsiäispäivä"
   },
   {
    "date": "2027-05-01",
-   "name": "Vappu"
+   "name": "May Day",
+   "local_name": "Vappu"
   },
   {
    "date": "2027-05-06",
-   "name": "Helatorstai"
+   "name": "Ascension Day",
+   "local_name": "Helatorstai"
   },
   {
    "date": "2027-05-16",
-   "name": "Helluntaipäivä"
+   "name": "Pentecost",
+   "local_name": "Helluntaipäivä"
   },
   {
    "date": "2027-06-09",
-   "name": "Ahvenanmaan itsehallintopäivä"
+   "name": "Åland's Autonomy Day",
+   "local_name": "Ahvenanmaan itsehallintopäivä"
   },
   {
    "date": "2027-06-25",
-   "name": "Juhannusaatto"
+   "name": "Midsummer Eve",
+   "local_name": "Juhannusaatto"
   },
   {
    "date": "2027-06-26",
-   "name": "Juhannuspäivä"
+   "name": "Midsummer Day",
+   "local_name": "Juhannuspäivä"
   },
   {
    "date": "2027-11-06",
-   "name": "Pyhäinpäivä"
+   "name": "All Saints' Day",
+   "local_name": "Pyhäinpäivä"
   },
   {
    "date": "2027-12-06",
-   "name": "Itsenäisyyspäivä"
+   "name": "Independence Day",
+   "local_name": "Itsenäisyyspäivä"
   },
   {
    "date": "2027-12-24",
-   "name": "Jouluaatto"
+   "name": "Christmas Eve",
+   "local_name": "Jouluaatto"
   },
   {
    "date": "2027-12-25",
-   "name": "Joulupäivä"
+   "name": "Christmas Day",
+   "local_name": "Joulupäivä"
   },
   {
    "date": "2027-12-26",
-   "name": "Tapaninpäivä"
+   "name": "Second Day of Christmas",
+   "local_name": "Tapaninpäivä"
   }
  ]
 }

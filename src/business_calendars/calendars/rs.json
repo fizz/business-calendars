@@ -15,151 +15,188 @@
  "holidays": [
   {
    "date": "2025-01-01",
-   "name": "Нова година"
+   "name": "New Year's Day",
+   "local_name": "Нова година"
   },
   {
    "date": "2025-01-02",
-   "name": "Нова година"
+   "name": "New Year's Day",
+   "local_name": "Нова година"
   },
   {
    "date": "2025-01-07",
-   "name": "Божић"
+   "name": "Orthodox Christmas Day",
+   "local_name": "Божић"
   },
   {
    "date": "2025-02-15",
-   "name": "Дан државности Србије"
+   "name": "Statehood Day",
+   "local_name": "Дан државности Србије"
   },
   {
    "date": "2025-02-16",
-   "name": "Дан државности Србије"
+   "name": "Statehood Day",
+   "local_name": "Дан државности Србије"
   },
   {
    "date": "2025-02-17",
-   "name": "Дан државности Србије (слободан дан)"
+   "name": "Statehood Day (observed)",
+   "local_name": "Дан државности Србије (слободан дан)"
   },
   {
    "date": "2025-04-18",
-   "name": "Велики петак"
+   "name": "Good Friday",
+   "local_name": "Велики петак"
   },
   {
    "date": "2025-04-19",
-   "name": "Велика субота"
+   "name": "Holy Saturday",
+   "local_name": "Велика субота"
   },
   {
    "date": "2025-04-20",
-   "name": "Васкрс"
+   "name": "Easter Sunday",
+   "local_name": "Васкрс"
   },
   {
    "date": "2025-04-21",
-   "name": "Други дан Васкрса"
+   "name": "Easter Monday",
+   "local_name": "Други дан Васкрса"
   },
   {
    "date": "2025-05-01",
-   "name": "Празник рада"
+   "name": "Labor Day",
+   "local_name": "Празник рада"
   },
   {
    "date": "2025-05-02",
-   "name": "Празник рада"
+   "name": "Labor Day",
+   "local_name": "Празник рада"
   },
   {
    "date": "2025-11-11",
-   "name": "Дан примирја у Првом светском рату"
+   "name": "Armistice Day",
+   "local_name": "Дан примирја у Првом светском рату"
   },
   {
    "date": "2026-01-01",
-   "name": "Нова година"
+   "name": "New Year's Day",
+   "local_name": "Нова година"
   },
   {
    "date": "2026-01-02",
-   "name": "Нова година"
+   "name": "New Year's Day",
+   "local_name": "Нова година"
   },
   {
    "date": "2026-01-07",
-   "name": "Божић"
+   "name": "Orthodox Christmas Day",
+   "local_name": "Божић"
   },
   {
    "date": "2026-02-15",
-   "name": "Дан државности Србије"
+   "name": "Statehood Day",
+   "local_name": "Дан државности Србије"
   },
   {
    "date": "2026-02-16",
-   "name": "Дан државности Србије"
+   "name": "Statehood Day",
+   "local_name": "Дан државности Србије"
   },
   {
    "date": "2026-02-17",
-   "name": "Дан државности Србије (слободан дан)"
+   "name": "Statehood Day (observed)",
+   "local_name": "Дан државности Србије (слободан дан)"
   },
   {
    "date": "2026-04-10",
-   "name": "Велики петак"
+   "name": "Good Friday",
+   "local_name": "Велики петак"
   },
   {
    "date": "2026-04-11",
-   "name": "Велика субота"
+   "name": "Holy Saturday",
+   "local_name": "Велика субота"
   },
   {
    "date": "2026-04-12",
-   "name": "Васкрс"
+   "name": "Easter Sunday",
+   "local_name": "Васкрс"
   },
   {
    "date": "2026-04-13",
-   "name": "Други дан Васкрса"
+   "name": "Easter Monday",
+   "local_name": "Други дан Васкрса"
   },
   {
    "date": "2026-05-01",
-   "name": "Празник рада"
+   "name": "Labor Day",
+   "local_name": "Празник рада"
   },
   {
    "date": "2026-05-02",
-   "name": "Празник рада"
+   "name": "Labor Day",
+   "local_name": "Празник рада"
   },
   {
    "date": "2026-11-11",
-   "name": "Дан примирја у Првом светском рату"
+   "name": "Armistice Day",
+   "local_name": "Дан примирја у Првом светском рату"
   },
   {
    "date": "2027-01-01",
-   "name": "Нова година"
+   "name": "New Year's Day",
+   "local_name": "Нова година"
   },
   {
    "date": "2027-01-02",
-   "name": "Нова година"
+   "name": "New Year's Day",
+   "local_name": "Нова година"
   },
   {
    "date": "2027-01-07",
-   "name": "Божић"
+   "name": "Orthodox Christmas Day",
+   "local_name": "Божић"
   },
   {
    "date": "2027-02-15",
-   "name": "Дан државности Србије"
+   "name": "Statehood Day",
+   "local_name": "Дан државности Србије"
   },
   {
    "date": "2027-02-16",
-   "name": "Дан државности Србије"
+   "name": "Statehood Day",
+   "local_name": "Дан државности Србије"
   },
   {
    "date": "2027-04-30",
-   "name": "Велики петак"
+   "name": "Good Friday",
+   "local_name": "Велики петак"
   },
   {
    "date": "2027-05-01",
-   "name": "Велика субота; Празник рада"
+   "name": "Holy Saturday; Labor Day",
+   "local_name": "Велика субота; Празник рада"
   },
   {
    "date": "2027-05-02",
-   "name": "Васкрс; Празник рада"
+   "name": "Easter Sunday; Labor Day",
+   "local_name": "Васкрс; Празник рада"
   },
   {
    "date": "2027-05-03",
-   "name": "Други дан Васкрса"
+   "name": "Easter Monday",
+   "local_name": "Други дан Васкрса"
   },
   {
    "date": "2027-05-04",
-   "name": "Празник рада (слободан дан)"
+   "name": "Labor Day (observed)",
+   "local_name": "Празник рада (слободан дан)"
   },
   {
    "date": "2027-11-11",
-   "name": "Дан примирја у Првом светском рату"
+   "name": "Armistice Day",
+   "local_name": "Дан примирја у Првом светском рату"
   }
  ]
 }

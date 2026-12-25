@@ -15,31 +15,38 @@
  "holidays": [
   {
    "date": "2025-01-01",
-   "name": "Año Nuevo"
+   "name": "New Year's Day",
+   "local_name": "Año Nuevo"
   },
   {
    "date": "2025-03-08",
-   "name": "Día Internacional de la Mujer"
+   "name": "International Women's Day",
+   "local_name": "Día Internacional de la Mujer"
   },
   {
    "date": "2025-04-17",
-   "name": "Jueves Santo"
+   "name": "Maundy Thursday",
+   "local_name": "Jueves Santo"
   },
   {
    "date": "2025-04-18",
-   "name": "Viernes Santo"
+   "name": "Good Friday",
+   "local_name": "Viernes Santo"
   },
   {
    "date": "2025-05-01",
-   "name": "Día Internacional del Trabajo"
+   "name": "International Labor Day",
+   "local_name": "Día Internacional del Trabajo"
   },
   {
    "date": "2025-05-25",
-   "name": "Día de la liberación Africana"
+   "name": "African Liberation Day",
+   "local_name": "Día de la liberación Africana"
   },
   {
    "date": "2025-06-05",
-   "name": "Natalicio de Su Excelencia el Presidente de la República"
+   "name": "President's Day",
+   "local_name": "Natalicio de Su Excelencia el Presidente de la República"
   },
   {
    "date": "2025-06-19",
@@ -47,55 +54,68 @@
   },
   {
    "date": "2025-08-03",
-   "name": "Día de las Fuerzas Armadas"
+   "name": "Armed Forces Day",
+   "local_name": "Día de las Fuerzas Armadas"
   },
   {
    "date": "2025-08-04",
-   "name": "Día de las Fuerzas Armadas (observado)"
+   "name": "Armed Forces Day (observed)",
+   "local_name": "Día de las Fuerzas Armadas (observado)"
   },
   {
    "date": "2025-08-15",
-   "name": "Día de la Constitución"
+   "name": "Constitution Day",
+   "local_name": "Día de la Constitución"
   },
   {
    "date": "2025-10-12",
-   "name": "Día de la Independencia Nacional"
+   "name": "National Independence Day",
+   "local_name": "Día de la Independencia Nacional"
   },
   {
    "date": "2025-10-13",
-   "name": "Día de la Independencia Nacional (observado)"
+   "name": "National Independence Day (observed)",
+   "local_name": "Día de la Independencia Nacional (observado)"
   },
   {
    "date": "2025-12-08",
-   "name": "Festividad de la Inmaculada Concepción de María"
+   "name": "Immaculate Conception",
+   "local_name": "Festividad de la Inmaculada Concepción de María"
   },
   {
    "date": "2025-12-25",
-   "name": "Día de Navidad"
+   "name": "Christmas Day",
+   "local_name": "Día de Navidad"
   },
   {
    "date": "2026-01-01",
-   "name": "Año Nuevo"
+   "name": "New Year's Day",
+   "local_name": "Año Nuevo"
   },
   {
    "date": "2026-03-08",
-   "name": "Día Internacional de la Mujer"
+   "name": "International Women's Day",
+   "local_name": "Día Internacional de la Mujer"
   },
   {
    "date": "2026-04-02",
-   "name": "Jueves Santo"
+   "name": "Maundy Thursday",
+   "local_name": "Jueves Santo"
   },
   {
    "date": "2026-04-03",
-   "name": "Viernes Santo"
+   "name": "Good Friday",
+   "local_name": "Viernes Santo"
   },
   {
    "date": "2026-05-01",
-   "name": "Día Internacional del Trabajo"
+   "name": "International Labor Day",
+   "local_name": "Día Internacional del Trabajo"
   },
   {
    "date": "2026-05-25",
-   "name": "Día de la liberación Africana"
+   "name": "African Liberation Day",
+   "local_name": "Día de la liberación Africana"
   },
   {
    "date": "2026-06-04",
@@ -103,59 +123,73 @@
   },
   {
    "date": "2026-06-05",
-   "name": "Natalicio de Su Excelencia el Presidente de la República"
+   "name": "President's Day",
+   "local_name": "Natalicio de Su Excelencia el Presidente de la República"
   },
   {
    "date": "2026-08-03",
-   "name": "Día de las Fuerzas Armadas"
+   "name": "Armed Forces Day",
+   "local_name": "Día de las Fuerzas Armadas"
   },
   {
    "date": "2026-08-15",
-   "name": "Día de la Constitución"
+   "name": "Constitution Day",
+   "local_name": "Día de la Constitución"
   },
   {
    "date": "2026-08-17",
-   "name": "Día de la Constitución (observado)"
+   "name": "Constitution Day (observed)",
+   "local_name": "Día de la Constitución (observado)"
   },
   {
    "date": "2026-10-12",
-   "name": "Día de la Independencia Nacional"
+   "name": "National Independence Day",
+   "local_name": "Día de la Independencia Nacional"
   },
   {
    "date": "2026-12-08",
-   "name": "Festividad de la Inmaculada Concepción de María"
+   "name": "Immaculate Conception",
+   "local_name": "Festividad de la Inmaculada Concepción de María"
   },
   {
    "date": "2026-12-25",
-   "name": "Día de Navidad"
+   "name": "Christmas Day",
+   "local_name": "Día de Navidad"
   },
   {
    "date": "2027-01-01",
-   "name": "Año Nuevo"
+   "name": "New Year's Day",
+   "local_name": "Año Nuevo"
   },
   {
    "date": "2027-03-08",
-   "name": "Día Internacional de la Mujer"
+   "name": "International Women's Day",
+   "local_name": "Día Internacional de la Mujer"
   },
   {
    "date": "2027-03-25",
-   "name": "Jueves Santo"
+   "name": "Maundy Thursday",
+   "local_name": "Jueves Santo"
   },
   {
    "date": "2027-03-26",
-   "name": "Viernes Santo"
+   "name": "Good Friday",
+   "local_name": "Viernes Santo"
   },
   {
    "date": "2027-05-01",
-   "name": "Día Internacional del Trabajo"
+   "name": "International Labor Day",
+   "local_name": "Día Internacional del Trabajo"
   },
   {
    "date": "2027-05-03",
-   "name": "Día Internacional del Trabajo (observado)"
+   "name": "International Labor Day (observed)",
+   "local_name": "Día Internacional del Trabajo (observado)"
   },
   {
    "date": "2027-05-25",
-   "name": "Día de la liberación Africana"
+   "name": "African Liberation Day",
+   "local_name": "Día de la liberación Africana"
   },
   {
    "date": "2027-05-27",
@@ -163,39 +197,48 @@
   },
   {
    "date": "2027-06-05",
-   "name": "Natalicio de Su Excelencia el Presidente de la República"
+   "name": "President's Day",
+   "local_name": "Natalicio de Su Excelencia el Presidente de la República"
   },
   {
    "date": "2027-06-07",
-   "name": "Natalicio de Su Excelencia el Presidente de la República (observado)"
+   "name": "President's Day (observed)",
+   "local_name": "Natalicio de Su Excelencia el Presidente de la República (observado)"
   },
   {
    "date": "2027-08-03",
-   "name": "Día de las Fuerzas Armadas"
+   "name": "Armed Forces Day",
+   "local_name": "Día de las Fuerzas Armadas"
   },
   {
    "date": "2027-08-15",
-   "name": "Día de la Constitución"
+   "name": "Constitution Day",
+   "local_name": "Día de la Constitución"
   },
   {
    "date": "2027-08-16",
-   "name": "Día de la Constitución (observado)"
+   "name": "Constitution Day (observed)",
+   "local_name": "Día de la Constitución (observado)"
   },
   {
    "date": "2027-10-12",
-   "name": "Día de la Independencia Nacional"
+   "name": "National Independence Day",
+   "local_name": "Día de la Independencia Nacional"
   },
   {
    "date": "2027-12-08",
-   "name": "Festividad de la Inmaculada Concepción de María"
+   "name": "Immaculate Conception",
+   "local_name": "Festividad de la Inmaculada Concepción de María"
   },
   {
    "date": "2027-12-25",
-   "name": "Día de Navidad"
+   "name": "Christmas Day",
+   "local_name": "Día de Navidad"
   },
   {
    "date": "2027-12-27",
-   "name": "Día de Navidad (observado)"
+   "name": "Christmas Day (observed)",
+   "local_name": "Día de Navidad (observado)"
   }
  ]
 }

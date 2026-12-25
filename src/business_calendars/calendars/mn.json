@@ -15,195 +15,243 @@
  "holidays": [
   {
    "date": "2025-01-01",
-   "name": "Шинэ жил"
+   "name": "New Year's Day",
+   "local_name": "Шинэ жил"
   },
   {
    "date": "2025-03-01",
-   "name": "Цагаан сар"
+   "name": "Lunar New Year",
+   "local_name": "Цагаан сар"
   },
   {
    "date": "2025-03-02",
-   "name": "Цагаан сар"
+   "name": "Lunar New Year",
+   "local_name": "Цагаан сар"
   },
   {
    "date": "2025-03-03",
-   "name": "Цагаан сар"
+   "name": "Lunar New Year",
+   "local_name": "Цагаан сар"
   },
   {
    "date": "2025-03-08",
-   "name": "Олон улсын эмэгтэйчүүдийн өдөр"
+   "name": "International Women's Day",
+   "local_name": "Олон улсын эмэгтэйчүүдийн өдөр"
   },
   {
    "date": "2025-06-01",
-   "name": "Хүүхдийн баяр"
+   "name": "Children's Day",
+   "local_name": "Хүүхдийн баяр"
   },
   {
    "date": "2025-06-11",
-   "name": "Бурхан багшийн Их дүйчин өдөр"
+   "name": "The Buddha's Birthday",
+   "local_name": "Бурхан багшийн Их дүйчин өдөр"
   },
   {
    "date": "2025-07-10",
-   "name": "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр"
+   "name": "National Festival and People's Revolution Anniversary",
+   "local_name": "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр"
   },
   {
    "date": "2025-07-11",
-   "name": "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр"
+   "name": "National Festival and People's Revolution Anniversary",
+   "local_name": "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр"
   },
   {
    "date": "2025-07-12",
-   "name": "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр"
+   "name": "National Festival and People's Revolution Anniversary",
+   "local_name": "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр"
   },
   {
    "date": "2025-07-13",
-   "name": "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр"
+   "name": "National Festival and People's Revolution Anniversary",
+   "local_name": "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр"
   },
   {
    "date": "2025-07-14",
-   "name": "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр"
+   "name": "National Festival and People's Revolution Anniversary",
+   "local_name": "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр"
   },
   {
    "date": "2025-07-15",
-   "name": "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр"
+   "name": "National Festival and People's Revolution Anniversary",
+   "local_name": "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр"
   },
   {
    "date": "2025-11-21",
-   "name": "Их Эзэн Чингис хааны өдөр"
+   "name": "Genghis Khan's Birthday",
+   "local_name": "Их Эзэн Чингис хааны өдөр"
   },
   {
    "date": "2025-11-26",
-   "name": "Бүгд Найрамдах Улс тунхагласан өдөр"
+   "name": "Republic Day",
+   "local_name": "Бүгд Найрамдах Улс тунхагласан өдөр"
   },
   {
    "date": "2025-12-29",
-   "name": "Үндэсний эрх чөлөө, тусгаар тогтнолоо сэргээсний баярын өдөр"
+   "name": "National Freedom and Independence Day",
+   "local_name": "Үндэсний эрх чөлөө, тусгаар тогтнолоо сэргээсний баярын өдөр"
   },
   {
    "date": "2026-01-01",
-   "name": "Шинэ жил"
+   "name": "New Year's Day",
+   "local_name": "Шинэ жил"
   },
   {
    "date": "2026-02-18",
-   "name": "Цагаан сар"
+   "name": "Lunar New Year",
+   "local_name": "Цагаан сар"
   },
   {
    "date": "2026-02-19",
-   "name": "Цагаан сар"
+   "name": "Lunar New Year",
+   "local_name": "Цагаан сар"
   },
   {
    "date": "2026-02-20",
-   "name": "Цагаан сар"
+   "name": "Lunar New Year",
+   "local_name": "Цагаан сар"
   },
   {
    "date": "2026-03-08",
-   "name": "Олон улсын эмэгтэйчүүдийн өдөр"
+   "name": "International Women's Day",
+   "local_name": "Олон улсын эмэгтэйчүүдийн өдөр"
   },
   {
    "date": "2026-05-31",
-   "name": "Бурхан багшийн Их дүйчин өдөр"
+   "name": "The Buddha's Birthday",
+   "local_name": "Бурхан багшийн Их дүйчин өдөр"
   },
   {
    "date": "2026-06-01",
-   "name": "Хүүхдийн баяр"
+   "name": "Children's Day",
+   "local_name": "Хүүхдийн баяр"
   },
   {
    "date": "2026-07-10",
-   "name": "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр"
+   "name": "National Festival and People's Revolution Anniversary",
+   "local_name": "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр"
   },
   {
    "date": "2026-07-11",
-   "name": "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр"
+   "name": "National Festival and People's Revolution Anniversary",
+   "local_name": "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр"
   },
   {
    "date": "2026-07-12",
-   "name": "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр"
+   "name": "National Festival and People's Revolution Anniversary",
+   "local_name": "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр"
   },
   {
    "date": "2026-07-13",
-   "name": "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр"
+   "name": "National Festival and People's Revolution Anniversary",
+   "local_name": "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр"
   },
   {
    "date": "2026-07-14",
-   "name": "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр"
+   "name": "National Festival and People's Revolution Anniversary",
+   "local_name": "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр"
   },
   {
    "date": "2026-07-15",
-   "name": "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр"
+   "name": "National Festival and People's Revolution Anniversary",
+   "local_name": "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр"
   },
   {
    "date": "2026-11-10",
-   "name": "Их Эзэн Чингис хааны өдөр"
+   "name": "Genghis Khan's Birthday",
+   "local_name": "Их Эзэн Чингис хааны өдөр"
   },
   {
    "date": "2026-11-26",
-   "name": "Бүгд Найрамдах Улс тунхагласан өдөр"
+   "name": "Republic Day",
+   "local_name": "Бүгд Найрамдах Улс тунхагласан өдөр"
   },
   {
    "date": "2026-12-29",
-   "name": "Үндэсний эрх чөлөө, тусгаар тогтнолоо сэргээсний баярын өдөр"
+   "name": "National Freedom and Independence Day",
+   "local_name": "Үндэсний эрх чөлөө, тусгаар тогтнолоо сэргээсний баярын өдөр"
   },
   {
    "date": "2027-01-01",
-   "name": "Шинэ жил"
+   "name": "New Year's Day",
+   "local_name": "Шинэ жил"
   },
   {
    "date": "2027-02-07",
-   "name": "Цагаан сар"
+   "name": "Lunar New Year",
+   "local_name": "Цагаан сар"
   },
   {
    "date": "2027-02-08",
-   "name": "Цагаан сар"
+   "name": "Lunar New Year",
+   "local_name": "Цагаан сар"
   },
   {
    "date": "2027-02-09",
-   "name": "Цагаан сар"
+   "name": "Lunar New Year",
+   "local_name": "Цагаан сар"
   },
   {
    "date": "2027-03-08",
-   "name": "Олон улсын эмэгтэйчүүдийн өдөр"
+   "name": "International Women's Day",
+   "local_name": "Олон улсын эмэгтэйчүүдийн өдөр"
   },
   {
    "date": "2027-05-20",
-   "name": "Бурхан багшийн Их дүйчин өдөр"
+   "name": "The Buddha's Birthday",
+   "local_name": "Бурхан багшийн Их дүйчин өдөр"
   },
   {
    "date": "2027-06-01",
-   "name": "Хүүхдийн баяр"
+   "name": "Children's Day",
+   "local_name": "Хүүхдийн баяр"
   },
   {
    "date": "2027-07-10",
-   "name": "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр"
+   "name": "National Festival and People's Revolution Anniversary",
+   "local_name": "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр"
   },
   {
    "date": "2027-07-11",
-   "name": "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр"
+   "name": "National Festival and People's Revolution Anniversary",
+   "local_name": "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр"
   },
   {
    "date": "2027-07-12",
-   "name": "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр"
+   "name": "National Festival and People's Revolution Anniversary",
+   "local_name": "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр"
   },
   {
    "date": "2027-07-13",
-   "name": "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр"
+   "name": "National Festival and People's Revolution Anniversary",
+   "local_name": "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр"
   },
   {
    "date": "2027-07-14",
-   "name": "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр"
+   "name": "National Festival and People's Revolution Anniversary",
+   "local_name": "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр"
   },
   {
    "date": "2027-07-15",
-   "name": "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр"
+   "name": "National Festival and People's Revolution Anniversary",
+   "local_name": "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр"
   },
   {
    "date": "2027-11-26",
-   "name": "Бүгд Найрамдах Улс тунхагласан өдөр"
+   "name": "Republic Day",
+   "local_name": "Бүгд Найрамдах Улс тунхагласан өдөр"
   },
   {
    "date": "2027-11-29",
-   "name": "Их Эзэн Чингис хааны өдөр"
+   "name": "Genghis Khan's Birthday",
+   "local_name": "Их Эзэн Чингис хааны өдөр"
   },
   {
    "date": "2027-12-29",
-   "name": "Үндэсний эрх чөлөө, тусгаар тогтнолоо сэргээсний баярын өдөр"
+   "name": "National Freedom and Independence Day",
+   "local_name": "Үндэсний эрх чөлөө, тусгаар тогтнолоо сэргээсний баярын өдөр"
   }
  ]
 }

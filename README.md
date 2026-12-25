@@ -6,7 +6,7 @@ Is tomorrow a business day? In Cairo, a Friday isn't, and a Sunday is. Most code
 
 ```console
 $ uvx business-calendars --when 2026-11-06 eg
-2026-11-06 Friday
+2026-11-06 weekend (Friday)
 $ uvx business-calendars --when 2026-11-08 eg
 2026-11-08 business day
 ```
@@ -36,7 +36,7 @@ A country's weekend is not everyone's weekend. Palestine rests on Friday and Sat
 
 ```console
 $ uvx business-calendars --when 2026-11-08 ps:sun
-2026-11-08 Sunday
+2026-11-08 weekend (Sunday)
 $ uvx business-calendars --when 2026-11-08 ps
 2026-11-08 business day
 ```
@@ -68,7 +68,7 @@ Nepal rested on Saturday only. In April 2026 a fuel shortage made its government
 $ uvx business-calendars --when 2026-03-29 np
 2026-03-29 business day
 $ uvx business-calendars --when 2026-04-12 np
-2026-04-12 Sunday
+2026-04-12 weekend (Sunday)
 ```
 
 ## Count and list
@@ -87,7 +87,7 @@ import datetime
 from business_calendars import load, is_business_day, next_business_day
 
 team = load("us", "eg")
-is_business_day(datetime.date(2026, 11, 8), team, "all")    # (False, 'us: Sunday')
+is_business_day(datetime.date(2026, 11, 8), team, "all")    # (False, 'us: weekend (Sunday)')
 is_business_day(datetime.date(2026, 11, 8), team, "any")    # (True, 'business day (eg)')
 next_business_day(datetime.date(2026, 11, 5), team, "all")  # datetime.date(2026, 11, 9)
 ```
@@ -147,7 +147,7 @@ locals {
 
 ## Where the days come from
 
-The holidays come from [python-holidays](https://github.com/vacanza/holidays) (MIT), observed dates included, in each country's own language. Some dates follow the moon, so python-holidays estimates them and the real day can move.
+The holidays come from [python-holidays](https://github.com/vacanza/holidays) (MIT), observed dates included. Each name is in English, with the country's own name after it. Some dates follow the moon, so python-holidays estimates them and the real day can move.
 
 python-holidays sets a weekend for 30 countries and assumes Saturday and Sunday for the other 220. That is wrong for Palestine, Libya and Somalia, which rest on Friday and Saturday, for the Vatican, which rests on Sunday only, and for Nepal before April 2026. This package corrects all five, and `scripts/build.py` has the source for each.
 

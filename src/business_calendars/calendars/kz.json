@@ -23,243 +23,303 @@
  "holidays": [
   {
    "date": "2025-01-01",
-   "name": "Жаңа жыл"
+   "name": "New Year's Day",
+   "local_name": "Жаңа жыл"
   },
   {
    "date": "2025-01-02",
-   "name": "Жаңа жыл"
+   "name": "New Year's Day",
+   "local_name": "Жаңа жыл"
   },
   {
    "date": "2025-01-03",
-   "name": "Демалыс күні (05.01.2025 бастап ауыстырылды)"
+   "name": "Day off (substituted from 01/05/2025)",
+   "local_name": "Демалыс күні (05.01.2025 бастап ауыстырылды)"
   },
   {
    "date": "2025-01-07",
-   "name": "Православиелік Рождество"
+   "name": "Orthodox Christmas",
+   "local_name": "Православиелік Рождество"
   },
   {
    "date": "2025-03-08",
-   "name": "Халықаралық әйелдер күні"
+   "name": "International Women's Day",
+   "local_name": "Халықаралық әйелдер күні"
   },
   {
    "date": "2025-03-10",
-   "name": "Халықаралық әйелдер күні (қайта белгіленген демалыс)"
+   "name": "International Women's Day (observed)",
+   "local_name": "Халықаралық әйелдер күні (қайта белгіленген демалыс)"
   },
   {
    "date": "2025-03-21",
-   "name": "Наурыз мейрамы"
+   "name": "Nowruz Holiday",
+   "local_name": "Наурыз мейрамы"
   },
   {
    "date": "2025-03-22",
-   "name": "Наурыз мейрамы"
+   "name": "Nowruz Holiday",
+   "local_name": "Наурыз мейрамы"
   },
   {
    "date": "2025-03-23",
-   "name": "Наурыз мейрамы"
+   "name": "Nowruz Holiday",
+   "local_name": "Наурыз мейрамы"
   },
   {
    "date": "2025-03-24",
-   "name": "Наурыз мейрамы (қайта белгіленген демалыс)"
+   "name": "Nowruz Holiday (observed)",
+   "local_name": "Наурыз мейрамы (қайта белгіленген демалыс)"
   },
   {
    "date": "2025-03-25",
-   "name": "Наурыз мейрамы (қайта белгіленген демалыс)"
+   "name": "Nowruz Holiday (observed)",
+   "local_name": "Наурыз мейрамы (қайта белгіленген демалыс)"
   },
   {
    "date": "2025-05-01",
-   "name": "Қазақстан халқының бірлігі мерекесі"
+   "name": "Kazakhstan's People Solidarity Holiday",
+   "local_name": "Қазақстан халқының бірлігі мерекесі"
   },
   {
    "date": "2025-05-07",
-   "name": "Отан Қорғаушы күні"
+   "name": "Defender of the Fatherland Day",
+   "local_name": "Отан Қорғаушы күні"
   },
   {
    "date": "2025-05-09",
-   "name": "Жеңіс күні"
+   "name": "Victory Day",
+   "local_name": "Жеңіс күні"
   },
   {
    "date": "2025-06-06",
-   "name": "Құрбан айт"
+   "name": "Eid al-Adha",
+   "local_name": "Құрбан айт"
   },
   {
    "date": "2025-07-06",
-   "name": "Астана күні"
+   "name": "Capital Day",
+   "local_name": "Астана күні"
   },
   {
    "date": "2025-07-07",
-   "name": "Астана күні (қайта белгіленген демалыс)"
+   "name": "Capital Day (observed)",
+   "local_name": "Астана күні (қайта белгіленген демалыс)"
   },
   {
    "date": "2025-08-30",
-   "name": "Қазақстан Республикасының Конституциясы күні"
+   "name": "Constitution Day",
+   "local_name": "Қазақстан Республикасының Конституциясы күні"
   },
   {
    "date": "2025-09-01",
-   "name": "Қазақстан Республикасының Конституциясы күні (қайта белгіленген демалыс)"
+   "name": "Constitution Day (observed)",
+   "local_name": "Қазақстан Республикасының Конституциясы күні (қайта белгіленген демалыс)"
   },
   {
    "date": "2025-10-25",
-   "name": "Республика күні"
+   "name": "Republic Day",
+   "local_name": "Республика күні"
   },
   {
    "date": "2025-10-27",
-   "name": "Республика күні (қайта белгіленген демалыс)"
+   "name": "Republic Day (observed)",
+   "local_name": "Республика күні (қайта белгіленген демалыс)"
   },
   {
    "date": "2025-12-16",
-   "name": "Тәуелсіздік күні"
+   "name": "Independence Day",
+   "local_name": "Тәуелсіздік күні"
   },
   {
    "date": "2026-01-01",
-   "name": "Жаңа жыл"
+   "name": "New Year's Day",
+   "local_name": "Жаңа жыл"
   },
   {
    "date": "2026-01-02",
-   "name": "Жаңа жыл"
+   "name": "New Year's Day",
+   "local_name": "Жаңа жыл"
   },
   {
    "date": "2026-01-07",
-   "name": "Православиелік Рождество"
+   "name": "Orthodox Christmas",
+   "local_name": "Православиелік Рождество"
   },
   {
    "date": "2026-03-08",
-   "name": "Халықаралық әйелдер күні"
+   "name": "International Women's Day",
+   "local_name": "Халықаралық әйелдер күні"
   },
   {
    "date": "2026-03-09",
-   "name": "Халықаралық әйелдер күні (қайта белгіленген демалыс)"
+   "name": "International Women's Day (observed)",
+   "local_name": "Халықаралық әйелдер күні (қайта белгіленген демалыс)"
   },
   {
    "date": "2026-03-21",
-   "name": "Наурыз мейрамы"
+   "name": "Nowruz Holiday",
+   "local_name": "Наурыз мейрамы"
   },
   {
    "date": "2026-03-22",
-   "name": "Наурыз мейрамы"
+   "name": "Nowruz Holiday",
+   "local_name": "Наурыз мейрамы"
   },
   {
    "date": "2026-03-23",
-   "name": "Наурыз мейрамы"
+   "name": "Nowruz Holiday",
+   "local_name": "Наурыз мейрамы"
   },
   {
    "date": "2026-03-24",
-   "name": "Наурыз мейрамы (қайта белгіленген демалыс)"
+   "name": "Nowruz Holiday (observed)",
+   "local_name": "Наурыз мейрамы (қайта белгіленген демалыс)"
   },
   {
    "date": "2026-03-25",
-   "name": "Наурыз мейрамы (қайта белгіленген демалыс)"
+   "name": "Nowruz Holiday (observed)",
+   "local_name": "Наурыз мейрамы (қайта белгіленген демалыс)"
   },
   {
    "date": "2026-05-01",
-   "name": "Қазақстан халқының бірлігі мерекесі"
+   "name": "Kazakhstan's People Solidarity Holiday",
+   "local_name": "Қазақстан халқының бірлігі мерекесі"
   },
   {
    "date": "2026-05-07",
-   "name": "Отан Қорғаушы күні"
+   "name": "Defender of the Fatherland Day",
+   "local_name": "Отан Қорғаушы күні"
   },
   {
    "date": "2026-05-09",
-   "name": "Жеңіс күні"
+   "name": "Victory Day",
+   "local_name": "Жеңіс күні"
   },
   {
    "date": "2026-05-11",
-   "name": "Жеңіс күні (қайта белгіленген демалыс)"
+   "name": "Victory Day (observed)",
+   "local_name": "Жеңіс күні (қайта белгіленген демалыс)"
   },
   {
    "date": "2026-05-27",
-   "name": "Құрбан айт (бағаланған)"
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "Құрбан айт (бағаланған)"
   },
   {
    "date": "2026-07-06",
-   "name": "Астана күні"
+   "name": "Capital Day",
+   "local_name": "Астана күні"
   },
   {
    "date": "2026-10-25",
-   "name": "Қазақстан Республикасы күні"
+   "name": "Republic Day",
+   "local_name": "Қазақстан Республикасы күні"
   },
   {
    "date": "2026-10-26",
-   "name": "Қазақстан Республикасы күні (қайта белгіленген демалыс)"
+   "name": "Republic Day (observed)",
+   "local_name": "Қазақстан Республикасы күні (қайта белгіленген демалыс)"
   },
   {
    "date": "2026-12-16",
-   "name": "Тәуелсіздік күні"
+   "name": "Independence Day",
+   "local_name": "Тәуелсіздік күні"
   },
   {
    "date": "2027-01-01",
-   "name": "Жаңа жыл"
+   "name": "New Year's Day",
+   "local_name": "Жаңа жыл"
   },
   {
    "date": "2027-01-02",
-   "name": "Жаңа жыл"
+   "name": "New Year's Day",
+   "local_name": "Жаңа жыл"
   },
   {
    "date": "2027-01-04",
-   "name": "Жаңа жыл (қайта белгіленген демалыс)"
+   "name": "New Year's Day (observed)",
+   "local_name": "Жаңа жыл (қайта белгіленген демалыс)"
   },
   {
    "date": "2027-01-07",
-   "name": "Православиелік Рождество"
+   "name": "Orthodox Christmas",
+   "local_name": "Православиелік Рождество"
   },
   {
    "date": "2027-03-08",
-   "name": "Халықаралық әйелдер күні"
+   "name": "International Women's Day",
+   "local_name": "Халықаралық әйелдер күні"
   },
   {
    "date": "2027-03-15",
-   "name": "Қазақстан Республикасының Конституциясы күні"
+   "name": "Constitution Day",
+   "local_name": "Қазақстан Республикасының Конституциясы күні"
   },
   {
    "date": "2027-03-21",
-   "name": "Наурыз мейрамы"
+   "name": "Nowruz Holiday",
+   "local_name": "Наурыз мейрамы"
   },
   {
    "date": "2027-03-22",
-   "name": "Наурыз мейрамы"
+   "name": "Nowruz Holiday",
+   "local_name": "Наурыз мейрамы"
   },
   {
    "date": "2027-03-23",
-   "name": "Наурыз мейрамы"
+   "name": "Nowruz Holiday",
+   "local_name": "Наурыз мейрамы"
   },
   {
    "date": "2027-03-24",
-   "name": "Наурыз мейрамы (қайта белгіленген демалыс)"
+   "name": "Nowruz Holiday (observed)",
+   "local_name": "Наурыз мейрамы (қайта белгіленген демалыс)"
   },
   {
    "date": "2027-05-01",
-   "name": "Қазақстан халқының бірлігі мерекесі"
+   "name": "Kazakhstan's People Solidarity Holiday",
+   "local_name": "Қазақстан халқының бірлігі мерекесі"
   },
   {
    "date": "2027-05-03",
-   "name": "Қазақстан халқының бірлігі мерекесі (қайта белгіленген демалыс)"
+   "name": "Kazakhstan's People Solidarity Holiday (observed)",
+   "local_name": "Қазақстан халқының бірлігі мерекесі (қайта белгіленген демалыс)"
   },
   {
    "date": "2027-05-07",
-   "name": "Отан Қорғаушы күні"
+   "name": "Defender of the Fatherland Day",
+   "local_name": "Отан Қорғаушы күні"
   },
   {
    "date": "2027-05-09",
-   "name": "Жеңіс күні"
+   "name": "Victory Day",
+   "local_name": "Жеңіс күні"
   },
   {
    "date": "2027-05-10",
-   "name": "Жеңіс күні (қайта белгіленген демалыс)"
+   "name": "Victory Day (observed)",
+   "local_name": "Жеңіс күні (қайта белгіленген демалыс)"
   },
   {
    "date": "2027-05-16",
-   "name": "Құрбан айт (бағаланған)"
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "Құрбан айт (бағаланған)"
   },
   {
    "date": "2027-07-06",
-   "name": "Астана күні"
+   "name": "Capital Day",
+   "local_name": "Астана күні"
   },
   {
    "date": "2027-10-25",
-   "name": "Қазақстан Республикасы күні"
+   "name": "Republic Day",
+   "local_name": "Қазақстан Республикасы күні"
   },
   {
    "date": "2027-12-16",
-   "name": "Тәуелсіздік күні"
+   "name": "Independence Day",
+   "local_name": "Тәуелсіздік күні"
   }
  ]
 }

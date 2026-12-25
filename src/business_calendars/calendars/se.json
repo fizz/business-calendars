@@ -15,159 +15,198 @@
  "holidays": [
   {
    "date": "2025-01-01",
-   "name": "Nyårsdagen"
+   "name": "New Year's Day",
+   "local_name": "Nyårsdagen"
   },
   {
    "date": "2025-01-06",
-   "name": "Trettondedag jul"
+   "name": "Epiphany",
+   "local_name": "Trettondedag jul"
   },
   {
    "date": "2025-04-18",
-   "name": "Långfredagen"
+   "name": "Good Friday",
+   "local_name": "Långfredagen"
   },
   {
    "date": "2025-04-20",
-   "name": "Påskdagen"
+   "name": "Easter Sunday",
+   "local_name": "Påskdagen"
   },
   {
    "date": "2025-04-21",
-   "name": "Annandag påsk"
+   "name": "Easter Monday",
+   "local_name": "Annandag påsk"
   },
   {
    "date": "2025-05-01",
-   "name": "Första maj"
+   "name": "May Day",
+   "local_name": "Första maj"
   },
   {
    "date": "2025-05-29",
-   "name": "Kristi himmelsfärdsdag"
+   "name": "Ascension Day",
+   "local_name": "Kristi himmelsfärdsdag"
   },
   {
    "date": "2025-06-06",
-   "name": "Nationaldagen"
+   "name": "National Day",
+   "local_name": "Nationaldagen"
   },
   {
    "date": "2025-06-08",
-   "name": "Pingstdagen"
+   "name": "Pentecost",
+   "local_name": "Pingstdagen"
   },
   {
    "date": "2025-06-21",
-   "name": "Midsommardagen"
+   "name": "Midsummer Day",
+   "local_name": "Midsommardagen"
   },
   {
    "date": "2025-11-01",
-   "name": "Alla helgons dag"
+   "name": "All Saints' Day",
+   "local_name": "Alla helgons dag"
   },
   {
    "date": "2025-12-25",
-   "name": "Juldagen"
+   "name": "Christmas Day",
+   "local_name": "Juldagen"
   },
   {
    "date": "2025-12-26",
-   "name": "Annandag jul"
+   "name": "Second Day of Christmas",
+   "local_name": "Annandag jul"
   },
   {
    "date": "2026-01-01",
-   "name": "Nyårsdagen"
+   "name": "New Year's Day",
+   "local_name": "Nyårsdagen"
   },
   {
    "date": "2026-01-06",
-   "name": "Trettondedag jul"
+   "name": "Epiphany",
+   "local_name": "Trettondedag jul"
   },
   {
    "date": "2026-04-03",
-   "name": "Långfredagen"
+   "name": "Good Friday",
+   "local_name": "Långfredagen"
   },
   {
    "date": "2026-04-05",
-   "name": "Påskdagen"
+   "name": "Easter Sunday",
+   "local_name": "Påskdagen"
   },
   {
    "date": "2026-04-06",
-   "name": "Annandag påsk"
+   "name": "Easter Monday",
+   "local_name": "Annandag påsk"
   },
   {
    "date": "2026-05-01",
-   "name": "Första maj"
+   "name": "May Day",
+   "local_name": "Första maj"
   },
   {
    "date": "2026-05-14",
-   "name": "Kristi himmelsfärdsdag"
+   "name": "Ascension Day",
+   "local_name": "Kristi himmelsfärdsdag"
   },
   {
    "date": "2026-05-24",
-   "name": "Pingstdagen"
+   "name": "Pentecost",
+   "local_name": "Pingstdagen"
   },
   {
    "date": "2026-06-06",
-   "name": "Nationaldagen"
+   "name": "National Day",
+   "local_name": "Nationaldagen"
   },
   {
    "date": "2026-06-20",
-   "name": "Midsommardagen"
+   "name": "Midsummer Day",
+   "local_name": "Midsommardagen"
   },
   {
    "date": "2026-10-31",
-   "name": "Alla helgons dag"
+   "name": "All Saints' Day",
+   "local_name": "Alla helgons dag"
   },
   {
    "date": "2026-12-25",
-   "name": "Juldagen"
+   "name": "Christmas Day",
+   "local_name": "Juldagen"
   },
   {
    "date": "2026-12-26",
-   "name": "Annandag jul"
+   "name": "Second Day of Christmas",
+   "local_name": "Annandag jul"
   },
   {
    "date": "2027-01-01",
-   "name": "Nyårsdagen"
+   "name": "New Year's Day",
+   "local_name": "Nyårsdagen"
   },
   {
    "date": "2027-01-06",
-   "name": "Trettondedag jul"
+   "name": "Epiphany",
+   "local_name": "Trettondedag jul"
   },
   {
    "date": "2027-03-26",
-   "name": "Långfredagen"
+   "name": "Good Friday",
+   "local_name": "Långfredagen"
   },
   {
    "date": "2027-03-28",
-   "name": "Påskdagen"
+   "name": "Easter Sunday",
+   "local_name": "Påskdagen"
   },
   {
    "date": "2027-03-29",
-   "name": "Annandag påsk"
+   "name": "Easter Monday",
+   "local_name": "Annandag påsk"
   },
   {
    "date": "2027-05-01",
-   "name": "Första maj"
+   "name": "May Day",
+   "local_name": "Första maj"
   },
   {
    "date": "2027-05-06",
-   "name": "Kristi himmelsfärdsdag"
+   "name": "Ascension Day",
+   "local_name": "Kristi himmelsfärdsdag"
   },
   {
    "date": "2027-05-16",
-   "name": "Pingstdagen"
+   "name": "Pentecost",
+   "local_name": "Pingstdagen"
   },
   {
    "date": "2027-06-06",
-   "name": "Nationaldagen"
+   "name": "National Day",
+   "local_name": "Nationaldagen"
   },
   {
    "date": "2027-06-26",
-   "name": "Midsommardagen"
+   "name": "Midsummer Day",
+   "local_name": "Midsommardagen"
   },
   {
    "date": "2027-11-06",
-   "name": "Alla helgons dag"
+   "name": "All Saints' Day",
+   "local_name": "Alla helgons dag"
   },
   {
    "date": "2027-12-25",
-   "name": "Juldagen"
+   "name": "Christmas Day",
+   "local_name": "Juldagen"
   },
   {
    "date": "2027-12-26",
-   "name": "Annandag jul"
+   "name": "Second Day of Christmas",
+   "local_name": "Annandag jul"
   }
  ]
 }

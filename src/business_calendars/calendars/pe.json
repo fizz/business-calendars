@@ -15,207 +15,258 @@
  "holidays": [
   {
    "date": "2025-01-01",
-   "name": "Año Nuevo"
+   "name": "New Year's Day",
+   "local_name": "Año Nuevo"
   },
   {
    "date": "2025-04-17",
-   "name": "Jueves Santo"
+   "name": "Maundy Thursday",
+   "local_name": "Jueves Santo"
   },
   {
    "date": "2025-04-18",
-   "name": "Viernes Santo"
+   "name": "Good Friday",
+   "local_name": "Viernes Santo"
   },
   {
    "date": "2025-04-20",
-   "name": "Domingo de Resurrección"
+   "name": "Easter Sunday",
+   "local_name": "Domingo de Resurrección"
   },
   {
    "date": "2025-05-01",
-   "name": "Día del Trabajo"
+   "name": "Labor Day",
+   "local_name": "Día del Trabajo"
   },
   {
    "date": "2025-06-07",
-   "name": "Batalla de Arica y Día de la Bandera"
+   "name": "Battle of Arica and Flag Day",
+   "local_name": "Batalla de Arica y Día de la Bandera"
   },
   {
    "date": "2025-06-29",
-   "name": "San Pedro y San Pablo"
+   "name": "Saint Peter and Saint Paul's Day",
+   "local_name": "San Pedro y San Pablo"
   },
   {
    "date": "2025-07-23",
-   "name": "Día de la Fuerza Aérea del Perú"
+   "name": "Peruvian Air Force Day",
+   "local_name": "Día de la Fuerza Aérea del Perú"
   },
   {
    "date": "2025-07-28",
-   "name": "Día de la Independencia"
+   "name": "Independence Day",
+   "local_name": "Día de la Independencia"
   },
   {
    "date": "2025-07-29",
-   "name": "Día de la Gran Parada Militar"
+   "name": "Great Military Parade Day",
+   "local_name": "Día de la Gran Parada Militar"
   },
   {
    "date": "2025-08-06",
-   "name": "Batalla de Junín"
+   "name": "Battle of Junín Day",
+   "local_name": "Batalla de Junín"
   },
   {
    "date": "2025-08-30",
-   "name": "Santa Rosa de Lima"
+   "name": "Rose of Lima Day",
+   "local_name": "Santa Rosa de Lima"
   },
   {
    "date": "2025-10-08",
-   "name": "Combate de Angamos"
+   "name": "Battle of Angamos Day",
+   "local_name": "Combate de Angamos"
   },
   {
    "date": "2025-11-01",
-   "name": "Todos Los Santos"
+   "name": "All Saints' Day",
+   "local_name": "Todos Los Santos"
   },
   {
    "date": "2025-12-08",
-   "name": "Inmaculada Concepción"
+   "name": "Immaculate Conception",
+   "local_name": "Inmaculada Concepción"
   },
   {
    "date": "2025-12-09",
-   "name": "Batalla de Ayacucho"
+   "name": "Battle of Ayacucho Day",
+   "local_name": "Batalla de Ayacucho"
   },
   {
    "date": "2025-12-25",
-   "name": "Navidad del Señor"
+   "name": "Christmas Day",
+   "local_name": "Navidad del Señor"
   },
   {
    "date": "2026-01-01",
-   "name": "Año Nuevo"
+   "name": "New Year's Day",
+   "local_name": "Año Nuevo"
   },
   {
    "date": "2026-04-02",
-   "name": "Jueves Santo"
+   "name": "Maundy Thursday",
+   "local_name": "Jueves Santo"
   },
   {
    "date": "2026-04-03",
-   "name": "Viernes Santo"
+   "name": "Good Friday",
+   "local_name": "Viernes Santo"
   },
   {
    "date": "2026-04-05",
-   "name": "Domingo de Resurrección"
+   "name": "Easter Sunday",
+   "local_name": "Domingo de Resurrección"
   },
   {
    "date": "2026-05-01",
-   "name": "Día del Trabajo"
+   "name": "Labor Day",
+   "local_name": "Día del Trabajo"
   },
   {
    "date": "2026-06-07",
-   "name": "Batalla de Arica y Día de la Bandera"
+   "name": "Battle of Arica and Flag Day",
+   "local_name": "Batalla de Arica y Día de la Bandera"
   },
   {
    "date": "2026-06-29",
-   "name": "San Pedro y San Pablo"
+   "name": "Saint Peter and Saint Paul's Day",
+   "local_name": "San Pedro y San Pablo"
   },
   {
    "date": "2026-07-23",
-   "name": "Día de la Fuerza Aérea del Perú"
+   "name": "Peruvian Air Force Day",
+   "local_name": "Día de la Fuerza Aérea del Perú"
   },
   {
    "date": "2026-07-28",
-   "name": "Día de la Independencia"
+   "name": "Independence Day",
+   "local_name": "Día de la Independencia"
   },
   {
    "date": "2026-07-29",
-   "name": "Día de la Gran Parada Militar"
+   "name": "Great Military Parade Day",
+   "local_name": "Día de la Gran Parada Militar"
   },
   {
    "date": "2026-08-06",
-   "name": "Batalla de Junín"
+   "name": "Battle of Junín Day",
+   "local_name": "Batalla de Junín"
   },
   {
    "date": "2026-08-30",
-   "name": "Santa Rosa de Lima"
+   "name": "Rose of Lima Day",
+   "local_name": "Santa Rosa de Lima"
   },
   {
    "date": "2026-10-08",
-   "name": "Combate de Angamos"
+   "name": "Battle of Angamos Day",
+   "local_name": "Combate de Angamos"
   },
   {
    "date": "2026-11-01",
-   "name": "Todos Los Santos"
+   "name": "All Saints' Day",
+   "local_name": "Todos Los Santos"
   },
   {
    "date": "2026-12-08",
-   "name": "Inmaculada Concepción"
+   "name": "Immaculate Conception",
+   "local_name": "Inmaculada Concepción"
   },
   {
    "date": "2026-12-09",
-   "name": "Batalla de Ayacucho"
+   "name": "Battle of Ayacucho Day",
+   "local_name": "Batalla de Ayacucho"
   },
   {
    "date": "2026-12-25",
-   "name": "Navidad del Señor"
+   "name": "Christmas Day",
+   "local_name": "Navidad del Señor"
   },
   {
    "date": "2027-01-01",
-   "name": "Año Nuevo"
+   "name": "New Year's Day",
+   "local_name": "Año Nuevo"
   },
   {
    "date": "2027-03-25",
-   "name": "Jueves Santo"
+   "name": "Maundy Thursday",
+   "local_name": "Jueves Santo"
   },
   {
    "date": "2027-03-26",
-   "name": "Viernes Santo"
+   "name": "Good Friday",
+   "local_name": "Viernes Santo"
   },
   {
    "date": "2027-03-28",
-   "name": "Domingo de Resurrección"
+   "name": "Easter Sunday",
+   "local_name": "Domingo de Resurrección"
   },
   {
    "date": "2027-05-01",
-   "name": "Día del Trabajo"
+   "name": "Labor Day",
+   "local_name": "Día del Trabajo"
   },
   {
    "date": "2027-06-07",
-   "name": "Batalla de Arica y Día de la Bandera"
+   "name": "Battle of Arica and Flag Day",
+   "local_name": "Batalla de Arica y Día de la Bandera"
   },
   {
    "date": "2027-06-29",
-   "name": "San Pedro y San Pablo"
+   "name": "Saint Peter and Saint Paul's Day",
+   "local_name": "San Pedro y San Pablo"
   },
   {
    "date": "2027-07-23",
-   "name": "Día de la Fuerza Aérea del Perú"
+   "name": "Peruvian Air Force Day",
+   "local_name": "Día de la Fuerza Aérea del Perú"
   },
   {
    "date": "2027-07-28",
-   "name": "Día de la Independencia"
+   "name": "Independence Day",
+   "local_name": "Día de la Independencia"
   },
   {
    "date": "2027-07-29",
-   "name": "Día de la Gran Parada Militar"
+   "name": "Great Military Parade Day",
+   "local_name": "Día de la Gran Parada Militar"
   },
   {
    "date": "2027-08-06",
-   "name": "Batalla de Junín"
+   "name": "Battle of Junín Day",
+   "local_name": "Batalla de Junín"
   },
   {
    "date": "2027-08-30",
-   "name": "Santa Rosa de Lima"
+   "name": "Rose of Lima Day",
+   "local_name": "Santa Rosa de Lima"
   },
   {
    "date": "2027-10-08",
-   "name": "Combate de Angamos"
+   "name": "Battle of Angamos Day",
+   "local_name": "Combate de Angamos"
   },
   {
    "date": "2027-11-01",
-   "name": "Todos Los Santos"
+   "name": "All Saints' Day",
+   "local_name": "Todos Los Santos"
   },
   {
    "date": "2027-12-08",
-   "name": "Inmaculada Concepción"
+   "name": "Immaculate Conception",
+   "local_name": "Inmaculada Concepción"
   },
   {
    "date": "2027-12-09",
-   "name": "Batalla de Ayacucho"
+   "name": "Battle of Ayacucho Day",
+   "local_name": "Batalla de Ayacucho"
   },
   {
    "date": "2027-12-25",
-   "name": "Navidad del Señor"
+   "name": "Christmas Day",
+   "local_name": "Navidad del Señor"
   }
  ]
 }

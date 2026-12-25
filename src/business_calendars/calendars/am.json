@@ -15,155 +15,193 @@
  "holidays": [
   {
    "date": "2025-01-01",
-   "name": "Նոր տարվա օր"
+   "name": "New Year's Day",
+   "local_name": "Նոր տարվա օր"
   },
   {
    "date": "2025-01-02",
-   "name": "Նոր տարվա օր"
+   "name": "New Year's Day",
+   "local_name": "Նոր տարվա օր"
   },
   {
    "date": "2025-01-06",
-   "name": "Սուրբ Ծնունդ եւ Հայտնություն"
+   "name": "Christmas and Epiphany",
+   "local_name": "Սուրբ Ծնունդ եւ Հայտնություն"
   },
   {
    "date": "2025-01-28",
-   "name": "Բանակի օր"
+   "name": "Army Day",
+   "local_name": "Բանակի օր"
   },
   {
    "date": "2025-03-08",
-   "name": "Կանանց տոն"
+   "name": "Women's Day",
+   "local_name": "Կանանց տոն"
   },
   {
    "date": "2025-04-24",
-   "name": "Հայոց ցեղասպանության զոհերի հիշատակի օր"
+   "name": "Day of Remembrance of the Victims of Armenian Genocide",
+   "local_name": "Հայոց ցեղասպանության զոհերի հիշատակի օր"
   },
   {
    "date": "2025-05-01",
-   "name": "Աշխատանքի օր"
+   "name": "Labor Day",
+   "local_name": "Աշխատանքի օր"
   },
   {
    "date": "2025-05-09",
-   "name": "Հաղթանակի և Խաղաղության տոն"
+   "name": "Victory and Peace Day",
+   "local_name": "Հաղթանակի և Խաղաղության տոն"
   },
   {
    "date": "2025-05-28",
-   "name": "Հանրապետության օր"
+   "name": "Republic Day",
+   "local_name": "Հանրապետության օր"
   },
   {
    "date": "2025-07-05",
-   "name": "Սահմանադրության օր"
+   "name": "Constitution Day",
+   "local_name": "Սահմանադրության օր"
   },
   {
    "date": "2025-09-21",
-   "name": "Անկախության օր"
+   "name": "Independence Day",
+   "local_name": "Անկախության օր"
   },
   {
    "date": "2025-12-31",
-   "name": "Նոր տարվա գիշեր"
+   "name": "New Year's Eve",
+   "local_name": "Նոր տարվա գիշեր"
   },
   {
    "date": "2026-01-01",
-   "name": "Նոր տարվա օր"
+   "name": "New Year's Day",
+   "local_name": "Նոր տարվա օր"
   },
   {
    "date": "2026-01-02",
-   "name": "Նոր տարվա օր"
+   "name": "New Year's Day",
+   "local_name": "Նոր տարվա օր"
   },
   {
    "date": "2026-01-06",
-   "name": "Սուրբ Ծնունդ եւ Հայտնություն"
+   "name": "Christmas and Epiphany",
+   "local_name": "Սուրբ Ծնունդ եւ Հայտնություն"
   },
   {
    "date": "2026-01-27",
-   "name": "Հայրենիքի պաշտպանության համար զոհվածների հիշատակի օր"
+   "name": "Day of Remembrance for the Fallen Defenders of the Fatherland",
+   "local_name": "Հայրենիքի պաշտպանության համար զոհվածների հիշատակի օր"
   },
   {
    "date": "2026-01-28",
-   "name": "Բանակի օր"
+   "name": "Army Day",
+   "local_name": "Բանակի օր"
   },
   {
    "date": "2026-03-08",
-   "name": "Կանանց տոն"
+   "name": "Women's Day",
+   "local_name": "Կանանց տոն"
   },
   {
    "date": "2026-04-24",
-   "name": "Հայոց ցեղասպանության զոհերի հիշատակի օր"
+   "name": "Day of Remembrance of the Victims of Armenian Genocide",
+   "local_name": "Հայոց ցեղասպանության զոհերի հիշատակի օր"
   },
   {
    "date": "2026-05-01",
-   "name": "Աշխատանքի օր"
+   "name": "Labor Day",
+   "local_name": "Աշխատանքի օր"
   },
   {
    "date": "2026-05-09",
-   "name": "Հաղթանակի և Խաղաղության տոն"
+   "name": "Victory and Peace Day",
+   "local_name": "Հաղթանակի և Խաղաղության տոն"
   },
   {
    "date": "2026-05-28",
-   "name": "Հանրապետության օր"
+   "name": "Republic Day",
+   "local_name": "Հանրապետության օր"
   },
   {
    "date": "2026-07-05",
-   "name": "Սահմանադրության օր"
+   "name": "Constitution Day",
+   "local_name": "Սահմանադրության օր"
   },
   {
    "date": "2026-09-21",
-   "name": "Անկախության օր"
+   "name": "Independence Day",
+   "local_name": "Անկախության օր"
   },
   {
    "date": "2026-12-31",
-   "name": "Նոր տարվա գիշեր"
+   "name": "New Year's Eve",
+   "local_name": "Նոր տարվա գիշեր"
   },
   {
    "date": "2027-01-01",
-   "name": "Նոր տարվա օր"
+   "name": "New Year's Day",
+   "local_name": "Նոր տարվա օր"
   },
   {
    "date": "2027-01-02",
-   "name": "Նոր տարվա օր"
+   "name": "New Year's Day",
+   "local_name": "Նոր տարվա օր"
   },
   {
    "date": "2027-01-06",
-   "name": "Սուրբ Ծնունդ եւ Հայտնություն"
+   "name": "Christmas and Epiphany",
+   "local_name": "Սուրբ Ծնունդ եւ Հայտնություն"
   },
   {
    "date": "2027-01-27",
-   "name": "Հայրենիքի պաշտպանության համար զոհվածների հիշատակի օր"
+   "name": "Day of Remembrance for the Fallen Defenders of the Fatherland",
+   "local_name": "Հայրենիքի պաշտպանության համար զոհվածների հիշատակի օր"
   },
   {
    "date": "2027-01-28",
-   "name": "Բանակի օր"
+   "name": "Army Day",
+   "local_name": "Բանակի օր"
   },
   {
    "date": "2027-03-08",
-   "name": "Կանանց տոն"
+   "name": "Women's Day",
+   "local_name": "Կանանց տոն"
   },
   {
    "date": "2027-04-24",
-   "name": "Հայոց ցեղասպանության զոհերի հիշատակի օր"
+   "name": "Day of Remembrance of the Victims of Armenian Genocide",
+   "local_name": "Հայոց ցեղասպանության զոհերի հիշատակի օր"
   },
   {
    "date": "2027-05-01",
-   "name": "Աշխատանքի օր"
+   "name": "Labor Day",
+   "local_name": "Աշխատանքի օր"
   },
   {
    "date": "2027-05-09",
-   "name": "Հաղթանակի և Խաղաղության տոն"
+   "name": "Victory and Peace Day",
+   "local_name": "Հաղթանակի և Խաղաղության տոն"
   },
   {
    "date": "2027-05-28",
-   "name": "Հանրապետության օր"
+   "name": "Republic Day",
+   "local_name": "Հանրապետության օր"
   },
   {
    "date": "2027-07-05",
-   "name": "Սահմանադրության օր"
+   "name": "Constitution Day",
+   "local_name": "Սահմանադրության օր"
   },
   {
    "date": "2027-09-21",
-   "name": "Անկախության օր"
+   "name": "Independence Day",
+   "local_name": "Անկախության օր"
   },
   {
    "date": "2027-12-31",
-   "name": "Նոր տարվա գիշեր"
+   "name": "New Year's Eve",
+   "local_name": "Նոր տարվա գիշեր"
   }
  ]
 }

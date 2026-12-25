@@ -14,167 +14,208 @@
  "holidays": [
   {
    "date": "2025-01-01",
-   "name": "Año Nuevo"
+   "name": "New Year's Day",
+   "local_name": "Año Nuevo"
   },
   {
    "date": "2025-03-03",
-   "name": "Día de los Héroes de la Patria"
+   "name": "Patriots Day",
+   "local_name": "Día de los Héroes de la Patria"
   },
   {
    "date": "2025-04-17",
-   "name": "Jueves Santo"
+   "name": "Maundy Thursday",
+   "local_name": "Jueves Santo"
   },
   {
    "date": "2025-04-18",
-   "name": "Viernes Santo"
+   "name": "Good Friday",
+   "local_name": "Viernes Santo"
   },
   {
    "date": "2025-04-20",
-   "name": "Domingo de Resurrección"
+   "name": "Easter Sunday",
+   "local_name": "Domingo de Resurrección"
   },
   {
    "date": "2025-05-01",
-   "name": "Día de los Trabajadores"
+   "name": "Workers' Day",
+   "local_name": "Día de los Trabajadores"
   },
   {
    "date": "2025-05-14",
-   "name": "Feriado Nacional"
+   "name": "National Holiday",
+   "local_name": "Feriado Nacional"
   },
   {
    "date": "2025-05-15",
-   "name": "Día de la Independencia Nacional"
+   "name": "National Independence Day",
+   "local_name": "Día de la Independencia Nacional"
   },
   {
    "date": "2025-06-16",
-   "name": "Día de la Paz del Chaco"
+   "name": "Chaco Armistice Day",
+   "local_name": "Día de la Paz del Chaco"
   },
   {
    "date": "2025-08-15",
-   "name": "Día de la Fundación de Asunción"
+   "name": "Asuncion Foundation's Day",
+   "local_name": "Día de la Fundación de Asunción"
   },
   {
    "date": "2025-09-29",
-   "name": "Día de la Batalla de Boquerón"
+   "name": "Boqueron Battle Day",
+   "local_name": "Día de la Batalla de Boquerón"
   },
   {
    "date": "2025-12-08",
-   "name": "Día de la Virgen de Caacupé"
+   "name": "Caacupe Virgin Day",
+   "local_name": "Día de la Virgen de Caacupé"
   },
   {
    "date": "2025-12-25",
-   "name": "Día de la Navidad"
+   "name": "Christmas Day",
+   "local_name": "Día de la Navidad"
   },
   {
    "date": "2026-01-01",
-   "name": "Año Nuevo"
+   "name": "New Year's Day",
+   "local_name": "Año Nuevo"
   },
   {
    "date": "2026-03-01",
-   "name": "Día de los Héroes de la Patria"
+   "name": "Patriots Day",
+   "local_name": "Día de los Héroes de la Patria"
   },
   {
    "date": "2026-04-02",
-   "name": "Jueves Santo"
+   "name": "Maundy Thursday",
+   "local_name": "Jueves Santo"
   },
   {
    "date": "2026-04-03",
-   "name": "Viernes Santo"
+   "name": "Good Friday",
+   "local_name": "Viernes Santo"
   },
   {
    "date": "2026-04-05",
-   "name": "Domingo de Resurrección"
+   "name": "Easter Sunday",
+   "local_name": "Domingo de Resurrección"
   },
   {
    "date": "2026-05-01",
-   "name": "Día de los Trabajadores"
+   "name": "Workers' Day",
+   "local_name": "Día de los Trabajadores"
   },
   {
    "date": "2026-05-14",
-   "name": "Feriado Nacional"
+   "name": "National Holiday",
+   "local_name": "Feriado Nacional"
   },
   {
    "date": "2026-05-15",
-   "name": "Día de la Independencia Nacional"
+   "name": "National Independence Day",
+   "local_name": "Día de la Independencia Nacional"
   },
   {
    "date": "2026-06-12",
-   "name": "Día de la Paz del Chaco"
+   "name": "Chaco Armistice Day",
+   "local_name": "Día de la Paz del Chaco"
   },
   {
    "date": "2026-06-22",
-   "name": "Día de la Jura de la Constitución Nacional"
+   "name": "Constitution Oath Day",
+   "local_name": "Día de la Jura de la Constitución Nacional"
   },
   {
    "date": "2026-08-15",
-   "name": "Día de la Fundación de Asunción"
+   "name": "Asuncion Foundation's Day",
+   "local_name": "Día de la Fundación de Asunción"
   },
   {
    "date": "2026-09-29",
-   "name": "Día de la Batalla de Boquerón"
+   "name": "Boqueron Battle Day",
+   "local_name": "Día de la Batalla de Boquerón"
   },
   {
    "date": "2026-12-08",
-   "name": "Día de la Virgen de Caacupé"
+   "name": "Caacupe Virgin Day",
+   "local_name": "Día de la Virgen de Caacupé"
   },
   {
    "date": "2026-12-25",
-   "name": "Día de la Navidad"
+   "name": "Christmas Day",
+   "local_name": "Día de la Navidad"
   },
   {
    "date": "2027-01-01",
-   "name": "Año Nuevo"
+   "name": "New Year's Day",
+   "local_name": "Año Nuevo"
   },
   {
    "date": "2027-03-01",
-   "name": "Día de los Héroes de la Patria"
+   "name": "Patriots Day",
+   "local_name": "Día de los Héroes de la Patria"
   },
   {
    "date": "2027-03-25",
-   "name": "Jueves Santo"
+   "name": "Maundy Thursday",
+   "local_name": "Jueves Santo"
   },
   {
    "date": "2027-03-26",
-   "name": "Viernes Santo"
+   "name": "Good Friday",
+   "local_name": "Viernes Santo"
   },
   {
    "date": "2027-03-28",
-   "name": "Domingo de Resurrección"
+   "name": "Easter Sunday",
+   "local_name": "Domingo de Resurrección"
   },
   {
    "date": "2027-05-01",
-   "name": "Día de los Trabajadores"
+   "name": "Workers' Day",
+   "local_name": "Día de los Trabajadores"
   },
   {
    "date": "2027-05-14",
-   "name": "Feriado Nacional"
+   "name": "National Holiday",
+   "local_name": "Feriado Nacional"
   },
   {
    "date": "2027-05-15",
-   "name": "Día de la Independencia Nacional"
+   "name": "National Independence Day",
+   "local_name": "Día de la Independencia Nacional"
   },
   {
    "date": "2027-06-12",
-   "name": "Día de la Paz del Chaco"
+   "name": "Chaco Armistice Day",
+   "local_name": "Día de la Paz del Chaco"
   },
   {
    "date": "2027-06-20",
-   "name": "Día de la Jura de la Constitución Nacional"
+   "name": "Constitution Oath Day",
+   "local_name": "Día de la Jura de la Constitución Nacional"
   },
   {
    "date": "2027-08-15",
-   "name": "Día de la Fundación de Asunción"
+   "name": "Asuncion Foundation's Day",
+   "local_name": "Día de la Fundación de Asunción"
   },
   {
    "date": "2027-09-29",
-   "name": "Día de la Batalla de Boquerón"
+   "name": "Boqueron Battle Day",
+   "local_name": "Día de la Batalla de Boquerón"
   },
   {
    "date": "2027-12-08",
-   "name": "Día de la Virgen de Caacupé"
+   "name": "Caacupe Virgin Day",
+   "local_name": "Día de la Virgen de Caacupé"
   },
   {
    "date": "2027-12-25",
-   "name": "Día de la Navidad"
+   "name": "Christmas Day",
+   "local_name": "Día de la Navidad"
   }
  ]
 }

@@ -15,159 +15,198 @@
  "holidays": [
   {
    "date": "2025-01-01",
-   "name": "Jour de l'an"
+   "name": "New Year's Day",
+   "local_name": "Jour de l'an"
   },
   {
    "date": "2025-03-01",
-   "name": "Ramadan"
+   "name": "First Day of Ramadan",
+   "local_name": "Ramadan"
   },
   {
    "date": "2025-03-30",
-   "name": "l'Aïd El-Fitr"
+   "name": "Eid al-Fitr",
+   "local_name": "l'Aïd El-Fitr"
   },
   {
    "date": "2025-04-21",
-   "name": "Lundi de Pâques"
+   "name": "Easter Monday",
+   "local_name": "Lundi de Pâques"
   },
   {
    "date": "2025-04-27",
-   "name": "Fête de l'indépendance"
+   "name": "Independence Day",
+   "local_name": "Fête de l'indépendance"
   },
   {
    "date": "2025-05-01",
-   "name": "Fête du travail"
+   "name": "Labor Day",
+   "local_name": "Fête du travail"
   },
   {
    "date": "2025-05-29",
-   "name": "Fête de l'Ascension"
+   "name": "Ascension Day",
+   "local_name": "Fête de l'Ascension"
   },
   {
    "date": "2025-06-07",
-   "name": "Tabaski"
+   "name": "Eid al-Adha",
+   "local_name": "Tabaski"
   },
   {
    "date": "2025-06-09",
-   "name": "Lundi de Pentecôte"
+   "name": "Pentecost Monday",
+   "local_name": "Lundi de Pentecôte"
   },
   {
    "date": "2025-06-21",
-   "name": "Fête des Martyrs"
+   "name": "Martyrs' Day",
+   "local_name": "Fête des Martyrs"
   },
   {
    "date": "2025-08-15",
-   "name": "Assomption"
+   "name": "Assumption Day",
+   "local_name": "Assomption"
   },
   {
    "date": "2025-11-01",
-   "name": "Toussaint"
+   "name": "All Saints' Day",
+   "local_name": "Toussaint"
   },
   {
    "date": "2025-12-25",
-   "name": "Noël"
+   "name": "Christmas Day",
+   "local_name": "Noël"
   },
   {
    "date": "2026-01-01",
-   "name": "Jour de l'an"
+   "name": "New Year's Day",
+   "local_name": "Jour de l'an"
   },
   {
    "date": "2026-02-18",
-   "name": "Ramadan (estimé)"
+   "name": "First Day of Ramadan (estimated)",
+   "local_name": "Ramadan (estimé)"
   },
   {
    "date": "2026-03-20",
-   "name": "l'Aïd El-Fitr (estimé)"
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "l'Aïd El-Fitr (estimé)"
   },
   {
    "date": "2026-04-06",
-   "name": "Lundi de Pâques"
+   "name": "Easter Monday",
+   "local_name": "Lundi de Pâques"
   },
   {
    "date": "2026-04-27",
-   "name": "Fête de l'indépendance"
+   "name": "Independence Day",
+   "local_name": "Fête de l'indépendance"
   },
   {
    "date": "2026-05-01",
-   "name": "Fête du travail"
+   "name": "Labor Day",
+   "local_name": "Fête du travail"
   },
   {
    "date": "2026-05-14",
-   "name": "Fête de l'Ascension"
+   "name": "Ascension Day",
+   "local_name": "Fête de l'Ascension"
   },
   {
    "date": "2026-05-25",
-   "name": "Lundi de Pentecôte"
+   "name": "Pentecost Monday",
+   "local_name": "Lundi de Pentecôte"
   },
   {
    "date": "2026-05-27",
-   "name": "Tabaski (estimé)"
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "Tabaski (estimé)"
   },
   {
    "date": "2026-06-21",
-   "name": "Fête des Martyrs"
+   "name": "Martyrs' Day",
+   "local_name": "Fête des Martyrs"
   },
   {
    "date": "2026-08-15",
-   "name": "Assomption"
+   "name": "Assumption Day",
+   "local_name": "Assomption"
   },
   {
    "date": "2026-11-01",
-   "name": "Toussaint"
+   "name": "All Saints' Day",
+   "local_name": "Toussaint"
   },
   {
    "date": "2026-12-25",
-   "name": "Noël"
+   "name": "Christmas Day",
+   "local_name": "Noël"
   },
   {
    "date": "2027-01-01",
-   "name": "Jour de l'an"
+   "name": "New Year's Day",
+   "local_name": "Jour de l'an"
   },
   {
    "date": "2027-02-08",
-   "name": "Ramadan (estimé)"
+   "name": "First Day of Ramadan (estimated)",
+   "local_name": "Ramadan (estimé)"
   },
   {
    "date": "2027-03-09",
-   "name": "l'Aïd El-Fitr (estimé)"
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "l'Aïd El-Fitr (estimé)"
   },
   {
    "date": "2027-03-29",
-   "name": "Lundi de Pâques"
+   "name": "Easter Monday",
+   "local_name": "Lundi de Pâques"
   },
   {
    "date": "2027-04-27",
-   "name": "Fête de l'indépendance"
+   "name": "Independence Day",
+   "local_name": "Fête de l'indépendance"
   },
   {
    "date": "2027-05-01",
-   "name": "Fête du travail"
+   "name": "Labor Day",
+   "local_name": "Fête du travail"
   },
   {
    "date": "2027-05-06",
-   "name": "Fête de l'Ascension"
+   "name": "Ascension Day",
+   "local_name": "Fête de l'Ascension"
   },
   {
    "date": "2027-05-16",
-   "name": "Tabaski (estimé)"
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "Tabaski (estimé)"
   },
   {
    "date": "2027-05-17",
-   "name": "Lundi de Pentecôte"
+   "name": "Pentecost Monday",
+   "local_name": "Lundi de Pentecôte"
   },
   {
    "date": "2027-06-21",
-   "name": "Fête des Martyrs"
+   "name": "Martyrs' Day",
+   "local_name": "Fête des Martyrs"
   },
   {
    "date": "2027-08-15",
-   "name": "Assomption"
+   "name": "Assumption Day",
+   "local_name": "Assomption"
   },
   {
    "date": "2027-11-01",
-   "name": "Toussaint"
+   "name": "All Saints' Day",
+   "local_name": "Toussaint"
   },
   {
    "date": "2027-12-25",
-   "name": "Noël"
+   "name": "Christmas Day",
+   "local_name": "Noël"
   }
  ]
 }

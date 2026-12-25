@@ -15,147 +15,183 @@
  "holidays": [
   {
    "date": "2025-01-01",
-   "name": "uusaasta"
+   "name": "New Year's Day",
+   "local_name": "uusaasta"
   },
   {
    "date": "2025-02-24",
-   "name": "iseseisvuspäev"
+   "name": "Independence Day",
+   "local_name": "iseseisvuspäev"
   },
   {
    "date": "2025-04-18",
-   "name": "suur reede"
+   "name": "Good Friday",
+   "local_name": "suur reede"
   },
   {
    "date": "2025-04-20",
-   "name": "ülestõusmispühade 1. püha"
+   "name": "Easter Sunday",
+   "local_name": "ülestõusmispühade 1. püha"
   },
   {
    "date": "2025-05-01",
-   "name": "kevadpüha"
+   "name": "May Day",
+   "local_name": "kevadpüha"
   },
   {
    "date": "2025-06-08",
-   "name": "nelipühade 1. püha"
+   "name": "Pentecost",
+   "local_name": "nelipühade 1. püha"
   },
   {
    "date": "2025-06-23",
-   "name": "võidupüha"
+   "name": "Victory Day",
+   "local_name": "võidupüha"
   },
   {
    "date": "2025-06-24",
-   "name": "jaanipäev"
+   "name": "Midsummer Day",
+   "local_name": "jaanipäev"
   },
   {
    "date": "2025-08-20",
-   "name": "taasiseseisvumispäev"
+   "name": "Independence Restoration Day",
+   "local_name": "taasiseseisvumispäev"
   },
   {
    "date": "2025-12-24",
-   "name": "jõululaupäev"
+   "name": "Christmas Eve",
+   "local_name": "jõululaupäev"
   },
   {
    "date": "2025-12-25",
-   "name": "esimene jõulupüha"
+   "name": "Christmas Day",
+   "local_name": "esimene jõulupüha"
   },
   {
    "date": "2025-12-26",
-   "name": "teine jõulupüha"
+   "name": "Second Day of Christmas",
+   "local_name": "teine jõulupüha"
   },
   {
    "date": "2026-01-01",
-   "name": "uusaasta"
+   "name": "New Year's Day",
+   "local_name": "uusaasta"
   },
   {
    "date": "2026-02-24",
-   "name": "iseseisvuspäev"
+   "name": "Independence Day",
+   "local_name": "iseseisvuspäev"
   },
   {
    "date": "2026-04-03",
-   "name": "suur reede"
+   "name": "Good Friday",
+   "local_name": "suur reede"
   },
   {
    "date": "2026-04-05",
-   "name": "ülestõusmispühade 1. püha"
+   "name": "Easter Sunday",
+   "local_name": "ülestõusmispühade 1. püha"
   },
   {
    "date": "2026-05-01",
-   "name": "kevadpüha"
+   "name": "May Day",
+   "local_name": "kevadpüha"
   },
   {
    "date": "2026-05-24",
-   "name": "nelipühade 1. püha"
+   "name": "Pentecost",
+   "local_name": "nelipühade 1. püha"
   },
   {
    "date": "2026-06-23",
-   "name": "võidupüha"
+   "name": "Victory Day",
+   "local_name": "võidupüha"
   },
   {
    "date": "2026-06-24",
-   "name": "jaanipäev"
+   "name": "Midsummer Day",
+   "local_name": "jaanipäev"
   },
   {
    "date": "2026-08-20",
-   "name": "taasiseseisvumispäev"
+   "name": "Independence Restoration Day",
+   "local_name": "taasiseseisvumispäev"
   },
   {
    "date": "2026-12-24",
-   "name": "jõululaupäev"
+   "name": "Christmas Eve",
+   "local_name": "jõululaupäev"
   },
   {
    "date": "2026-12-25",
-   "name": "esimene jõulupüha"
+   "name": "Christmas Day",
+   "local_name": "esimene jõulupüha"
   },
   {
    "date": "2026-12-26",
-   "name": "teine jõulupüha"
+   "name": "Second Day of Christmas",
+   "local_name": "teine jõulupüha"
   },
   {
    "date": "2027-01-01",
-   "name": "uusaasta"
+   "name": "New Year's Day",
+   "local_name": "uusaasta"
   },
   {
    "date": "2027-02-24",
-   "name": "iseseisvuspäev"
+   "name": "Independence Day",
+   "local_name": "iseseisvuspäev"
   },
   {
    "date": "2027-03-26",
-   "name": "suur reede"
+   "name": "Good Friday",
+   "local_name": "suur reede"
   },
   {
    "date": "2027-03-28",
-   "name": "ülestõusmispühade 1. püha"
+   "name": "Easter Sunday",
+   "local_name": "ülestõusmispühade 1. püha"
   },
   {
    "date": "2027-05-01",
-   "name": "kevadpüha"
+   "name": "May Day",
+   "local_name": "kevadpüha"
   },
   {
    "date": "2027-05-16",
-   "name": "nelipühade 1. püha"
+   "name": "Pentecost",
+   "local_name": "nelipühade 1. püha"
   },
   {
    "date": "2027-06-23",
-   "name": "võidupüha"
+   "name": "Victory Day",
+   "local_name": "võidupüha"
   },
   {
    "date": "2027-06-24",
-   "name": "jaanipäev"
+   "name": "Midsummer Day",
+   "local_name": "jaanipäev"
   },
   {
    "date": "2027-08-20",
-   "name": "taasiseseisvumispäev"
+   "name": "Independence Restoration Day",
+   "local_name": "taasiseseisvumispäev"
   },
   {
    "date": "2027-12-24",
-   "name": "jõululaupäev"
+   "name": "Christmas Eve",
+   "local_name": "jõululaupäev"
   },
   {
    "date": "2027-12-25",
-   "name": "esimene jõulupüha"
+   "name": "Christmas Day",
+   "local_name": "esimene jõulupüha"
   },
   {
    "date": "2027-12-26",
-   "name": "teine jõulupüha"
+   "name": "Second Day of Christmas",
+   "local_name": "teine jõulupüha"
   }
  ]
 }
