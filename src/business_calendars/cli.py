@@ -27,10 +27,10 @@ from .days import (
 )
 
 
-def print_countries():
+def print_countries(today):
     for code in countries():
         content = json.loads((BUILT_IN / f"{code}.json").read_text(encoding="utf-8"))
-        weekend = sorted(load(code)[0].weekend_on(dt.date.today()))
+        weekend = sorted(load(code)[0].weekend_on(today))
         print(f"{code}  {content['country']:<44}  {', '.join(WEEKDAYS[number] for number in weekend)}")
 
 
@@ -53,7 +53,7 @@ def main(argv=None):
     ap.add_argument("--list", action="store_true", help="print every country and its weekend")
     args = ap.parse_args(argv)
     if args.list:
-        print_countries()
+        print_countries(dt.datetime.now(ZoneInfo(args.tz)).date())
         return 0
     if not args.calendars:
         ap.error("name at least one country, for example: business-calendars eg")

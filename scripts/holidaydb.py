@@ -51,7 +51,7 @@ def main():
     ap.add_argument("years", nargs="*", type=int, help="years to include (default this year and next)")
     args = ap.parse_args()
 
-    this_year = dt.date.today().year
+    this_year = dt.datetime.now(dt.timezone.utc).year
     years = set(args.years) or {this_year, this_year + 1}
     holidays = sorted(
         (

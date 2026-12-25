@@ -61,6 +61,11 @@ def weekends(code, years):
     """(last day, weekend) for each period, oldest first. The last one is the weekend now."""
     if code in WEEKENDS:
         return [(until, week) for until, week in WEEKENDS[code] if until.year >= years[0]]
+    return upstream_weekends(code, years)
+
+
+def upstream_weekends(code, years):
+    """The same periods, as python-holidays has them."""
     found, periods = holidays.country_holidays(code), []
     day = dt.date(years[0], 1, 1)
     while day.year <= years[-1]:
@@ -113,6 +118,12 @@ def build(code, years):
     }
 
 
+def default_years():
+    """Last year, this year and next, in UTC, so every machine builds the same years."""
+    this_year = dt.datetime.now(dt.timezone.utc).year
+    return [this_year - 1, this_year, this_year + 1]
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("countries", nargs="*", help="ISO 3166-1 alpha-2 codes (default: every country)")
@@ -120,8 +131,7 @@ def main():
     ap.add_argument("--years", nargs="*", type=int)
     args = ap.parse_args()
 
-    this_year = dt.date.today().year
-    years = args.years or [this_year - 1, this_year, this_year + 1]
+    years = args.years or default_years()
     args.out.mkdir(parents=True, exist_ok=True)
     for code in args.countries or holidays.list_supported_countries(include_aliases=False):
         page = args.out / f"{code.lower()}.json"
