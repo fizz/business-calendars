@@ -15,183 +15,228 @@
  "holidays": [
   {
    "date": "2025-01-01",
-   "name": "ሓዲሽ ዓመት"
+   "name": "New Year's Day",
+   "local_name": "ሓዲሽ ዓመት"
   },
   {
    "date": "2025-01-07",
-   "name": "ልደት"
+   "name": "Orthodox Christmas",
+   "local_name": "ልደት"
   },
   {
    "date": "2025-01-19",
-   "name": "ጥምቀት"
+   "name": "Epiphany",
+   "local_name": "ጥምቀት"
   },
   {
    "date": "2025-03-08",
-   "name": "መዓልቲ ኣነስቲ"
+   "name": "Women's Day",
+   "local_name": "መዓልቲ ኣነስቲ"
   },
   {
    "date": "2025-03-30",
-   "name": "ዒድ ኣልፈጥር (ግምት)"
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "ዒድ ኣልፈጥር (ግምት)"
   },
   {
    "date": "2025-04-18",
-   "name": "ዓርቢ ስቅለት"
+   "name": "Good Friday",
+   "local_name": "ዓርቢ ስቅለት"
   },
   {
    "date": "2025-04-20",
-   "name": "ፋሲካ"
+   "name": "Orthodox Easter",
+   "local_name": "ፋሲካ"
   },
   {
    "date": "2025-05-01",
-   "name": "ዓለማዊ መዓልቲ ሰራሕተኛታት"
+   "name": "International Workers' Day",
+   "local_name": "ዓለማዊ መዓልቲ ሰራሕተኛታት"
   },
   {
    "date": "2025-05-24",
-   "name": "መዓልቲ ናጽነት"
+   "name": "Independence Day",
+   "local_name": "መዓልቲ ናጽነት"
   },
   {
    "date": "2025-06-06",
-   "name": "ዒድ ኣልኣድሓ (ግምት)"
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "ዒድ ኣልኣድሓ (ግምት)"
   },
   {
    "date": "2025-06-20",
-   "name": "መዓልቲ ስውኣት"
+   "name": "Martyrs' Day",
+   "local_name": "መዓልቲ ስውኣት"
   },
   {
    "date": "2025-09-01",
-   "name": "ባሕቲ መስከረም"
+   "name": "Revolution Day",
+   "local_name": "ባሕቲ መስከረም"
   },
   {
    "date": "2025-09-04",
-   "name": "መውሊድ (ግምት)"
+   "name": "Prophet's Birthday (estimated)",
+   "local_name": "መውሊድ (ግምት)"
   },
   {
    "date": "2025-09-11",
-   "name": "ሓድሽ ዓመት ግእዝ"
+   "name": "Ethiopian New Year",
+   "local_name": "ሓድሽ ዓመት ግእዝ"
   },
   {
    "date": "2025-09-27",
-   "name": "መስቀል"
+   "name": "Finding of the True Cross",
+   "local_name": "መስቀል"
   },
   {
    "date": "2026-01-01",
-   "name": "ሓዲሽ ዓመት"
+   "name": "New Year's Day",
+   "local_name": "ሓዲሽ ዓመት"
   },
   {
    "date": "2026-01-07",
-   "name": "ልደት"
+   "name": "Orthodox Christmas",
+   "local_name": "ልደት"
   },
   {
    "date": "2026-01-19",
-   "name": "ጥምቀት"
+   "name": "Epiphany",
+   "local_name": "ጥምቀት"
   },
   {
    "date": "2026-03-08",
-   "name": "መዓልቲ ኣነስቲ"
+   "name": "Women's Day",
+   "local_name": "መዓልቲ ኣነስቲ"
   },
   {
    "date": "2026-03-20",
-   "name": "ዒድ ኣልፈጥር (ግምት)"
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "ዒድ ኣልፈጥር (ግምት)"
   },
   {
    "date": "2026-04-10",
-   "name": "ዓርቢ ስቅለት"
+   "name": "Good Friday",
+   "local_name": "ዓርቢ ስቅለት"
   },
   {
    "date": "2026-04-12",
-   "name": "ፋሲካ"
+   "name": "Orthodox Easter",
+   "local_name": "ፋሲካ"
   },
   {
    "date": "2026-05-01",
-   "name": "ዓለማዊ መዓልቲ ሰራሕተኛታት"
+   "name": "International Workers' Day",
+   "local_name": "ዓለማዊ መዓልቲ ሰራሕተኛታት"
   },
   {
    "date": "2026-05-24",
-   "name": "መዓልቲ ናጽነት"
+   "name": "Independence Day",
+   "local_name": "መዓልቲ ናጽነት"
   },
   {
    "date": "2026-05-27",
-   "name": "ዒድ ኣልኣድሓ (ግምት)"
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "ዒድ ኣልኣድሓ (ግምት)"
   },
   {
    "date": "2026-06-20",
-   "name": "መዓልቲ ስውኣት"
+   "name": "Martyrs' Day",
+   "local_name": "መዓልቲ ስውኣት"
   },
   {
    "date": "2026-08-25",
-   "name": "መውሊድ (ግምት)"
+   "name": "Prophet's Birthday (estimated)",
+   "local_name": "መውሊድ (ግምት)"
   },
   {
    "date": "2026-09-01",
-   "name": "ባሕቲ መስከረም"
+   "name": "Revolution Day",
+   "local_name": "ባሕቲ መስከረም"
   },
   {
    "date": "2026-09-11",
-   "name": "ሓድሽ ዓመት ግእዝ"
+   "name": "Ethiopian New Year",
+   "local_name": "ሓድሽ ዓመት ግእዝ"
   },
   {
    "date": "2026-09-27",
-   "name": "መስቀል"
+   "name": "Finding of the True Cross",
+   "local_name": "መስቀል"
   },
   {
    "date": "2027-01-01",
-   "name": "ሓዲሽ ዓመት"
+   "name": "New Year's Day",
+   "local_name": "ሓዲሽ ዓመት"
   },
   {
    "date": "2027-01-07",
-   "name": "ልደት"
+   "name": "Orthodox Christmas",
+   "local_name": "ልደት"
   },
   {
    "date": "2027-01-19",
-   "name": "ጥምቀት"
+   "name": "Epiphany",
+   "local_name": "ጥምቀት"
   },
   {
    "date": "2027-03-08",
-   "name": "መዓልቲ ኣነስቲ"
+   "name": "Women's Day",
+   "local_name": "መዓልቲ ኣነስቲ"
   },
   {
    "date": "2027-03-09",
-   "name": "ዒድ ኣልፈጥር (ግምት)"
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "ዒድ ኣልፈጥር (ግምት)"
   },
   {
    "date": "2027-04-30",
-   "name": "ዓርቢ ስቅለት"
+   "name": "Good Friday",
+   "local_name": "ዓርቢ ስቅለት"
   },
   {
    "date": "2027-05-01",
-   "name": "ዓለማዊ መዓልቲ ሰራሕተኛታት"
+   "name": "International Workers' Day",
+   "local_name": "ዓለማዊ መዓልቲ ሰራሕተኛታት"
   },
   {
    "date": "2027-05-02",
-   "name": "ፋሲካ"
+   "name": "Orthodox Easter",
+   "local_name": "ፋሲካ"
   },
   {
    "date": "2027-05-16",
-   "name": "ዒድ ኣልኣድሓ (ግምት)"
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "ዒድ ኣልኣድሓ (ግምት)"
   },
   {
    "date": "2027-05-24",
-   "name": "መዓልቲ ናጽነት"
+   "name": "Independence Day",
+   "local_name": "መዓልቲ ናጽነት"
   },
   {
    "date": "2027-06-20",
-   "name": "መዓልቲ ስውኣት"
+   "name": "Martyrs' Day",
+   "local_name": "መዓልቲ ስውኣት"
   },
   {
    "date": "2027-08-14",
-   "name": "መውሊድ (ግምት)"
+   "name": "Prophet's Birthday (estimated)",
+   "local_name": "መውሊድ (ግምት)"
   },
   {
    "date": "2027-09-01",
-   "name": "ባሕቲ መስከረም"
+   "name": "Revolution Day",
+   "local_name": "ባሕቲ መስከረም"
   },
   {
    "date": "2027-09-12",
-   "name": "ሓድሽ ዓመት ግእዝ"
+   "name": "Ethiopian New Year",
+   "local_name": "ሓድሽ ዓመት ግእዝ"
   },
   {
    "date": "2027-09-28",
-   "name": "መስቀል"
+   "name": "Finding of the True Cross",
+   "local_name": "መስቀል"
   }
  ]
 }

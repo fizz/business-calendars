@@ -34,7 +34,7 @@ class Calendar:
         if day in self.holidays:
             return self.holidays[day]
         if day.weekday() in self.weekend_on(day) and day not in self.workdays:
-            return WEEKDAYS[day.weekday()]
+            return f"weekend ({WEEKDAYS[day.weekday()]})"
         return None
 
 
@@ -55,7 +55,12 @@ def _weekend(names):
 
 
 def _dates(entries, unnamed):
-    return {dt.date.fromisoformat(entry["date"]): entry.get("name", unnamed) for entry in entries}
+    return {dt.date.fromisoformat(entry["date"]): _name(entry, unnamed) for entry in entries}
+
+
+def _name(entry, unnamed):
+    name, own = entry.get("name", unnamed), entry.get("local_name")
+    return f"{name} ({own})" if own else name
 
 
 def _load_one(spec):
@@ -66,7 +71,7 @@ def _load_one(spec):
     if not (place.isalpha() and page.exists()):
         page = Path(place)
         if not page.is_file():
-            raise ValueError(f"no country code or calendar file named {place!r}")
+            raise ValueError(f"no country code or calendar file named {place!r}: business-calendars --list prints the codes")
     content = json.loads(page.read_text(encoding="utf-8"))
     if isinstance(content, list):
         content = {"holidays": content}

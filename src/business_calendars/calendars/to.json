@@ -15,139 +15,173 @@
  "holidays": [
   {
    "date": "2025-01-01",
-   "name": "ʻUluaki ʻAho ʻo e Taʻu Foʻou"
+   "name": "New Year's Day",
+   "local_name": "ʻUluaki ʻAho ʻo e Taʻu Foʻou"
   },
   {
    "date": "2025-04-18",
-   "name": "Falaite Lelei"
+   "name": "Good Friday",
+   "local_name": "Falaite Lelei"
   },
   {
    "date": "2025-04-21",
-   "name": "Monite ʻo e Toetuʻu"
+   "name": "Easter Monday",
+   "local_name": "Monite ʻo e Toetuʻu"
   },
   {
    "date": "2025-04-25",
-   "name": "ʻAho Anzac"
+   "name": "ANZAC Day",
+   "local_name": "ʻAho Anzac"
   },
   {
    "date": "2025-06-02",
-   "name": "ʻAho Tauʻataina (fakatokangaʻi)"
+   "name": "Emancipation Day (observed)",
+   "local_name": "ʻAho Tauʻataina (fakatokangaʻi)"
   },
   {
    "date": "2025-07-04",
-   "name": "ʻAho ʻAloʻi ʻo ʻEne ʻAfio ko e Tuʻi ʻo Tonga ʻoku lolotonga Pule"
+   "name": "Birthday of the Reigning Sovereign of Tonga",
+   "local_name": "ʻAho ʻAloʻi ʻo ʻEne ʻAfio ko e Tuʻi ʻo Tonga ʻoku lolotonga Pule"
   },
   {
    "date": "2025-09-17",
-   "name": "ʻAho ʻAloʻi ʻo e ʻEa ki he Kalauni ʻo Tonga"
+   "name": "Birthday of the Heir to the Crown of Tonga",
+   "local_name": "ʻAho ʻAloʻi ʻo e ʻEa ki he Kalauni ʻo Tonga"
   },
   {
    "date": "2025-11-03",
-   "name": "ʻAho Konisitutone (fakatokangaʻi)"
+   "name": "Constitution Day (observed)",
+   "local_name": "ʻAho Konisitutone (fakatokangaʻi)"
   },
   {
    "date": "2025-12-08",
-   "name": "ʻAho Fakamanatu ʻo e Hilifaki Kalauni ʻo ʻEne ʻAfio ko Siaosi Tupou I (fakatokangaʻi)"
+   "name": "Anniversary of the Coronation of HM King George Tupou I (observed)",
+   "local_name": "ʻAho Fakamanatu ʻo e Hilifaki Kalauni ʻo ʻEne ʻAfio ko Siaosi Tupou I (fakatokangaʻi)"
   },
   {
    "date": "2025-12-25",
-   "name": "ʻAho Kilisimasi"
+   "name": "Christmas Day",
+   "local_name": "ʻAho Kilisimasi"
   },
   {
    "date": "2025-12-26",
-   "name": "ʻAho 2 ʻo e Kilisimasi"
+   "name": "Boxing Day",
+   "local_name": "ʻAho 2 ʻo e Kilisimasi"
   },
   {
    "date": "2026-01-01",
-   "name": "ʻUluaki ʻAho ʻo e Taʻu Foʻou"
+   "name": "New Year's Day",
+   "local_name": "ʻUluaki ʻAho ʻo e Taʻu Foʻou"
   },
   {
    "date": "2026-04-03",
-   "name": "Falaite Lelei"
+   "name": "Good Friday",
+   "local_name": "Falaite Lelei"
   },
   {
    "date": "2026-04-06",
-   "name": "Monite ʻo e Toetuʻu"
+   "name": "Easter Monday",
+   "local_name": "Monite ʻo e Toetuʻu"
   },
   {
    "date": "2026-04-25",
-   "name": "ʻAho Anzac"
+   "name": "ANZAC Day",
+   "local_name": "ʻAho Anzac"
   },
   {
    "date": "2026-06-08",
-   "name": "ʻAho Tauʻataina (fakatokangaʻi)"
+   "name": "Emancipation Day (observed)",
+   "local_name": "ʻAho Tauʻataina (fakatokangaʻi)"
   },
   {
    "date": "2026-07-04",
-   "name": "ʻAho ʻAloʻi ʻo ʻEne ʻAfio ko e Tuʻi ʻo Tonga ʻoku lolotonga Pule"
+   "name": "Birthday of the Reigning Sovereign of Tonga",
+   "local_name": "ʻAho ʻAloʻi ʻo ʻEne ʻAfio ko e Tuʻi ʻo Tonga ʻoku lolotonga Pule"
   },
   {
    "date": "2026-09-17",
-   "name": "ʻAho ʻAloʻi ʻo e ʻEa ki he Kalauni ʻo Tonga"
+   "name": "Birthday of the Heir to the Crown of Tonga",
+   "local_name": "ʻAho ʻAloʻi ʻo e ʻEa ki he Kalauni ʻo Tonga"
   },
   {
    "date": "2026-11-02",
-   "name": "ʻAho Konisitutone (fakatokangaʻi)"
+   "name": "Constitution Day (observed)",
+   "local_name": "ʻAho Konisitutone (fakatokangaʻi)"
   },
   {
    "date": "2026-12-07",
-   "name": "ʻAho Fakamanatu ʻo e Hilifaki Kalauni ʻo ʻEne ʻAfio ko Siaosi Tupou I (fakatokangaʻi)"
+   "name": "Anniversary of the Coronation of HM King George Tupou I (observed)",
+   "local_name": "ʻAho Fakamanatu ʻo e Hilifaki Kalauni ʻo ʻEne ʻAfio ko Siaosi Tupou I (fakatokangaʻi)"
   },
   {
    "date": "2026-12-25",
-   "name": "ʻAho Kilisimasi"
+   "name": "Christmas Day",
+   "local_name": "ʻAho Kilisimasi"
   },
   {
    "date": "2026-12-26",
-   "name": "ʻAho 2 ʻo e Kilisimasi"
+   "name": "Boxing Day",
+   "local_name": "ʻAho 2 ʻo e Kilisimasi"
   },
   {
    "date": "2027-01-01",
-   "name": "ʻUluaki ʻAho ʻo e Taʻu Foʻou"
+   "name": "New Year's Day",
+   "local_name": "ʻUluaki ʻAho ʻo e Taʻu Foʻou"
   },
   {
    "date": "2027-03-26",
-   "name": "Falaite Lelei"
+   "name": "Good Friday",
+   "local_name": "Falaite Lelei"
   },
   {
    "date": "2027-03-29",
-   "name": "Monite ʻo e Toetuʻu"
+   "name": "Easter Monday",
+   "local_name": "Monite ʻo e Toetuʻu"
   },
   {
    "date": "2027-04-25",
-   "name": "ʻAho Anzac"
+   "name": "ANZAC Day",
+   "local_name": "ʻAho Anzac"
   },
   {
    "date": "2027-06-07",
-   "name": "ʻAho Tauʻataina (fakatokangaʻi)"
+   "name": "Emancipation Day (observed)",
+   "local_name": "ʻAho Tauʻataina (fakatokangaʻi)"
   },
   {
    "date": "2027-07-04",
-   "name": "ʻAho ʻAloʻi ʻo ʻEne ʻAfio ko e Tuʻi ʻo Tonga ʻoku lolotonga Pule"
+   "name": "Birthday of the Reigning Sovereign of Tonga",
+   "local_name": "ʻAho ʻAloʻi ʻo ʻEne ʻAfio ko e Tuʻi ʻo Tonga ʻoku lolotonga Pule"
   },
   {
    "date": "2027-07-05",
-   "name": "ʻAho ʻAloʻi ʻo ʻEne ʻAfio ko e Tuʻi ʻo Tonga ʻoku lolotonga Pule (fakatokangaʻi)"
+   "name": "Birthday of the Reigning Sovereign of Tonga (observed)",
+   "local_name": "ʻAho ʻAloʻi ʻo ʻEne ʻAfio ko e Tuʻi ʻo Tonga ʻoku lolotonga Pule (fakatokangaʻi)"
   },
   {
    "date": "2027-09-17",
-   "name": "ʻAho ʻAloʻi ʻo e ʻEa ki he Kalauni ʻo Tonga"
+   "name": "Birthday of the Heir to the Crown of Tonga",
+   "local_name": "ʻAho ʻAloʻi ʻo e ʻEa ki he Kalauni ʻo Tonga"
   },
   {
    "date": "2027-11-08",
-   "name": "ʻAho Konisitutone (fakatokangaʻi)"
+   "name": "Constitution Day (observed)",
+   "local_name": "ʻAho Konisitutone (fakatokangaʻi)"
   },
   {
    "date": "2027-12-06",
-   "name": "ʻAho Fakamanatu ʻo e Hilifaki Kalauni ʻo ʻEne ʻAfio ko Siaosi Tupou I (fakatokangaʻi)"
+   "name": "Anniversary of the Coronation of HM King George Tupou I (observed)",
+   "local_name": "ʻAho Fakamanatu ʻo e Hilifaki Kalauni ʻo ʻEne ʻAfio ko Siaosi Tupou I (fakatokangaʻi)"
   },
   {
    "date": "2027-12-25",
-   "name": "ʻAho Kilisimasi"
+   "name": "Christmas Day",
+   "local_name": "ʻAho Kilisimasi"
   },
   {
    "date": "2027-12-26",
-   "name": "ʻAho 2 ʻo e Kilisimasi"
+   "name": "Boxing Day",
+   "local_name": "ʻAho 2 ʻo e Kilisimasi"
   }
  ]
 }

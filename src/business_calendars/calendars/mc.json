@@ -15,155 +15,193 @@
  "holidays": [
   {
    "date": "2025-01-01",
-   "name": "Le jour de l'An"
+   "name": "New Year's Day",
+   "local_name": "Le jour de l'An"
   },
   {
    "date": "2025-01-27",
-   "name": "Le jour de la Sainte-Dévote"
+   "name": "Saint Devote's Day",
+   "local_name": "Le jour de la Sainte-Dévote"
   },
   {
    "date": "2025-04-21",
-   "name": "Le Lundi de Pâques"
+   "name": "Easter Monday",
+   "local_name": "Le Lundi de Pâques"
   },
   {
    "date": "2025-05-01",
-   "name": "Le jour de la Fête du Travail"
+   "name": "Labor Day",
+   "local_name": "Le jour de la Fête du Travail"
   },
   {
    "date": "2025-05-29",
-   "name": "Le jour de l'Ascension"
+   "name": "Ascension Day",
+   "local_name": "Le jour de l'Ascension"
   },
   {
    "date": "2025-06-09",
-   "name": "Le Lundi de Pentecôte"
+   "name": "Pentecost Monday",
+   "local_name": "Le Lundi de Pentecôte"
   },
   {
    "date": "2025-06-19",
-   "name": "Le jour de la Fête Dieu"
+   "name": "Corpus Christi",
+   "local_name": "Le jour de la Fête Dieu"
   },
   {
    "date": "2025-08-15",
-   "name": "Le jour de l'Assomption"
+   "name": "Assumption Day",
+   "local_name": "Le jour de l'Assomption"
   },
   {
    "date": "2025-11-01",
-   "name": "Le jour de la Toussaint"
+   "name": "All Saints' Day",
+   "local_name": "Le jour de la Toussaint"
   },
   {
    "date": "2025-11-19",
-   "name": "Le jour de la Fête de S.A.S. le Prince Souverain"
+   "name": "Prince's Day",
+   "local_name": "Le jour de la Fête de S.A.S. le Prince Souverain"
   },
   {
    "date": "2025-12-08",
-   "name": "Le jour de l'Immaculée Conception"
+   "name": "Immaculate Conception",
+   "local_name": "Le jour de l'Immaculée Conception"
   },
   {
    "date": "2025-12-25",
-   "name": "Le jour de Noël"
+   "name": "Christmas Day",
+   "local_name": "Le jour de Noël"
   },
   {
    "date": "2026-01-01",
-   "name": "Le jour de l'An"
+   "name": "New Year's Day",
+   "local_name": "Le jour de l'An"
   },
   {
    "date": "2026-01-27",
-   "name": "Le jour de la Sainte-Dévote"
+   "name": "Saint Devote's Day",
+   "local_name": "Le jour de la Sainte-Dévote"
   },
   {
    "date": "2026-04-06",
-   "name": "Le Lundi de Pâques"
+   "name": "Easter Monday",
+   "local_name": "Le Lundi de Pâques"
   },
   {
    "date": "2026-05-01",
-   "name": "Le jour de la Fête du Travail"
+   "name": "Labor Day",
+   "local_name": "Le jour de la Fête du Travail"
   },
   {
    "date": "2026-05-14",
-   "name": "Le jour de l'Ascension"
+   "name": "Ascension Day",
+   "local_name": "Le jour de l'Ascension"
   },
   {
    "date": "2026-05-25",
-   "name": "Le Lundi de Pentecôte"
+   "name": "Pentecost Monday",
+   "local_name": "Le Lundi de Pentecôte"
   },
   {
    "date": "2026-06-04",
-   "name": "Le jour de la Fête Dieu"
+   "name": "Corpus Christi",
+   "local_name": "Le jour de la Fête Dieu"
   },
   {
    "date": "2026-08-15",
-   "name": "Le jour de l'Assomption"
+   "name": "Assumption Day",
+   "local_name": "Le jour de l'Assomption"
   },
   {
    "date": "2026-11-01",
-   "name": "Le jour de la Toussaint"
+   "name": "All Saints' Day",
+   "local_name": "Le jour de la Toussaint"
   },
   {
    "date": "2026-11-02",
-   "name": "Le jour de la Toussaint (reporté)"
+   "name": "All Saints' Day (observed)",
+   "local_name": "Le jour de la Toussaint (reporté)"
   },
   {
    "date": "2026-11-19",
-   "name": "Le jour de la Fête de S.A.S. le Prince Souverain"
+   "name": "Prince's Day",
+   "local_name": "Le jour de la Fête de S.A.S. le Prince Souverain"
   },
   {
    "date": "2026-12-08",
-   "name": "Le jour de l'Immaculée Conception"
+   "name": "Immaculate Conception",
+   "local_name": "Le jour de l'Immaculée Conception"
   },
   {
    "date": "2026-12-25",
-   "name": "Le jour de Noël"
+   "name": "Christmas Day",
+   "local_name": "Le jour de Noël"
   },
   {
    "date": "2027-01-01",
-   "name": "Le jour de l'An"
+   "name": "New Year's Day",
+   "local_name": "Le jour de l'An"
   },
   {
    "date": "2027-01-27",
-   "name": "Le jour de la Sainte-Dévote"
+   "name": "Saint Devote's Day",
+   "local_name": "Le jour de la Sainte-Dévote"
   },
   {
    "date": "2027-03-29",
-   "name": "Le Lundi de Pâques"
+   "name": "Easter Monday",
+   "local_name": "Le Lundi de Pâques"
   },
   {
    "date": "2027-05-01",
-   "name": "Le jour de la Fête du Travail"
+   "name": "Labor Day",
+   "local_name": "Le jour de la Fête du Travail"
   },
   {
    "date": "2027-05-06",
-   "name": "Le jour de l'Ascension"
+   "name": "Ascension Day",
+   "local_name": "Le jour de l'Ascension"
   },
   {
    "date": "2027-05-17",
-   "name": "Le Lundi de Pentecôte"
+   "name": "Pentecost Monday",
+   "local_name": "Le Lundi de Pentecôte"
   },
   {
    "date": "2027-05-27",
-   "name": "Le jour de la Fête Dieu"
+   "name": "Corpus Christi",
+   "local_name": "Le jour de la Fête Dieu"
   },
   {
    "date": "2027-08-15",
-   "name": "Le jour de l'Assomption"
+   "name": "Assumption Day",
+   "local_name": "Le jour de l'Assomption"
   },
   {
    "date": "2027-08-16",
-   "name": "Le jour de l'Assomption (reporté)"
+   "name": "Assumption Day (observed)",
+   "local_name": "Le jour de l'Assomption (reporté)"
   },
   {
    "date": "2027-11-01",
-   "name": "Le jour de la Toussaint"
+   "name": "All Saints' Day",
+   "local_name": "Le jour de la Toussaint"
   },
   {
    "date": "2027-11-19",
-   "name": "Le jour de la Fête de S.A.S. le Prince Souverain"
+   "name": "Prince's Day",
+   "local_name": "Le jour de la Fête de S.A.S. le Prince Souverain"
   },
   {
    "date": "2027-12-08",
-   "name": "Le jour de l'Immaculée Conception"
+   "name": "Immaculate Conception",
+   "local_name": "Le jour de l'Immaculée Conception"
   },
   {
    "date": "2027-12-25",
-   "name": "Le jour de Noël"
+   "name": "Christmas Day",
+   "local_name": "Le jour de Noël"
   }
  ]
 }

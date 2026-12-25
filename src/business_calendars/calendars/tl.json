@@ -15,11 +15,13 @@
  "holidays": [
   {
    "date": "2025-01-01",
-   "name": "Dia de Ano Novo"
+   "name": "New Year's Day",
+   "local_name": "Dia de Ano Novo"
   },
   {
    "date": "2025-03-03",
-   "name": "Dia dos Veteranos"
+   "name": "Veterans Day",
+   "local_name": "Dia dos Veteranos"
   },
   {
    "date": "2025-03-31",
@@ -27,15 +29,18 @@
   },
   {
    "date": "2025-04-18",
-   "name": "Sexta-Feira Santa"
+   "name": "Holy Friday",
+   "local_name": "Sexta-Feira Santa"
   },
   {
    "date": "2025-05-01",
-   "name": "Dia Mundial do Trabalhador"
+   "name": "World Labour Day",
+   "local_name": "Dia Mundial do Trabalhador"
   },
   {
    "date": "2025-05-20",
-   "name": "Dia da Restauração da Independência"
+   "name": "Restoration of Independence Day",
+   "local_name": "Dia da Restauração da Independência"
   },
   {
    "date": "2025-06-06",
@@ -43,191 +48,238 @@
   },
   {
    "date": "2025-06-19",
-   "name": "Festa do Corpo de Deus"
+   "name": "Corpus Christi",
+   "local_name": "Festa do Corpo de Deus"
   },
   {
    "date": "2025-08-30",
-   "name": "Dia da Consulta Popular"
+   "name": "Popular Consultation Day",
+   "local_name": "Dia da Consulta Popular"
   },
   {
    "date": "2025-11-01",
-   "name": "Dia de Todos os Santos"
+   "name": "All Saints Day",
+   "local_name": "Dia de Todos os Santos"
   },
   {
    "date": "2025-11-02",
-   "name": "Dia de Todos os Fiéis Defuntos"
+   "name": "All Souls Day",
+   "local_name": "Dia de Todos os Fiéis Defuntos"
   },
   {
    "date": "2025-11-03",
-   "name": "Dia Nacional da Mulher"
+   "name": "National Women's Day",
+   "local_name": "Dia Nacional da Mulher"
   },
   {
    "date": "2025-11-12",
-   "name": "Dia Nacional da Juventude"
+   "name": "National Youth Day",
+   "local_name": "Dia Nacional da Juventude"
   },
   {
    "date": "2025-11-28",
-   "name": "Dia da Proclamação da Independência"
+   "name": "Proclamation of Independence Day",
+   "local_name": "Dia da Proclamação da Independência"
   },
   {
    "date": "2025-12-07",
-   "name": "Dia da Memória"
+   "name": "Memorial Day",
+   "local_name": "Dia da Memória"
   },
   {
    "date": "2025-12-08",
-   "name": "Dia de Nossa Senhora da Imaculada Conceição, padroeira de Timor-Leste"
+   "name": "Day of Our Lady of Immaculate Conception and Timor-Leste Patroness",
+   "local_name": "Dia de Nossa Senhora da Imaculada Conceição, padroeira de Timor-Leste"
   },
   {
    "date": "2025-12-25",
-   "name": "Dia de Natal"
+   "name": "Christmas Day",
+   "local_name": "Dia de Natal"
   },
   {
    "date": "2025-12-31",
-   "name": "Dia dos Heróis Nacionais"
+   "name": "National Heroes Day",
+   "local_name": "Dia dos Heróis Nacionais"
   },
   {
    "date": "2026-01-01",
-   "name": "Dia de Ano Novo"
+   "name": "New Year's Day",
+   "local_name": "Dia de Ano Novo"
   },
   {
    "date": "2026-03-03",
-   "name": "Dia dos Veteranos"
+   "name": "Veterans Day",
+   "local_name": "Dia dos Veteranos"
   },
   {
    "date": "2026-03-20",
-   "name": "Idul Fitri (aproximada)"
+   "name": "Idul Fitri (estimated)",
+   "local_name": "Idul Fitri (aproximada)"
   },
   {
    "date": "2026-04-03",
-   "name": "Sexta-Feira Santa"
+   "name": "Holy Friday",
+   "local_name": "Sexta-Feira Santa"
   },
   {
    "date": "2026-05-01",
-   "name": "Dia Mundial do Trabalhador"
+   "name": "World Labour Day",
+   "local_name": "Dia Mundial do Trabalhador"
   },
   {
    "date": "2026-05-20",
-   "name": "Dia da Restauração da Independência"
+   "name": "Restoration of Independence Day",
+   "local_name": "Dia da Restauração da Independência"
   },
   {
    "date": "2026-05-27",
-   "name": "Idul Adha (aproximada)"
+   "name": "Idul Adha (estimated)",
+   "local_name": "Idul Adha (aproximada)"
   },
   {
    "date": "2026-06-04",
-   "name": "Festa do Corpo de Deus"
+   "name": "Corpus Christi",
+   "local_name": "Festa do Corpo de Deus"
   },
   {
    "date": "2026-08-30",
-   "name": "Dia da Consulta Popular"
+   "name": "Popular Consultation Day",
+   "local_name": "Dia da Consulta Popular"
   },
   {
    "date": "2026-11-01",
-   "name": "Dia de Todos os Santos"
+   "name": "All Saints Day",
+   "local_name": "Dia de Todos os Santos"
   },
   {
    "date": "2026-11-02",
-   "name": "Dia de Todos os Fiéis Defuntos"
+   "name": "All Souls Day",
+   "local_name": "Dia de Todos os Fiéis Defuntos"
   },
   {
    "date": "2026-11-03",
-   "name": "Dia Nacional da Mulher"
+   "name": "National Women's Day",
+   "local_name": "Dia Nacional da Mulher"
   },
   {
    "date": "2026-11-12",
-   "name": "Dia Nacional da Juventude"
+   "name": "National Youth Day",
+   "local_name": "Dia Nacional da Juventude"
   },
   {
    "date": "2026-11-28",
-   "name": "Dia da Proclamação da Independência"
+   "name": "Proclamation of Independence Day",
+   "local_name": "Dia da Proclamação da Independência"
   },
   {
    "date": "2026-12-07",
-   "name": "Dia da Memória"
+   "name": "Memorial Day",
+   "local_name": "Dia da Memória"
   },
   {
    "date": "2026-12-08",
-   "name": "Dia de Nossa Senhora da Imaculada Conceição, padroeira de Timor-Leste"
+   "name": "Day of Our Lady of Immaculate Conception and Timor-Leste Patroness",
+   "local_name": "Dia de Nossa Senhora da Imaculada Conceição, padroeira de Timor-Leste"
   },
   {
    "date": "2026-12-25",
-   "name": "Dia de Natal"
+   "name": "Christmas Day",
+   "local_name": "Dia de Natal"
   },
   {
    "date": "2026-12-31",
-   "name": "Dia dos Heróis Nacionais"
+   "name": "National Heroes Day",
+   "local_name": "Dia dos Heróis Nacionais"
   },
   {
    "date": "2027-01-01",
-   "name": "Dia de Ano Novo"
+   "name": "New Year's Day",
+   "local_name": "Dia de Ano Novo"
   },
   {
    "date": "2027-03-03",
-   "name": "Dia dos Veteranos"
+   "name": "Veterans Day",
+   "local_name": "Dia dos Veteranos"
   },
   {
    "date": "2027-03-09",
-   "name": "Idul Fitri (aproximada)"
+   "name": "Idul Fitri (estimated)",
+   "local_name": "Idul Fitri (aproximada)"
   },
   {
    "date": "2027-03-26",
-   "name": "Sexta-Feira Santa"
+   "name": "Holy Friday",
+   "local_name": "Sexta-Feira Santa"
   },
   {
    "date": "2027-05-01",
-   "name": "Dia Mundial do Trabalhador"
+   "name": "World Labour Day",
+   "local_name": "Dia Mundial do Trabalhador"
   },
   {
    "date": "2027-05-16",
-   "name": "Idul Adha (aproximada)"
+   "name": "Idul Adha (estimated)",
+   "local_name": "Idul Adha (aproximada)"
   },
   {
    "date": "2027-05-20",
-   "name": "Dia da Restauração da Independência"
+   "name": "Restoration of Independence Day",
+   "local_name": "Dia da Restauração da Independência"
   },
   {
    "date": "2027-05-27",
-   "name": "Festa do Corpo de Deus"
+   "name": "Corpus Christi",
+   "local_name": "Festa do Corpo de Deus"
   },
   {
    "date": "2027-08-30",
-   "name": "Dia da Consulta Popular"
+   "name": "Popular Consultation Day",
+   "local_name": "Dia da Consulta Popular"
   },
   {
    "date": "2027-11-01",
-   "name": "Dia de Todos os Santos"
+   "name": "All Saints Day",
+   "local_name": "Dia de Todos os Santos"
   },
   {
    "date": "2027-11-02",
-   "name": "Dia de Todos os Fiéis Defuntos"
+   "name": "All Souls Day",
+   "local_name": "Dia de Todos os Fiéis Defuntos"
   },
   {
    "date": "2027-11-03",
-   "name": "Dia Nacional da Mulher"
+   "name": "National Women's Day",
+   "local_name": "Dia Nacional da Mulher"
   },
   {
    "date": "2027-11-12",
-   "name": "Dia Nacional da Juventude"
+   "name": "National Youth Day",
+   "local_name": "Dia Nacional da Juventude"
   },
   {
    "date": "2027-11-28",
-   "name": "Dia da Proclamação da Independência"
+   "name": "Proclamation of Independence Day",
+   "local_name": "Dia da Proclamação da Independência"
   },
   {
    "date": "2027-12-07",
-   "name": "Dia da Memória"
+   "name": "Memorial Day",
+   "local_name": "Dia da Memória"
   },
   {
    "date": "2027-12-08",
-   "name": "Dia de Nossa Senhora da Imaculada Conceição, padroeira de Timor-Leste"
+   "name": "Day of Our Lady of Immaculate Conception and Timor-Leste Patroness",
+   "local_name": "Dia de Nossa Senhora da Imaculada Conceição, padroeira de Timor-Leste"
   },
   {
    "date": "2027-12-25",
-   "name": "Dia de Natal"
+   "name": "Christmas Day",
+   "local_name": "Dia de Natal"
   },
   {
    "date": "2027-12-31",
-   "name": "Dia dos Heróis Nacionais"
+   "name": "National Heroes Day",
+   "local_name": "Dia dos Heróis Nacionais"
   }
  ]
 }

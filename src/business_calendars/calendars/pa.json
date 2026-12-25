@@ -15,155 +15,193 @@
  "holidays": [
   {
    "date": "2025-01-01",
-   "name": "Año Nuevo"
+   "name": "New Year's Day",
+   "local_name": "Año Nuevo"
   },
   {
    "date": "2025-01-09",
-   "name": "Día de los Mártires"
+   "name": "Martyrs' Day",
+   "local_name": "Día de los Mártires"
   },
   {
    "date": "2025-03-04",
-   "name": "Martes de Carnaval"
+   "name": "Carnival Tuesday",
+   "local_name": "Martes de Carnaval"
   },
   {
    "date": "2025-04-18",
-   "name": "Viernes Santo"
+   "name": "Good Friday",
+   "local_name": "Viernes Santo"
   },
   {
    "date": "2025-05-01",
-   "name": "Día del Trabajo"
+   "name": "Labor Day",
+   "local_name": "Día del Trabajo"
   },
   {
    "date": "2025-11-03",
-   "name": "Separación de Panamá de Colombia"
+   "name": "Separation Day",
+   "local_name": "Separación de Panamá de Colombia"
   },
   {
    "date": "2025-11-05",
-   "name": "Día de Colón"
+   "name": "Colon Day",
+   "local_name": "Día de Colón"
   },
   {
    "date": "2025-11-10",
-   "name": "Primer Grito de Independencia"
+   "name": "Los Santos Uprising Day",
+   "local_name": "Primer Grito de Independencia"
   },
   {
    "date": "2025-11-28",
-   "name": "Independencia de Panamá de España"
+   "name": "Independence Day",
+   "local_name": "Independencia de Panamá de España"
   },
   {
    "date": "2025-12-08",
-   "name": "Día de la Madre"
+   "name": "Mother's Day",
+   "local_name": "Día de la Madre"
   },
   {
    "date": "2025-12-20",
-   "name": "Día de Duelo Nacional"
+   "name": "National Mourning Day",
+   "local_name": "Día de Duelo Nacional"
   },
   {
    "date": "2025-12-25",
-   "name": "Navidad"
+   "name": "Christmas Day",
+   "local_name": "Navidad"
   },
   {
    "date": "2026-01-01",
-   "name": "Año Nuevo"
+   "name": "New Year's Day",
+   "local_name": "Año Nuevo"
   },
   {
    "date": "2026-01-09",
-   "name": "Día de los Mártires"
+   "name": "Martyrs' Day",
+   "local_name": "Día de los Mártires"
   },
   {
    "date": "2026-02-17",
-   "name": "Martes de Carnaval"
+   "name": "Carnival Tuesday",
+   "local_name": "Martes de Carnaval"
   },
   {
    "date": "2026-04-03",
-   "name": "Viernes Santo"
+   "name": "Good Friday",
+   "local_name": "Viernes Santo"
   },
   {
    "date": "2026-05-01",
-   "name": "Día del Trabajo"
+   "name": "Labor Day",
+   "local_name": "Día del Trabajo"
   },
   {
    "date": "2026-11-03",
-   "name": "Separación de Panamá de Colombia"
+   "name": "Separation Day",
+   "local_name": "Separación de Panamá de Colombia"
   },
   {
    "date": "2026-11-05",
-   "name": "Día de Colón"
+   "name": "Colon Day",
+   "local_name": "Día de Colón"
   },
   {
    "date": "2026-11-10",
-   "name": "Primer Grito de Independencia"
+   "name": "Los Santos Uprising Day",
+   "local_name": "Primer Grito de Independencia"
   },
   {
    "date": "2026-11-28",
-   "name": "Independencia de Panamá de España"
+   "name": "Independence Day",
+   "local_name": "Independencia de Panamá de España"
   },
   {
    "date": "2026-12-08",
-   "name": "Día de la Madre"
+   "name": "Mother's Day",
+   "local_name": "Día de la Madre"
   },
   {
    "date": "2026-12-20",
-   "name": "Día de Duelo Nacional"
+   "name": "National Mourning Day",
+   "local_name": "Día de Duelo Nacional"
   },
   {
    "date": "2026-12-21",
-   "name": "Día de Duelo Nacional (puente)"
+   "name": "National Mourning Day (observed)",
+   "local_name": "Día de Duelo Nacional (puente)"
   },
   {
    "date": "2026-12-25",
-   "name": "Navidad"
+   "name": "Christmas Day",
+   "local_name": "Navidad"
   },
   {
    "date": "2027-01-01",
-   "name": "Año Nuevo"
+   "name": "New Year's Day",
+   "local_name": "Año Nuevo"
   },
   {
    "date": "2027-01-09",
-   "name": "Día de los Mártires"
+   "name": "Martyrs' Day",
+   "local_name": "Día de los Mártires"
   },
   {
    "date": "2027-02-09",
-   "name": "Martes de Carnaval"
+   "name": "Carnival Tuesday",
+   "local_name": "Martes de Carnaval"
   },
   {
    "date": "2027-03-26",
-   "name": "Viernes Santo"
+   "name": "Good Friday",
+   "local_name": "Viernes Santo"
   },
   {
    "date": "2027-05-01",
-   "name": "Día del Trabajo"
+   "name": "Labor Day",
+   "local_name": "Día del Trabajo"
   },
   {
    "date": "2027-11-03",
-   "name": "Separación de Panamá de Colombia"
+   "name": "Separation Day",
+   "local_name": "Separación de Panamá de Colombia"
   },
   {
    "date": "2027-11-05",
-   "name": "Día de Colón"
+   "name": "Colon Day",
+   "local_name": "Día de Colón"
   },
   {
    "date": "2027-11-10",
-   "name": "Primer Grito de Independencia"
+   "name": "Los Santos Uprising Day",
+   "local_name": "Primer Grito de Independencia"
   },
   {
    "date": "2027-11-28",
-   "name": "Independencia de Panamá de España"
+   "name": "Independence Day",
+   "local_name": "Independencia de Panamá de España"
   },
   {
    "date": "2027-11-29",
-   "name": "Independencia de Panamá de España (puente)"
+   "name": "Independence Day (observed)",
+   "local_name": "Independencia de Panamá de España (puente)"
   },
   {
    "date": "2027-12-08",
-   "name": "Día de la Madre"
+   "name": "Mother's Day",
+   "local_name": "Día de la Madre"
   },
   {
    "date": "2027-12-20",
-   "name": "Día de Duelo Nacional"
+   "name": "National Mourning Day",
+   "local_name": "Día de Duelo Nacional"
   },
   {
    "date": "2027-12-25",
-   "name": "Navidad"
+   "name": "Christmas Day",
+   "local_name": "Navidad"
   }
  ]
 }

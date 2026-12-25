@@ -23,331 +23,413 @@
  "holidays": [
   {
    "date": "2025-01-01",
-   "name": "Yeni il bayramı"
+   "name": "New Year's Day",
+   "local_name": "Yeni il bayramı"
   },
   {
    "date": "2025-01-02",
-   "name": "Yeni il bayramı"
+   "name": "New Year's Day",
+   "local_name": "Yeni il bayramı"
   },
   {
    "date": "2025-01-03",
-   "name": "İstirahət günü (29.12.2024 ilə əvəz edilmişdir)"
+   "name": "Day off (substituted from 12/29/2024)",
+   "local_name": "İstirahət günü (29.12.2024 ilə əvəz edilmişdir)"
   },
   {
    "date": "2025-01-20",
-   "name": "Ümumxalq hüzn günü"
+   "name": "Martyrs' Day",
+   "local_name": "Ümumxalq hüzn günü"
   },
   {
    "date": "2025-01-29",
-   "name": "Bələdiyyə seçkiləri"
+   "name": "Municipal elections",
+   "local_name": "Bələdiyyə seçkiləri"
   },
   {
    "date": "2025-03-08",
-   "name": "Qadınlar günü"
+   "name": "Women's Day",
+   "local_name": "Qadınlar günü"
   },
   {
    "date": "2025-03-20",
-   "name": "Novruz bayramı"
+   "name": "Spring Festival",
+   "local_name": "Novruz bayramı"
   },
   {
    "date": "2025-03-21",
-   "name": "Novruz bayramı"
+   "name": "Spring Festival",
+   "local_name": "Novruz bayramı"
   },
   {
    "date": "2025-03-22",
-   "name": "Novruz bayramı"
+   "name": "Spring Festival",
+   "local_name": "Novruz bayramı"
   },
   {
    "date": "2025-03-23",
-   "name": "Novruz bayramı"
+   "name": "Spring Festival",
+   "local_name": "Novruz bayramı"
   },
   {
    "date": "2025-03-24",
-   "name": "Novruz bayramı"
+   "name": "Spring Festival",
+   "local_name": "Novruz bayramı"
   },
   {
    "date": "2025-03-25",
-   "name": "Novruz bayramı (müşahidə olunur)"
+   "name": "Spring Festival (observed)",
+   "local_name": "Novruz bayramı (müşahidə olunur)"
   },
   {
    "date": "2025-03-26",
-   "name": "Novruz bayramı (müşahidə olunur)"
+   "name": "Spring Festival (observed)",
+   "local_name": "Novruz bayramı (müşahidə olunur)"
   },
   {
    "date": "2025-03-27",
-   "name": "İstirahət günü (10.03.2025 ilə əvəz edilmişdir)"
+   "name": "Day off (substituted from 03/10/2025)",
+   "local_name": "İstirahət günü (10.03.2025 ilə əvəz edilmişdir)"
   },
   {
    "date": "2025-03-28",
-   "name": "İstirahət günü (01.04.2025 ilə əvəz edilmişdir)"
+   "name": "Day off (substituted from 04/01/2025)",
+   "local_name": "İstirahət günü (01.04.2025 ilə əvəz edilmişdir)"
   },
   {
    "date": "2025-03-30",
-   "name": "Ramazan bayrami"
+   "name": "Eid al-Fitr",
+   "local_name": "Ramazan bayrami"
   },
   {
    "date": "2025-03-31",
-   "name": "Ramazan bayrami"
+   "name": "Eid al-Fitr",
+   "local_name": "Ramazan bayrami"
   },
   {
    "date": "2025-05-09",
-   "name": "Faşizm üzərində qələbə günü"
+   "name": "Victory over Fascism Day",
+   "local_name": "Faşizm üzərində qələbə günü"
   },
   {
    "date": "2025-05-28",
-   "name": "Müstəqillik Günü"
+   "name": "Independence Day",
+   "local_name": "Müstəqillik Günü"
   },
   {
    "date": "2025-06-06",
-   "name": "Qurban bayrami"
+   "name": "Eid al-Adha",
+   "local_name": "Qurban bayrami"
   },
   {
    "date": "2025-06-07",
-   "name": "Qurban bayrami"
+   "name": "Eid al-Adha",
+   "local_name": "Qurban bayrami"
   },
   {
    "date": "2025-06-09",
-   "name": "Qurban bayrami (müşahidə olunur)"
+   "name": "Eid al-Adha (observed)",
+   "local_name": "Qurban bayrami (müşahidə olunur)"
   },
   {
    "date": "2025-06-15",
-   "name": "Azərbaycan xalqının milli qurtuluş günü"
+   "name": "National Liberation Day",
+   "local_name": "Azərbaycan xalqının milli qurtuluş günü"
   },
   {
    "date": "2025-06-16",
-   "name": "Azərbaycan xalqının milli qurtuluş günü (müşahidə olunur)"
+   "name": "National Liberation Day (observed)",
+   "local_name": "Azərbaycan xalqının milli qurtuluş günü (müşahidə olunur)"
   },
   {
    "date": "2025-06-26",
-   "name": "Azərbaycan Respublikasının Silahlı Qüvvələri günü"
+   "name": "Armed Forces Day",
+   "local_name": "Azərbaycan Respublikasının Silahlı Qüvvələri günü"
   },
   {
    "date": "2025-06-27",
-   "name": "İstirahət günü (21.06.2025 ilə əvəz edilmişdir)"
+   "name": "Day off (substituted from 06/21/2025)",
+   "local_name": "İstirahət günü (21.06.2025 ilə əvəz edilmişdir)"
   },
   {
    "date": "2025-11-08",
-   "name": "Zəfər Günü"
+   "name": "Victory Day",
+   "local_name": "Zəfər Günü"
   },
   {
    "date": "2025-11-09",
-   "name": "Azərbaycan Respublikasının Dövlət bayrağı günü"
+   "name": "National Flag Day",
+   "local_name": "Azərbaycan Respublikasının Dövlət bayrağı günü"
   },
   {
    "date": "2025-11-10",
-   "name": "Zəfər Günü (müşahidə olunur)"
+   "name": "Victory Day (observed)",
+   "local_name": "Zəfər Günü (müşahidə olunur)"
   },
   {
    "date": "2025-11-11",
-   "name": "Azərbaycan Respublikasının Dövlət bayrağı günü (müşahidə olunur)"
+   "name": "National Flag Day (observed)",
+   "local_name": "Azərbaycan Respublikasının Dövlət bayrağı günü (müşahidə olunur)"
   },
   {
    "date": "2025-12-31",
-   "name": "Dünya azərbaycanlılarının həmrəyliyi günü"
+   "name": "International Azerbaijanis Solidarity Day",
+   "local_name": "Dünya azərbaycanlılarının həmrəyliyi günü"
   },
   {
    "date": "2026-01-01",
-   "name": "Yeni il bayramı"
+   "name": "New Year's Day",
+   "local_name": "Yeni il bayramı"
   },
   {
    "date": "2026-01-02",
-   "name": "Yeni il bayramı"
+   "name": "New Year's Day",
+   "local_name": "Yeni il bayramı"
   },
   {
    "date": "2026-01-20",
-   "name": "Ümumxalq hüzn günü"
+   "name": "Martyrs' Day",
+   "local_name": "Ümumxalq hüzn günü"
   },
   {
    "date": "2026-03-08",
-   "name": "Qadınlar günü"
+   "name": "Women's Day",
+   "local_name": "Qadınlar günü"
   },
   {
    "date": "2026-03-09",
-   "name": "Qadınlar günü (müşahidə olunur)"
+   "name": "Women's Day (observed)",
+   "local_name": "Qadınlar günü (müşahidə olunur)"
   },
   {
    "date": "2026-03-20",
-   "name": "Novruz bayramı; Ramazan bayrami"
+   "name": "Eid al-Fitr; Spring Festival",
+   "local_name": "Novruz bayramı; Ramazan bayrami"
   },
   {
    "date": "2026-03-21",
-   "name": "Novruz bayramı; Ramazan bayrami"
+   "name": "Eid al-Fitr; Spring Festival",
+   "local_name": "Novruz bayramı; Ramazan bayrami"
   },
   {
    "date": "2026-03-22",
-   "name": "Novruz bayramı"
+   "name": "Spring Festival",
+   "local_name": "Novruz bayramı"
   },
   {
    "date": "2026-03-23",
-   "name": "Novruz bayramı"
+   "name": "Spring Festival",
+   "local_name": "Novruz bayramı"
   },
   {
    "date": "2026-03-24",
-   "name": "Novruz bayramı"
+   "name": "Spring Festival",
+   "local_name": "Novruz bayramı"
   },
   {
    "date": "2026-03-25",
-   "name": "Novruz bayramı (müşahidə olunur)"
+   "name": "Eid al-Fitr (observed)",
+   "local_name": "Novruz bayramı (müşahidə olunur)"
   },
   {
    "date": "2026-03-26",
-   "name": "Ramazan bayrami (müşahidə olunur)"
+   "name": "Spring Festival (observed)",
+   "local_name": "Ramazan bayrami (müşahidə olunur)"
   },
   {
    "date": "2026-03-27",
-   "name": "Novruz bayramı (müşahidə olunur)"
+   "name": "Spring Festival (observed)",
+   "local_name": "Novruz bayramı (müşahidə olunur)"
   },
   {
    "date": "2026-03-30",
-   "name": "Ramazan bayrami (müşahidə olunur)"
+   "name": "Eid al-Fitr (observed)",
+   "local_name": "Ramazan bayrami (müşahidə olunur)"
   },
   {
    "date": "2026-05-09",
-   "name": "Faşizm üzərində qələbə günü"
+   "name": "Victory over Fascism Day",
+   "local_name": "Faşizm üzərində qələbə günü"
   },
   {
    "date": "2026-05-11",
-   "name": "Faşizm üzərində qələbə günü (müşahidə olunur)"
+   "name": "Victory over Fascism Day (observed)",
+   "local_name": "Faşizm üzərində qələbə günü (müşahidə olunur)"
   },
   {
    "date": "2026-05-27",
-   "name": "Qurban bayrami"
+   "name": "Eid al-Adha",
+   "local_name": "Qurban bayrami"
   },
   {
    "date": "2026-05-28",
-   "name": "Müstəqillik Günü; Qurban bayrami"
+   "name": "Eid al-Adha; Independence Day",
+   "local_name": "Müstəqillik Günü; Qurban bayrami"
   },
   {
    "date": "2026-05-29",
-   "name": "Qurban bayrami (müşahidə olunur)"
+   "name": "Eid al-Adha (observed)",
+   "local_name": "Qurban bayrami (müşahidə olunur)"
   },
   {
    "date": "2026-06-15",
-   "name": "Azərbaycan xalqının milli qurtuluş günü"
+   "name": "National Liberation Day",
+   "local_name": "Azərbaycan xalqının milli qurtuluş günü"
   },
   {
    "date": "2026-06-26",
-   "name": "Azərbaycan Respublikasının Silahlı Qüvvələri günü"
+   "name": "Armed Forces Day",
+   "local_name": "Azərbaycan Respublikasının Silahlı Qüvvələri günü"
   },
   {
    "date": "2026-11-08",
-   "name": "Zəfər Günü"
+   "name": "Victory Day",
+   "local_name": "Zəfər Günü"
   },
   {
    "date": "2026-11-09",
-   "name": "Azərbaycan Respublikasının Dövlət bayrağı günü"
+   "name": "National Flag Day",
+   "local_name": "Azərbaycan Respublikasının Dövlət bayrağı günü"
   },
   {
    "date": "2026-11-10",
-   "name": "Zəfər Günü (müşahidə olunur)"
+   "name": "Victory Day (observed)",
+   "local_name": "Zəfər Günü (müşahidə olunur)"
   },
   {
    "date": "2026-12-31",
-   "name": "Dünya azərbaycanlılarının həmrəyliyi günü"
+   "name": "International Azerbaijanis Solidarity Day",
+   "local_name": "Dünya azərbaycanlılarının həmrəyliyi günü"
   },
   {
    "date": "2027-01-01",
-   "name": "Yeni il bayramı"
+   "name": "New Year's Day",
+   "local_name": "Yeni il bayramı"
   },
   {
    "date": "2027-01-02",
-   "name": "Yeni il bayramı"
+   "name": "New Year's Day",
+   "local_name": "Yeni il bayramı"
   },
   {
    "date": "2027-01-04",
-   "name": "Yeni il bayramı (müşahidə olunur)"
+   "name": "New Year's Day (observed)",
+   "local_name": "Yeni il bayramı (müşahidə olunur)"
   },
   {
    "date": "2027-01-20",
-   "name": "Ümumxalq hüzn günü"
+   "name": "Martyrs' Day",
+   "local_name": "Ümumxalq hüzn günü"
   },
   {
    "date": "2027-03-08",
-   "name": "Qadınlar günü"
+   "name": "Women's Day",
+   "local_name": "Qadınlar günü"
   },
   {
    "date": "2027-03-09",
-   "name": "Ramazan bayrami (təxmini)"
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "Ramazan bayrami (təxmini)"
   },
   {
    "date": "2027-03-10",
-   "name": "Ramazan bayrami (təxmini)"
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "Ramazan bayrami (təxmini)"
   },
   {
    "date": "2027-03-20",
-   "name": "Novruz bayramı"
+   "name": "Spring Festival",
+   "local_name": "Novruz bayramı"
   },
   {
    "date": "2027-03-21",
-   "name": "Novruz bayramı"
+   "name": "Spring Festival",
+   "local_name": "Novruz bayramı"
   },
   {
    "date": "2027-03-22",
-   "name": "Novruz bayramı"
+   "name": "Spring Festival",
+   "local_name": "Novruz bayramı"
   },
   {
    "date": "2027-03-23",
-   "name": "Novruz bayramı"
+   "name": "Spring Festival",
+   "local_name": "Novruz bayramı"
   },
   {
    "date": "2027-03-24",
-   "name": "Novruz bayramı"
+   "name": "Spring Festival",
+   "local_name": "Novruz bayramı"
   },
   {
    "date": "2027-03-25",
-   "name": "Novruz bayramı (müşahidə olunur)"
+   "name": "Spring Festival (observed)",
+   "local_name": "Novruz bayramı (müşahidə olunur)"
   },
   {
    "date": "2027-03-26",
-   "name": "Novruz bayramı (müşahidə olunur)"
+   "name": "Spring Festival (observed)",
+   "local_name": "Novruz bayramı (müşahidə olunur)"
   },
   {
    "date": "2027-05-09",
-   "name": "Faşizm üzərində qələbə günü"
+   "name": "Victory over Fascism Day",
+   "local_name": "Faşizm üzərində qələbə günü"
   },
   {
    "date": "2027-05-10",
-   "name": "Faşizm üzərində qələbə günü (müşahidə olunur)"
+   "name": "Victory over Fascism Day (observed)",
+   "local_name": "Faşizm üzərində qələbə günü (müşahidə olunur)"
   },
   {
    "date": "2027-05-16",
-   "name": "Qurban bayrami (təxmini)"
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "Qurban bayrami (təxmini)"
   },
   {
    "date": "2027-05-17",
-   "name": "Qurban bayrami (təxmini)"
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "Qurban bayrami (təxmini)"
   },
   {
    "date": "2027-05-18",
-   "name": "Qurban bayrami (müşahidə olunur, təxmini)"
+   "name": "Eid al-Adha (observed, estimated)",
+   "local_name": "Qurban bayrami (müşahidə olunur, təxmini)"
   },
   {
    "date": "2027-05-28",
-   "name": "Müstəqillik Günü"
+   "name": "Independence Day",
+   "local_name": "Müstəqillik Günü"
   },
   {
    "date": "2027-06-15",
-   "name": "Azərbaycan xalqının milli qurtuluş günü"
+   "name": "National Liberation Day",
+   "local_name": "Azərbaycan xalqının milli qurtuluş günü"
   },
   {
    "date": "2027-06-26",
-   "name": "Azərbaycan Respublikasının Silahlı Qüvvələri günü"
+   "name": "Armed Forces Day",
+   "local_name": "Azərbaycan Respublikasının Silahlı Qüvvələri günü"
   },
   {
    "date": "2027-06-28",
-   "name": "Azərbaycan Respublikasının Silahlı Qüvvələri günü (müşahidə olunur)"
+   "name": "Armed Forces Day (observed)",
+   "local_name": "Azərbaycan Respublikasının Silahlı Qüvvələri günü (müşahidə olunur)"
   },
   {
    "date": "2027-11-08",
-   "name": "Zəfər Günü"
+   "name": "Victory Day",
+   "local_name": "Zəfər Günü"
   },
   {
    "date": "2027-11-09",
-   "name": "Azərbaycan Respublikasının Dövlət bayrağı günü"
+   "name": "National Flag Day",
+   "local_name": "Azərbaycan Respublikasının Dövlət bayrağı günü"
   },
   {
    "date": "2027-12-31",
-   "name": "Dünya azərbaycanlılarının həmrəyliyi günü"
+   "name": "International Azerbaijanis Solidarity Day",
+   "local_name": "Dünya azərbaycanlılarının həmrəyliyi günü"
   }
  ]
 }

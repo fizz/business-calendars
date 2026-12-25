@@ -48,5 +48,16 @@ class YearsTest(unittest.TestCase):
             self.assertEqual(build.default_years(), [2025, 2026, 2027])
 
 
+@unittest.skipUnless(HAVE_HOLIDAYS, "needs python-holidays")
+class NamesTest(unittest.TestCase):
+    def test_a_holiday_has_an_english_name_and_the_countrys_own(self):
+        christmas = [day for day in read_script().build("JO", [2026])["holidays"] if day["date"] == "2026-12-25"]
+        self.assertEqual(christmas, [{"date": "2026-12-25", "name": "Christmas Day", "local_name": "عيد الميلاد المجيد"}])
+
+    def test_a_name_that_is_the_same_in_both_languages_is_there_once(self):
+        first = read_script().build("US", [2026])["holidays"][0]
+        self.assertEqual(first, {"date": "2026-01-01", "name": "New Year's Day"})
+
+
 if __name__ == "__main__":
     unittest.main()

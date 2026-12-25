@@ -96,16 +96,28 @@ def unconfirmed(code, years):
     return [year for year in years if year not in (noticed | moved) and moved & {year - 1, year - 2}]
 
 
+def languages(code):
+    """The country's own language and the English to use: its own English when it has one."""
+    found = holidays.country_holidays(code)
+    own = found.default_language
+    if own is None or own.startswith("en"):
+        return own, own
+    return own, next(name for name in found.supported_languages if name.startswith("en"))
+
+
 def build(code, years):
-    # Name holidays in the country's own default language. Without an explicit
-    # language, python-holidays follows the machine's LANG, so two machines build
-    # different names for the same dates.
-    language = holidays.country_holidays(code).default_language
-    days, workdays = {}, set()
+    # Without an explicit language, python-holidays follows the machine's LANG, so
+    # two machines build different names for the same dates.
+    own, english = languages(code)
+    days, english_days, workdays = {}, {}, set()
     for year in years:
-        found = holidays.country_holidays(code, years=year, observed=True, language=language)
+        found = holidays.country_holidays(code, years=year, observed=True, language=own)
         days.update({day.isoformat(): name for day, name in found.items() if day.year == year})
         workdays.update(day for day in found.weekend_workdays if day.year == year)
+        found = holidays.country_holidays(code, years=year, observed=True, language=english)
+        english_days.update({day.isoformat(): name for day, name in found.items() if day.year == year})
+    if days.keys() != english_days.keys():
+        raise ValueError(f"{code}: python-holidays has other dates in {english} than in {own}")
     *earlier, (_, weekend) = weekends(code, years)
     return {
         "country": country_name(code),
@@ -114,7 +126,8 @@ def build(code, years):
         "years": list(years),
         "unconfirmed": unconfirmed(code, years),
         "workdays": [{"date": day.isoformat(), "name": "make-up workday"} for day in sorted(workdays)],
-        "holidays": [{"date": day, "name": days[day]} for day in sorted(days)],
+        "holidays": [{"date": day, "name": english_days[day]} | ({"local_name": days[day]} if days[day] != english_days[day] else {})
+                     for day in sorted(days)],
     }
 
 

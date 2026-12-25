@@ -15,163 +15,203 @@
  "holidays": [
   {
    "date": "2025-01-01",
-   "name": "Capodanno"
+   "name": "New Year's Day",
+   "local_name": "Capodanno"
   },
   {
    "date": "2025-01-06",
-   "name": "Epifania"
+   "name": "Epiphany",
+   "local_name": "Epifania"
   },
   {
    "date": "2025-04-20",
-   "name": "Pasqua"
+   "name": "Easter Sunday",
+   "local_name": "Pasqua"
   },
   {
    "date": "2025-04-21",
-   "name": "Lunedì dell'Angelo"
+   "name": "Easter Monday",
+   "local_name": "Lunedì dell'Angelo"
   },
   {
    "date": "2025-04-25",
-   "name": "Anniversario della Liberazione"
+   "name": "Liberation Day",
+   "local_name": "Anniversario della Liberazione"
   },
   {
    "date": "2025-05-01",
-   "name": "Festa del Lavoro"
+   "name": "Labor Day",
+   "local_name": "Festa del Lavoro"
   },
   {
    "date": "2025-06-02",
-   "name": "Festa della Repubblica"
+   "name": "Republic Day",
+   "local_name": "Festa della Repubblica"
   },
   {
    "date": "2025-08-15",
-   "name": "Assunzione della Beata Vergine Maria"
+   "name": "Assumption Of Mary Day",
+   "local_name": "Assunzione della Beata Vergine Maria"
   },
   {
    "date": "2025-11-01",
-   "name": "Ognissanti"
+   "name": "All Saints' Day",
+   "local_name": "Ognissanti"
   },
   {
    "date": "2025-11-02",
-   "name": "Giorno dell'unità nazionale"
+   "name": "National Unity Day",
+   "local_name": "Giorno dell'unità nazionale"
   },
   {
    "date": "2025-12-08",
-   "name": "Immacolata Concezione"
+   "name": "Immaculate Conception",
+   "local_name": "Immacolata Concezione"
   },
   {
    "date": "2025-12-25",
-   "name": "Natale"
+   "name": "Christmas Day",
+   "local_name": "Natale"
   },
   {
    "date": "2025-12-26",
-   "name": "Santo Stefano"
+   "name": "Saint Stephen's Day",
+   "local_name": "Santo Stefano"
   },
   {
    "date": "2026-01-01",
-   "name": "Capodanno"
+   "name": "New Year's Day",
+   "local_name": "Capodanno"
   },
   {
    "date": "2026-01-06",
-   "name": "Epifania"
+   "name": "Epiphany",
+   "local_name": "Epifania"
   },
   {
    "date": "2026-04-05",
-   "name": "Pasqua"
+   "name": "Easter Sunday",
+   "local_name": "Pasqua"
   },
   {
    "date": "2026-04-06",
-   "name": "Lunedì dell'Angelo"
+   "name": "Easter Monday",
+   "local_name": "Lunedì dell'Angelo"
   },
   {
    "date": "2026-04-25",
-   "name": "Anniversario della Liberazione"
+   "name": "Liberation Day",
+   "local_name": "Anniversario della Liberazione"
   },
   {
    "date": "2026-05-01",
-   "name": "Festa del Lavoro"
+   "name": "Labor Day",
+   "local_name": "Festa del Lavoro"
   },
   {
    "date": "2026-06-02",
-   "name": "Festa della Repubblica"
+   "name": "Republic Day",
+   "local_name": "Festa della Repubblica"
   },
   {
    "date": "2026-08-15",
-   "name": "Assunzione della Beata Vergine Maria"
+   "name": "Assumption Of Mary Day",
+   "local_name": "Assunzione della Beata Vergine Maria"
   },
   {
    "date": "2026-10-04",
-   "name": "Festa nazionale di San Francesco d'Assisi, patrono d'Italia"
+   "name": "Saint Francis of Assisi, Patron Saint of Italy",
+   "local_name": "Festa nazionale di San Francesco d'Assisi, patrono d'Italia"
   },
   {
    "date": "2026-11-01",
-   "name": "Giorno dell'unità nazionale; Ognissanti"
+   "name": "All Saints' Day; National Unity Day",
+   "local_name": "Giorno dell'unità nazionale; Ognissanti"
   },
   {
    "date": "2026-12-08",
-   "name": "Immacolata Concezione"
+   "name": "Immaculate Conception",
+   "local_name": "Immacolata Concezione"
   },
   {
    "date": "2026-12-25",
-   "name": "Natale"
+   "name": "Christmas Day",
+   "local_name": "Natale"
   },
   {
    "date": "2026-12-26",
-   "name": "Santo Stefano"
+   "name": "Saint Stephen's Day",
+   "local_name": "Santo Stefano"
   },
   {
    "date": "2027-01-01",
-   "name": "Capodanno"
+   "name": "New Year's Day",
+   "local_name": "Capodanno"
   },
   {
    "date": "2027-01-06",
-   "name": "Epifania"
+   "name": "Epiphany",
+   "local_name": "Epifania"
   },
   {
    "date": "2027-03-28",
-   "name": "Pasqua"
+   "name": "Easter Sunday",
+   "local_name": "Pasqua"
   },
   {
    "date": "2027-03-29",
-   "name": "Lunedì dell'Angelo"
+   "name": "Easter Monday",
+   "local_name": "Lunedì dell'Angelo"
   },
   {
    "date": "2027-04-25",
-   "name": "Anniversario della Liberazione"
+   "name": "Liberation Day",
+   "local_name": "Anniversario della Liberazione"
   },
   {
    "date": "2027-05-01",
-   "name": "Festa del Lavoro"
+   "name": "Labor Day",
+   "local_name": "Festa del Lavoro"
   },
   {
    "date": "2027-06-02",
-   "name": "Festa della Repubblica"
+   "name": "Republic Day",
+   "local_name": "Festa della Repubblica"
   },
   {
    "date": "2027-08-15",
-   "name": "Assunzione della Beata Vergine Maria"
+   "name": "Assumption Of Mary Day",
+   "local_name": "Assunzione della Beata Vergine Maria"
   },
   {
    "date": "2027-10-04",
-   "name": "Festa nazionale di San Francesco d'Assisi, patrono d'Italia"
+   "name": "Saint Francis of Assisi, Patron Saint of Italy",
+   "local_name": "Festa nazionale di San Francesco d'Assisi, patrono d'Italia"
   },
   {
    "date": "2027-11-01",
-   "name": "Ognissanti"
+   "name": "All Saints' Day",
+   "local_name": "Ognissanti"
   },
   {
    "date": "2027-11-07",
-   "name": "Giorno dell'unità nazionale"
+   "name": "National Unity Day",
+   "local_name": "Giorno dell'unità nazionale"
   },
   {
    "date": "2027-12-08",
-   "name": "Immacolata Concezione"
+   "name": "Immaculate Conception",
+   "local_name": "Immacolata Concezione"
   },
   {
    "date": "2027-12-25",
-   "name": "Natale"
+   "name": "Christmas Day",
+   "local_name": "Natale"
   },
   {
    "date": "2027-12-26",
-   "name": "Santo Stefano"
+   "name": "Saint Stephen's Day",
+   "local_name": "Santo Stefano"
   }
  ]
 }

@@ -5,6 +5,7 @@ import json
 import subprocess
 import sys
 import tempfile
+import unicodedata
 import unittest
 from pathlib import Path
 
@@ -16,6 +17,7 @@ from business_calendars import (
     next_business_day,
 )
 from business_calendars.cli import main
+from business_calendars.days import BUILT_IN
 
 D = dt.date
 
@@ -41,12 +43,12 @@ class WeekendTest(unittest.TestCase):
 
     def test_the_vatican_rests_on_sunday_only(self):
         self.assertTrue(is_business_day(D(2026, 11, 7), load("va"))[0])
-        self.assertEqual(is_business_day(D(2026, 11, 8), load("va")), (False, "Sunday"))
+        self.assertEqual(is_business_day(D(2026, 11, 8), load("va")), (False, "weekend (Sunday)"))
 
     def test_a_shop_can_keep_its_own_days_off(self):
         # A Christian shop in Palestine closes on Sunday and keeps the country's holidays.
         shop = load("ps:sun")
-        self.assertEqual(is_business_day(D(2026, 11, 8), shop), (False, "Sunday"))
+        self.assertEqual(is_business_day(D(2026, 11, 8), shop), (False, "weekend (Sunday)"))
         self.assertTrue(is_business_day(D(2026, 11, 6), shop)[0])
         self.assertFalse(is_business_day(D(2026, 12, 25), shop)[0])
 
@@ -58,9 +60,9 @@ class WeekendTest(unittest.TestCase):
     def test_a_weekend_can_change_in_the_middle_of_a_year(self):
         # Nepal rested on Saturday only, and added Sunday from April 6, 2026.
         nepal = load("np")
-        self.assertEqual(is_business_day(D(2026, 4, 4), nepal), (False, "Saturday"))
+        self.assertEqual(is_business_day(D(2026, 4, 4), nepal), (False, "weekend (Saturday)"))
         self.assertTrue(is_business_day(D(2026, 4, 5), nepal)[0])
-        self.assertEqual(is_business_day(D(2026, 4, 12), nepal), (False, "Sunday"))
+        self.assertEqual(is_business_day(D(2026, 4, 12), nepal), (False, "weekend (Sunday)"))
 
     def test_your_own_days_off_replace_the_earlier_weekend_too(self):
         self.assertTrue(is_business_day(D(2026, 4, 4), load("np:sun"))[0])
@@ -71,6 +73,14 @@ class WeekendTest(unittest.TestCase):
         for day in made_up:
             self.assertGreaterEqual(day.weekday(), 5)
             self.assertTrue(is_business_day(day, load("cn"))[0])
+
+
+class ShippedNamesTest(unittest.TestCase):
+    def test_every_holiday_starts_with_a_name_in_latin_letters(self):
+        for page in BUILT_IN.glob("*.json"):
+            for day in json.loads(page.read_text(encoding="utf-8"))["holidays"]:
+                odd = [letter for letter in day["name"] if letter.isalpha() and not unicodedata.name(letter).startswith("LATIN")]
+                self.assertEqual(odd, [], f"{page.stem} {day}")
 
 
 class SeveralCountriesTest(unittest.TestCase):
@@ -103,9 +113,18 @@ class SeveralCountriesTest(unittest.TestCase):
         self.assertEqual(next_business_day(D(2026, 11, 25), both, "all"), D(2026, 11, 27))
         self.assertEqual(next_business_day(D(2026, 11, 25), both, "any"), D(2026, 11, 26))
 
+    def test_a_holiday_has_its_english_name_and_then_the_countrys_own(self):
+        self.assertEqual(is_business_day(D(2026, 12, 25), load("us", "jo", "il"), "any"),
+                         (False, "us: Christmas Day; jo: Christmas Day (عيد الميلاد المجيد); il: weekend (Friday)"))
+
+    def test_a_code_that_is_not_in_iso_3166_says_where_the_codes_are(self):
+        for code in ("uk", "en"):
+            with self.subTest(code), self.assertRaisesRegex(ValueError, f"'{code}'.*--list"):
+                load(code)
+
     def test_the_reason_names_who_is_off(self):
-        self.assertEqual(is_business_day(D(2026, 11, 8), load("us", "eg"), "all"), (False, "us: Sunday"))
-        self.assertEqual(is_business_day(D(2026, 11, 7), load("us", "eg"), "all"), (False, "us: Saturday; eg: Saturday"))
+        self.assertEqual(is_business_day(D(2026, 11, 8), load("us", "eg"), "all"), (False, "us: weekend (Sunday)"))
+        self.assertEqual(is_business_day(D(2026, 11, 7), load("us", "eg"), "all"), (False, "us: weekend (Saturday); eg: weekend (Saturday)"))
 
     def test_one_make_up_workday_does_not_call_in_the_other_country(self):
         day = min(load("cn")[0].workdays)
@@ -155,7 +174,7 @@ class OwnFileTest(unittest.TestCase):
             {"until": "2026-06-30", "days": ["Sunday"]}, {"until": "2025-12-31", "days": ["Monday"]}]})
         for day, reason in ((D(2025, 12, 29), "Monday"), (D(2026, 6, 28), "Sunday"), (D(2026, 7, 3), "Friday")):
             with self.subTest(day):
-                self.assertEqual(is_business_day(day, load(page)), (False, reason))
+                self.assertEqual(is_business_day(day, load(page)), (False, f"weekend ({reason})"))
         self.assertTrue(is_business_day(D(2026, 7, 5), load(page))[0])
 
     def test_an_unconfirmed_year_says_so(self):

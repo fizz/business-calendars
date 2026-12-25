@@ -15,143 +15,178 @@
  "holidays": [
   {
    "date": "2025-01-01",
-   "name": "Første nyttårsdag"
+   "name": "New Year's Day",
+   "local_name": "Første nyttårsdag"
   },
   {
    "date": "2025-04-17",
-   "name": "Skjærtorsdag"
+   "name": "Maundy Thursday",
+   "local_name": "Skjærtorsdag"
   },
   {
    "date": "2025-04-18",
-   "name": "Langfredag"
+   "name": "Good Friday",
+   "local_name": "Langfredag"
   },
   {
    "date": "2025-04-20",
-   "name": "Første påskedag"
+   "name": "Easter Sunday",
+   "local_name": "Første påskedag"
   },
   {
    "date": "2025-04-21",
-   "name": "Andre påskedag"
+   "name": "Easter Monday",
+   "local_name": "Andre påskedag"
   },
   {
    "date": "2025-05-01",
-   "name": "Arbeidernes dag"
+   "name": "Labor Day",
+   "local_name": "Arbeidernes dag"
   },
   {
    "date": "2025-05-17",
-   "name": "Grunnlovsdag"
+   "name": "Constitution Day",
+   "local_name": "Grunnlovsdag"
   },
   {
    "date": "2025-05-29",
-   "name": "Kristi himmelfartsdag"
+   "name": "Ascension Day",
+   "local_name": "Kristi himmelfartsdag"
   },
   {
    "date": "2025-06-08",
-   "name": "Første pinsedag"
+   "name": "Pentecost",
+   "local_name": "Første pinsedag"
   },
   {
    "date": "2025-06-09",
-   "name": "Andre pinsedag"
+   "name": "Pentecost Monday",
+   "local_name": "Andre pinsedag"
   },
   {
    "date": "2025-12-25",
-   "name": "Første juledag"
+   "name": "Christmas Day",
+   "local_name": "Første juledag"
   },
   {
    "date": "2025-12-26",
-   "name": "Andre juledag"
+   "name": "Second Day of Christmas",
+   "local_name": "Andre juledag"
   },
   {
    "date": "2026-01-01",
-   "name": "Første nyttårsdag"
+   "name": "New Year's Day",
+   "local_name": "Første nyttårsdag"
   },
   {
    "date": "2026-04-02",
-   "name": "Skjærtorsdag"
+   "name": "Maundy Thursday",
+   "local_name": "Skjærtorsdag"
   },
   {
    "date": "2026-04-03",
-   "name": "Langfredag"
+   "name": "Good Friday",
+   "local_name": "Langfredag"
   },
   {
    "date": "2026-04-05",
-   "name": "Første påskedag"
+   "name": "Easter Sunday",
+   "local_name": "Første påskedag"
   },
   {
    "date": "2026-04-06",
-   "name": "Andre påskedag"
+   "name": "Easter Monday",
+   "local_name": "Andre påskedag"
   },
   {
    "date": "2026-05-01",
-   "name": "Arbeidernes dag"
+   "name": "Labor Day",
+   "local_name": "Arbeidernes dag"
   },
   {
    "date": "2026-05-14",
-   "name": "Kristi himmelfartsdag"
+   "name": "Ascension Day",
+   "local_name": "Kristi himmelfartsdag"
   },
   {
    "date": "2026-05-17",
-   "name": "Grunnlovsdag"
+   "name": "Constitution Day",
+   "local_name": "Grunnlovsdag"
   },
   {
    "date": "2026-05-24",
-   "name": "Første pinsedag"
+   "name": "Pentecost",
+   "local_name": "Første pinsedag"
   },
   {
    "date": "2026-05-25",
-   "name": "Andre pinsedag"
+   "name": "Pentecost Monday",
+   "local_name": "Andre pinsedag"
   },
   {
    "date": "2026-12-25",
-   "name": "Første juledag"
+   "name": "Christmas Day",
+   "local_name": "Første juledag"
   },
   {
    "date": "2026-12-26",
-   "name": "Andre juledag"
+   "name": "Second Day of Christmas",
+   "local_name": "Andre juledag"
   },
   {
    "date": "2027-01-01",
-   "name": "Første nyttårsdag"
+   "name": "New Year's Day",
+   "local_name": "Første nyttårsdag"
   },
   {
    "date": "2027-03-25",
-   "name": "Skjærtorsdag"
+   "name": "Maundy Thursday",
+   "local_name": "Skjærtorsdag"
   },
   {
    "date": "2027-03-26",
-   "name": "Langfredag"
+   "name": "Good Friday",
+   "local_name": "Langfredag"
   },
   {
    "date": "2027-03-28",
-   "name": "Første påskedag"
+   "name": "Easter Sunday",
+   "local_name": "Første påskedag"
   },
   {
    "date": "2027-03-29",
-   "name": "Andre påskedag"
+   "name": "Easter Monday",
+   "local_name": "Andre påskedag"
   },
   {
    "date": "2027-05-01",
-   "name": "Arbeidernes dag"
+   "name": "Labor Day",
+   "local_name": "Arbeidernes dag"
   },
   {
    "date": "2027-05-06",
-   "name": "Kristi himmelfartsdag"
+   "name": "Ascension Day",
+   "local_name": "Kristi himmelfartsdag"
   },
   {
    "date": "2027-05-16",
-   "name": "Første pinsedag"
+   "name": "Pentecost",
+   "local_name": "Første pinsedag"
   },
   {
    "date": "2027-05-17",
-   "name": "Andre pinsedag; Grunnlovsdag"
+   "name": "Constitution Day; Pentecost Monday",
+   "local_name": "Andre pinsedag; Grunnlovsdag"
   },
   {
    "date": "2027-12-25",
-   "name": "Første juledag"
+   "name": "Christmas Day",
+   "local_name": "Første juledag"
   },
   {
    "date": "2027-12-26",
-   "name": "Andre juledag"
+   "name": "Second Day of Christmas",
+   "local_name": "Andre juledag"
   }
  ]
 }

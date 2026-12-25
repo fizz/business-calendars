@@ -31,7 +31,7 @@ outputs:
     description: The day that was checked, YYYY-MM-DD
     value: ${{ steps.check.outputs.date }}
   reason:
-    description: '"business day", the weekday name, or the holiday name. With several calendars, it also says whose'
+    description: '"business day", the weekend day, or the holiday name. With several calendars, it also says whose'
     value: ${{ steps.check.outputs.reason }}
 
 runs:

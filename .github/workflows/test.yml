@@ -58,7 +58,7 @@ jobs:
         env:
           REASON: ${{ steps.friday.outputs.reason }}
         run: |
-          test "$REASON" = "eg: Friday"
+          test "$REASON" = "eg: weekend (Friday)"
 
       - name: The action says who works on Thanksgiving
         id: thanksgiving

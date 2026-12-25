@@ -15,151 +15,188 @@
  "holidays": [
   {
    "date": "2025-01-01",
-   "name": "Ano Novo"
+   "name": "New Year's Day",
+   "local_name": "Ano Novo"
   },
   {
    "date": "2025-01-03",
-   "name": "Dia do Rei Amador (observado)"
+   "name": "Day of King Amador (observed)",
+   "local_name": "Dia do Rei Amador (observado)"
   },
   {
    "date": "2025-01-04",
-   "name": "Dia do Rei Amador"
+   "name": "Day of King Amador",
+   "local_name": "Dia do Rei Amador"
   },
   {
    "date": "2025-02-03",
-   "name": "Dia dos Mártires"
+   "name": "Martyrs' Day",
+   "local_name": "Dia dos Mártires"
   },
   {
    "date": "2025-05-01",
-   "name": "Dia do Trabalhador"
+   "name": "Worker's Day",
+   "local_name": "Dia do Trabalhador"
   },
   {
    "date": "2025-07-11",
-   "name": "Dia da Independência (observado)"
+   "name": "Independence Day (observed)",
+   "local_name": "Dia da Independência (observado)"
   },
   {
    "date": "2025-07-12",
-   "name": "Dia da Independência"
+   "name": "Independence Day",
+   "local_name": "Dia da Independência"
   },
   {
    "date": "2025-09-05",
-   "name": "Dia das Forças Armadas (observado)"
+   "name": "Armed Forces Day (observed)",
+   "local_name": "Dia das Forças Armadas (observado)"
   },
   {
    "date": "2025-09-06",
-   "name": "Dia das Forças Armadas"
+   "name": "Armed Forces Day",
+   "local_name": "Dia das Forças Armadas"
   },
   {
    "date": "2025-09-30",
-   "name": "Dia da Reforma Agrária"
+   "name": "Agricultural Reform Day",
+   "local_name": "Dia da Reforma Agrária"
   },
   {
    "date": "2025-12-21",
-   "name": "Dia de São Tomé"
+   "name": "São Tomé Day",
+   "local_name": "Dia de São Tomé"
   },
   {
    "date": "2025-12-22",
-   "name": "Dia de São Tomé (observado)"
+   "name": "São Tomé Day (observed)",
+   "local_name": "Dia de São Tomé (observado)"
   },
   {
    "date": "2025-12-25",
-   "name": "Natal"
+   "name": "Christmas Day",
+   "local_name": "Natal"
   },
   {
    "date": "2026-01-01",
-   "name": "Ano Novo"
+   "name": "New Year's Day",
+   "local_name": "Ano Novo"
   },
   {
    "date": "2026-01-04",
-   "name": "Dia do Rei Amador"
+   "name": "Day of King Amador",
+   "local_name": "Dia do Rei Amador"
   },
   {
    "date": "2026-01-05",
-   "name": "Dia do Rei Amador (observado)"
+   "name": "Day of King Amador (observed)",
+   "local_name": "Dia do Rei Amador (observado)"
   },
   {
    "date": "2026-02-03",
-   "name": "Dia dos Mártires"
+   "name": "Martyrs' Day",
+   "local_name": "Dia dos Mártires"
   },
   {
    "date": "2026-05-01",
-   "name": "Dia do Trabalhador"
+   "name": "Worker's Day",
+   "local_name": "Dia do Trabalhador"
   },
   {
    "date": "2026-07-12",
-   "name": "Dia da Independência"
+   "name": "Independence Day",
+   "local_name": "Dia da Independência"
   },
   {
    "date": "2026-07-13",
-   "name": "Dia da Independência (observado)"
+   "name": "Independence Day (observed)",
+   "local_name": "Dia da Independência (observado)"
   },
   {
    "date": "2026-09-06",
-   "name": "Dia das Forças Armadas"
+   "name": "Armed Forces Day",
+   "local_name": "Dia das Forças Armadas"
   },
   {
    "date": "2026-09-07",
-   "name": "Dia das Forças Armadas (observado)"
+   "name": "Armed Forces Day (observed)",
+   "local_name": "Dia das Forças Armadas (observado)"
   },
   {
    "date": "2026-09-30",
-   "name": "Dia da Reforma Agrária"
+   "name": "Agricultural Reform Day",
+   "local_name": "Dia da Reforma Agrária"
   },
   {
    "date": "2026-12-21",
-   "name": "Dia de São Tomé"
+   "name": "São Tomé Day",
+   "local_name": "Dia de São Tomé"
   },
   {
    "date": "2026-12-25",
-   "name": "Natal"
+   "name": "Christmas Day",
+   "local_name": "Natal"
   },
   {
    "date": "2027-01-01",
-   "name": "Ano Novo"
+   "name": "New Year's Day",
+   "local_name": "Ano Novo"
   },
   {
    "date": "2027-01-04",
-   "name": "Dia do Rei Amador"
+   "name": "Day of King Amador",
+   "local_name": "Dia do Rei Amador"
   },
   {
    "date": "2027-02-03",
-   "name": "Dia dos Mártires"
+   "name": "Martyrs' Day",
+   "local_name": "Dia dos Mártires"
   },
   {
    "date": "2027-04-30",
-   "name": "Dia do Trabalhador (observado)"
+   "name": "Worker's Day (observed)",
+   "local_name": "Dia do Trabalhador (observado)"
   },
   {
    "date": "2027-05-01",
-   "name": "Dia do Trabalhador"
+   "name": "Worker's Day",
+   "local_name": "Dia do Trabalhador"
   },
   {
    "date": "2027-07-12",
-   "name": "Dia da Independência"
+   "name": "Independence Day",
+   "local_name": "Dia da Independência"
   },
   {
    "date": "2027-09-06",
-   "name": "Dia das Forças Armadas"
+   "name": "Armed Forces Day",
+   "local_name": "Dia das Forças Armadas"
   },
   {
    "date": "2027-09-30",
-   "name": "Dia da Reforma Agrária"
+   "name": "Agricultural Reform Day",
+   "local_name": "Dia da Reforma Agrária"
   },
   {
    "date": "2027-12-21",
-   "name": "Dia de São Tomé"
+   "name": "São Tomé Day",
+   "local_name": "Dia de São Tomé"
   },
   {
    "date": "2027-12-24",
-   "name": "Natal (observado)"
+   "name": "Christmas Day (observed)",
+   "local_name": "Natal (observado)"
   },
   {
    "date": "2027-12-25",
-   "name": "Natal"
+   "name": "Christmas Day",
+   "local_name": "Natal"
   },
   {
    "date": "2027-12-31",
-   "name": "Ano Novo (observado)"
+   "name": "New Year's Day (observed)",
+   "local_name": "Ano Novo (observado)"
   }
  ]
 }

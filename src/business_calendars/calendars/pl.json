@@ -15,171 +15,213 @@
  "holidays": [
   {
    "date": "2025-01-01",
-   "name": "Nowy Rok"
+   "name": "New Year's Day",
+   "local_name": "Nowy Rok"
   },
   {
    "date": "2025-01-06",
-   "name": "Święto Trzech Króli"
+   "name": "Epiphany",
+   "local_name": "Święto Trzech Króli"
   },
   {
    "date": "2025-04-20",
-   "name": "Niedziela Wielkanocna"
+   "name": "Easter Sunday",
+   "local_name": "Niedziela Wielkanocna"
   },
   {
    "date": "2025-04-21",
-   "name": "Poniedziałek Wielkanocny"
+   "name": "Easter Monday",
+   "local_name": "Poniedziałek Wielkanocny"
   },
   {
    "date": "2025-05-01",
-   "name": "Święto Państwowe"
+   "name": "National Day",
+   "local_name": "Święto Państwowe"
   },
   {
    "date": "2025-05-03",
-   "name": "Święto Narodowe Trzeciego Maja"
+   "name": "National Day of the Third of May",
+   "local_name": "Święto Narodowe Trzeciego Maja"
   },
   {
    "date": "2025-06-08",
-   "name": "Zielone Świątki"
+   "name": "Pentecost",
+   "local_name": "Zielone Świątki"
   },
   {
    "date": "2025-06-19",
-   "name": "Dzień Bożego Ciała"
+   "name": "Corpus Christi",
+   "local_name": "Dzień Bożego Ciała"
   },
   {
    "date": "2025-08-15",
-   "name": "Wniebowzięcie Najświętszej Marii Panny"
+   "name": "Assumption Day",
+   "local_name": "Wniebowzięcie Najświętszej Marii Panny"
   },
   {
    "date": "2025-11-01",
-   "name": "Uroczystość Wszystkich Świętych"
+   "name": "All Saints' Day",
+   "local_name": "Uroczystość Wszystkich Świętych"
   },
   {
    "date": "2025-11-11",
-   "name": "Narodowe Święto Niepodległości"
+   "name": "National Independence Day",
+   "local_name": "Narodowe Święto Niepodległości"
   },
   {
    "date": "2025-12-24",
-   "name": "Wigilia Bożego Narodzenia"
+   "name": "Christmas Eve",
+   "local_name": "Wigilia Bożego Narodzenia"
   },
   {
    "date": "2025-12-25",
-   "name": "Boże Narodzenie (pierwszy dzień)"
+   "name": "Christmas Day",
+   "local_name": "Boże Narodzenie (pierwszy dzień)"
   },
   {
    "date": "2025-12-26",
-   "name": "Boże Narodzenie (drugi dzień)"
+   "name": "Second Day of Christmas",
+   "local_name": "Boże Narodzenie (drugi dzień)"
   },
   {
    "date": "2026-01-01",
-   "name": "Nowy Rok"
+   "name": "New Year's Day",
+   "local_name": "Nowy Rok"
   },
   {
    "date": "2026-01-06",
-   "name": "Święto Trzech Króli"
+   "name": "Epiphany",
+   "local_name": "Święto Trzech Króli"
   },
   {
    "date": "2026-04-05",
-   "name": "Niedziela Wielkanocna"
+   "name": "Easter Sunday",
+   "local_name": "Niedziela Wielkanocna"
   },
   {
    "date": "2026-04-06",
-   "name": "Poniedziałek Wielkanocny"
+   "name": "Easter Monday",
+   "local_name": "Poniedziałek Wielkanocny"
   },
   {
    "date": "2026-05-01",
-   "name": "Święto Państwowe"
+   "name": "National Day",
+   "local_name": "Święto Państwowe"
   },
   {
    "date": "2026-05-03",
-   "name": "Święto Narodowe Trzeciego Maja"
+   "name": "National Day of the Third of May",
+   "local_name": "Święto Narodowe Trzeciego Maja"
   },
   {
    "date": "2026-05-24",
-   "name": "Zielone Świątki"
+   "name": "Pentecost",
+   "local_name": "Zielone Świątki"
   },
   {
    "date": "2026-06-04",
-   "name": "Dzień Bożego Ciała"
+   "name": "Corpus Christi",
+   "local_name": "Dzień Bożego Ciała"
   },
   {
    "date": "2026-08-15",
-   "name": "Wniebowzięcie Najświętszej Marii Panny"
+   "name": "Assumption Day",
+   "local_name": "Wniebowzięcie Najświętszej Marii Panny"
   },
   {
    "date": "2026-11-01",
-   "name": "Uroczystość Wszystkich Świętych"
+   "name": "All Saints' Day",
+   "local_name": "Uroczystość Wszystkich Świętych"
   },
   {
    "date": "2026-11-11",
-   "name": "Narodowe Święto Niepodległości"
+   "name": "National Independence Day",
+   "local_name": "Narodowe Święto Niepodległości"
   },
   {
    "date": "2026-12-24",
-   "name": "Wigilia Bożego Narodzenia"
+   "name": "Christmas Eve",
+   "local_name": "Wigilia Bożego Narodzenia"
   },
   {
    "date": "2026-12-25",
-   "name": "Boże Narodzenie (pierwszy dzień)"
+   "name": "Christmas Day",
+   "local_name": "Boże Narodzenie (pierwszy dzień)"
   },
   {
    "date": "2026-12-26",
-   "name": "Boże Narodzenie (drugi dzień)"
+   "name": "Second Day of Christmas",
+   "local_name": "Boże Narodzenie (drugi dzień)"
   },
   {
    "date": "2027-01-01",
-   "name": "Nowy Rok"
+   "name": "New Year's Day",
+   "local_name": "Nowy Rok"
   },
   {
    "date": "2027-01-06",
-   "name": "Święto Trzech Króli"
+   "name": "Epiphany",
+   "local_name": "Święto Trzech Króli"
   },
   {
    "date": "2027-03-28",
-   "name": "Niedziela Wielkanocna"
+   "name": "Easter Sunday",
+   "local_name": "Niedziela Wielkanocna"
   },
   {
    "date": "2027-03-29",
-   "name": "Poniedziałek Wielkanocny"
+   "name": "Easter Monday",
+   "local_name": "Poniedziałek Wielkanocny"
   },
   {
    "date": "2027-05-01",
-   "name": "Święto Państwowe"
+   "name": "National Day",
+   "local_name": "Święto Państwowe"
   },
   {
    "date": "2027-05-03",
-   "name": "Święto Narodowe Trzeciego Maja"
+   "name": "National Day of the Third of May",
+   "local_name": "Święto Narodowe Trzeciego Maja"
   },
   {
    "date": "2027-05-16",
-   "name": "Zielone Świątki"
+   "name": "Pentecost",
+   "local_name": "Zielone Świątki"
   },
   {
    "date": "2027-05-27",
-   "name": "Dzień Bożego Ciała"
+   "name": "Corpus Christi",
+   "local_name": "Dzień Bożego Ciała"
   },
   {
    "date": "2027-08-15",
-   "name": "Wniebowzięcie Najświętszej Marii Panny"
+   "name": "Assumption Day",
+   "local_name": "Wniebowzięcie Najświętszej Marii Panny"
   },
   {
    "date": "2027-11-01",
-   "name": "Uroczystość Wszystkich Świętych"
+   "name": "All Saints' Day",
+   "local_name": "Uroczystość Wszystkich Świętych"
   },
   {
    "date": "2027-11-11",
-   "name": "Narodowe Święto Niepodległości"
+   "name": "National Independence Day",
+   "local_name": "Narodowe Święto Niepodległości"
   },
   {
    "date": "2027-12-24",
-   "name": "Wigilia Bożego Narodzenia"
+   "name": "Christmas Eve",
+   "local_name": "Wigilia Bożego Narodzenia"
   },
   {
    "date": "2027-12-25",
-   "name": "Boże Narodzenie (pierwszy dzień)"
+   "name": "Christmas Day",
+   "local_name": "Boże Narodzenie (pierwszy dzień)"
   },
   {
    "date": "2027-12-26",
-   "name": "Boże Narodzenie (drugi dzień)"
+   "name": "Second Day of Christmas",
+   "local_name": "Boże Narodzenie (drugi dzień)"
   }
  ]
 }

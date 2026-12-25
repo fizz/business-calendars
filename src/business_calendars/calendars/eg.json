@@ -15,195 +15,243 @@
  "holidays": [
   {
    "date": "2025-01-07",
-   "name": "عيد الميلاد المجيد"
+   "name": "Coptic Christmas Day",
+   "local_name": "عيد الميلاد المجيد"
   },
   {
    "date": "2025-01-25",
-   "name": "ثورة ٢٥ يناير وعيد الشرطة"
+   "name": "January 25th Revolution and National Police Day",
+   "local_name": "ثورة ٢٥ يناير وعيد الشرطة"
   },
   {
    "date": "2025-03-30",
-   "name": "عيد الفطر المبارك"
+   "name": "Eid al-Fitr",
+   "local_name": "عيد الفطر المبارك"
   },
   {
    "date": "2025-03-31",
-   "name": "عيد الفطر المبارك"
+   "name": "Eid al-Fitr",
+   "local_name": "عيد الفطر المبارك"
   },
   {
    "date": "2025-04-21",
-   "name": "عيد شم النسيم"
+   "name": "Spring Festival",
+   "local_name": "عيد شم النسيم"
   },
   {
    "date": "2025-04-25",
-   "name": "عيد تحرير سيناء"
+   "name": "Sinai Liberation Day",
+   "local_name": "عيد تحرير سيناء"
   },
   {
    "date": "2025-05-01",
-   "name": "عيد العمال"
+   "name": "Labor Day",
+   "local_name": "عيد العمال"
   },
   {
    "date": "2025-06-05",
-   "name": "وقفة عيد الأضحى المبارك"
+   "name": "Day of Arafah",
+   "local_name": "وقفة عيد الأضحى المبارك"
   },
   {
    "date": "2025-06-06",
-   "name": "عيد الأضحى المبارك"
+   "name": "Eid al-Adha",
+   "local_name": "عيد الأضحى المبارك"
   },
   {
    "date": "2025-06-07",
-   "name": "عيد الأضحى المبارك"
+   "name": "Eid al-Adha",
+   "local_name": "عيد الأضحى المبارك"
   },
   {
    "date": "2025-06-08",
-   "name": "عيد الأضحى المبارك"
+   "name": "Eid al-Adha",
+   "local_name": "عيد الأضحى المبارك"
   },
   {
    "date": "2025-06-26",
-   "name": "رأس السنة الهجرية"
+   "name": "Islamic New Year",
+   "local_name": "رأس السنة الهجرية"
   },
   {
    "date": "2025-07-03",
-   "name": "عيد ثورة ٣٠ يونيو (يوم تعويضي)"
+   "name": "June 30 Revolution Day (observed)",
+   "local_name": "عيد ثورة ٣٠ يونيو (يوم تعويضي)"
   },
   {
    "date": "2025-07-24",
-   "name": "عيد ثورة ٢٣ يوليو (يوم تعويضي)"
+   "name": "July 23 Revolution Day (observed)",
+   "local_name": "عيد ثورة ٢٣ يوليو (يوم تعويضي)"
   },
   {
    "date": "2025-09-04",
-   "name": "المولد النبوي الشريف"
+   "name": "Prophet's Birthday",
+   "local_name": "المولد النبوي الشريف"
   },
   {
    "date": "2025-10-09",
-   "name": "عيد القوات المسلحة (يوم تعويضي)"
+   "name": "Armed Forces Day (observed)",
+   "local_name": "عيد القوات المسلحة (يوم تعويضي)"
   },
   {
    "date": "2026-01-07",
-   "name": "عيد الميلاد المجيد"
+   "name": "Coptic Christmas Day",
+   "local_name": "عيد الميلاد المجيد"
   },
   {
    "date": "2026-01-29",
-   "name": "ثورة ٢٥ يناير وعيد الشرطة (يوم تعويضي)"
+   "name": "January 25th Revolution and National Police Day (observed)",
+   "local_name": "ثورة ٢٥ يناير وعيد الشرطة (يوم تعويضي)"
   },
   {
    "date": "2026-03-20",
-   "name": "عيد الفطر المبارك"
+   "name": "Eid al-Fitr",
+   "local_name": "عيد الفطر المبارك"
   },
   {
    "date": "2026-03-21",
-   "name": "عيد الفطر المبارك"
+   "name": "Eid al-Fitr",
+   "local_name": "عيد الفطر المبارك"
   },
   {
    "date": "2026-04-13",
-   "name": "عيد شم النسيم"
+   "name": "Spring Festival",
+   "local_name": "عيد شم النسيم"
   },
   {
    "date": "2026-04-25",
-   "name": "عيد تحرير سيناء"
+   "name": "Sinai Liberation Day",
+   "local_name": "عيد تحرير سيناء"
   },
   {
    "date": "2026-05-01",
-   "name": "عيد العمال"
+   "name": "Labor Day",
+   "local_name": "عيد العمال"
   },
   {
    "date": "2026-05-26",
-   "name": "وقفة عيد الأضحى المبارك (تقديري)"
+   "name": "Day of Arafah (estimated)",
+   "local_name": "وقفة عيد الأضحى المبارك (تقديري)"
   },
   {
    "date": "2026-05-27",
-   "name": "عيد الأضحى المبارك (تقديري)"
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "عيد الأضحى المبارك (تقديري)"
   },
   {
    "date": "2026-05-28",
-   "name": "عيد الأضحى المبارك (تقديري)"
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "عيد الأضحى المبارك (تقديري)"
   },
   {
    "date": "2026-05-29",
-   "name": "عيد الأضحى المبارك (تقديري)"
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "عيد الأضحى المبارك (تقديري)"
   },
   {
    "date": "2026-06-18",
-   "name": "رأس السنة الهجرية (يوم تعويضي تقديري)"
+   "name": "Islamic New Year (observed, estimated)",
+   "local_name": "رأس السنة الهجرية (يوم تعويضي تقديري)"
   },
   {
    "date": "2026-07-02",
-   "name": "عيد ثورة ٣٠ يونيو (يوم تعويضي)"
+   "name": "June 30 Revolution Day (observed)",
+   "local_name": "عيد ثورة ٣٠ يونيو (يوم تعويضي)"
   },
   {
    "date": "2026-07-23",
-   "name": "عيد ثورة ٢٣ يوليو"
+   "name": "July 23 Revolution Day",
+   "local_name": "عيد ثورة ٢٣ يوليو"
   },
   {
    "date": "2026-08-25",
-   "name": "المولد النبوي الشريف (تقديري)"
+   "name": "Prophet's Birthday (estimated)",
+   "local_name": "المولد النبوي الشريف (تقديري)"
   },
   {
    "date": "2026-10-08",
-   "name": "عيد القوات المسلحة (يوم تعويضي)"
+   "name": "Armed Forces Day (observed)",
+   "local_name": "عيد القوات المسلحة (يوم تعويضي)"
   },
   {
    "date": "2027-01-07",
-   "name": "عيد الميلاد المجيد"
+   "name": "Coptic Christmas Day",
+   "local_name": "عيد الميلاد المجيد"
   },
   {
    "date": "2027-01-28",
-   "name": "ثورة ٢٥ يناير وعيد الشرطة (يوم تعويضي)"
+   "name": "January 25th Revolution and National Police Day (observed)",
+   "local_name": "ثورة ٢٥ يناير وعيد الشرطة (يوم تعويضي)"
   },
   {
    "date": "2027-03-09",
-   "name": "عيد الفطر المبارك (تقديري)"
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "عيد الفطر المبارك (تقديري)"
   },
   {
    "date": "2027-03-10",
-   "name": "عيد الفطر المبارك (تقديري)"
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "عيد الفطر المبارك (تقديري)"
   },
   {
    "date": "2027-04-29",
-   "name": "عيد تحرير سيناء (يوم تعويضي)"
+   "name": "Sinai Liberation Day (observed)",
+   "local_name": "عيد تحرير سيناء (يوم تعويضي)"
   },
   {
    "date": "2027-05-01",
-   "name": "عيد العمال"
+   "name": "Labor Day",
+   "local_name": "عيد العمال"
   },
   {
    "date": "2027-05-03",
-   "name": "عيد شم النسيم"
+   "name": "Spring Festival",
+   "local_name": "عيد شم النسيم"
   },
   {
    "date": "2027-05-15",
-   "name": "وقفة عيد الأضحى المبارك (تقديري)"
+   "name": "Day of Arafah (estimated)",
+   "local_name": "وقفة عيد الأضحى المبارك (تقديري)"
   },
   {
    "date": "2027-05-16",
-   "name": "عيد الأضحى المبارك (تقديري)"
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "عيد الأضحى المبارك (تقديري)"
   },
   {
    "date": "2027-05-17",
-   "name": "عيد الأضحى المبارك (تقديري)"
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "عيد الأضحى المبارك (تقديري)"
   },
   {
    "date": "2027-05-18",
-   "name": "عيد الأضحى المبارك (تقديري)"
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "عيد الأضحى المبارك (تقديري)"
   },
   {
    "date": "2027-06-10",
-   "name": "رأس السنة الهجرية (يوم تعويضي تقديري)"
+   "name": "Islamic New Year (observed, estimated)",
+   "local_name": "رأس السنة الهجرية (يوم تعويضي تقديري)"
   },
   {
    "date": "2027-07-01",
-   "name": "عيد ثورة ٣٠ يونيو (يوم تعويضي)"
+   "name": "June 30 Revolution Day (observed)",
+   "local_name": "عيد ثورة ٣٠ يونيو (يوم تعويضي)"
   },
   {
    "date": "2027-07-23",
-   "name": "عيد ثورة ٢٣ يوليو"
+   "name": "July 23 Revolution Day",
+   "local_name": "عيد ثورة ٢٣ يوليو"
   },
   {
    "date": "2027-08-14",
-   "name": "المولد النبوي الشريف (تقديري)"
+   "name": "Prophet's Birthday (estimated)",
+   "local_name": "المولد النبوي الشريف (تقديري)"
   },
   {
    "date": "2027-10-07",
-   "name": "عيد القوات المسلحة (يوم تعويضي)"
+   "name": "Armed Forces Day (observed)",
+   "local_name": "عيد القوات المسلحة (يوم تعويضي)"
   }
  ]
 }

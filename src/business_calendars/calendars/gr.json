@@ -15,151 +15,188 @@
  "holidays": [
   {
    "date": "2025-01-01",
-   "name": "Πρωτοχρονιά"
+   "name": "New Year's Day",
+   "local_name": "Πρωτοχρονιά"
   },
   {
    "date": "2025-01-06",
-   "name": "Θεοφάνεια"
+   "name": "Epiphany",
+   "local_name": "Θεοφάνεια"
   },
   {
    "date": "2025-03-03",
-   "name": "Καθαρά Δευτέρα"
+   "name": "Green Monday",
+   "local_name": "Καθαρά Δευτέρα"
   },
   {
    "date": "2025-03-25",
-   "name": "Εικοστή Πέμπτη Μαρτίου"
+   "name": "Independence Day",
+   "local_name": "Εικοστή Πέμπτη Μαρτίου"
   },
   {
    "date": "2025-04-18",
-   "name": "Μεγάλη Παρασκευή"
+   "name": "Good Friday",
+   "local_name": "Μεγάλη Παρασκευή"
   },
   {
    "date": "2025-04-21",
-   "name": "Δευτέρα του Πάσχα"
+   "name": "Easter Monday",
+   "local_name": "Δευτέρα του Πάσχα"
   },
   {
    "date": "2025-05-01",
-   "name": "Εργατική Πρωτομαγιά"
+   "name": "Labor Day",
+   "local_name": "Εργατική Πρωτομαγιά"
   },
   {
    "date": "2025-06-09",
-   "name": "Δευτέρα του Αγίου Πνεύματος"
+   "name": "Pentecost Monday",
+   "local_name": "Δευτέρα του Αγίου Πνεύματος"
   },
   {
    "date": "2025-08-15",
-   "name": "Κοίμηση της Θεοτόκου"
+   "name": "Dormition of the Mother of God",
+   "local_name": "Κοίμηση της Θεοτόκου"
   },
   {
    "date": "2025-10-28",
-   "name": "Ημέρα του Όχι"
+   "name": "Ohi Day",
+   "local_name": "Ημέρα του Όχι"
   },
   {
    "date": "2025-12-25",
-   "name": "Χριστούγεννα"
+   "name": "Christmas Day",
+   "local_name": "Χριστούγεννα"
   },
   {
    "date": "2025-12-26",
-   "name": "Σύναξη της Υπεραγίας Θεοτόκου"
+   "name": "Glorifying Mother of God",
+   "local_name": "Σύναξη της Υπεραγίας Θεοτόκου"
   },
   {
    "date": "2026-01-01",
-   "name": "Πρωτοχρονιά"
+   "name": "New Year's Day",
+   "local_name": "Πρωτοχρονιά"
   },
   {
    "date": "2026-01-06",
-   "name": "Θεοφάνεια"
+   "name": "Epiphany",
+   "local_name": "Θεοφάνεια"
   },
   {
    "date": "2026-02-23",
-   "name": "Καθαρά Δευτέρα"
+   "name": "Green Monday",
+   "local_name": "Καθαρά Δευτέρα"
   },
   {
    "date": "2026-03-25",
-   "name": "Εικοστή Πέμπτη Μαρτίου"
+   "name": "Independence Day",
+   "local_name": "Εικοστή Πέμπτη Μαρτίου"
   },
   {
    "date": "2026-04-10",
-   "name": "Μεγάλη Παρασκευή"
+   "name": "Good Friday",
+   "local_name": "Μεγάλη Παρασκευή"
   },
   {
    "date": "2026-04-13",
-   "name": "Δευτέρα του Πάσχα"
+   "name": "Easter Monday",
+   "local_name": "Δευτέρα του Πάσχα"
   },
   {
    "date": "2026-05-01",
-   "name": "Εργατική Πρωτομαγιά"
+   "name": "Labor Day",
+   "local_name": "Εργατική Πρωτομαγιά"
   },
   {
    "date": "2026-06-01",
-   "name": "Δευτέρα του Αγίου Πνεύματος"
+   "name": "Pentecost Monday",
+   "local_name": "Δευτέρα του Αγίου Πνεύματος"
   },
   {
    "date": "2026-08-15",
-   "name": "Κοίμηση της Θεοτόκου"
+   "name": "Dormition of the Mother of God",
+   "local_name": "Κοίμηση της Θεοτόκου"
   },
   {
    "date": "2026-10-28",
-   "name": "Ημέρα του Όχι"
+   "name": "Ohi Day",
+   "local_name": "Ημέρα του Όχι"
   },
   {
    "date": "2026-12-25",
-   "name": "Χριστούγεννα"
+   "name": "Christmas Day",
+   "local_name": "Χριστούγεννα"
   },
   {
    "date": "2026-12-26",
-   "name": "Σύναξη της Υπεραγίας Θεοτόκου"
+   "name": "Glorifying Mother of God",
+   "local_name": "Σύναξη της Υπεραγίας Θεοτόκου"
   },
   {
    "date": "2027-01-01",
-   "name": "Πρωτοχρονιά"
+   "name": "New Year's Day",
+   "local_name": "Πρωτοχρονιά"
   },
   {
    "date": "2027-01-06",
-   "name": "Θεοφάνεια"
+   "name": "Epiphany",
+   "local_name": "Θεοφάνεια"
   },
   {
    "date": "2027-03-15",
-   "name": "Καθαρά Δευτέρα"
+   "name": "Green Monday",
+   "local_name": "Καθαρά Δευτέρα"
   },
   {
    "date": "2027-03-25",
-   "name": "Εικοστή Πέμπτη Μαρτίου"
+   "name": "Independence Day",
+   "local_name": "Εικοστή Πέμπτη Μαρτίου"
   },
   {
    "date": "2027-04-30",
-   "name": "Μεγάλη Παρασκευή"
+   "name": "Good Friday",
+   "local_name": "Μεγάλη Παρασκευή"
   },
   {
    "date": "2027-05-01",
-   "name": "Εργατική Πρωτομαγιά"
+   "name": "Labor Day",
+   "local_name": "Εργατική Πρωτομαγιά"
   },
   {
    "date": "2027-05-03",
-   "name": "Δευτέρα του Πάσχα"
+   "name": "Easter Monday",
+   "local_name": "Δευτέρα του Πάσχα"
   },
   {
    "date": "2027-05-04",
-   "name": "Εργατική Πρωτομαγιά (παρατηρήθηκε)"
+   "name": "Labor Day (observed)",
+   "local_name": "Εργατική Πρωτομαγιά (παρατηρήθηκε)"
   },
   {
    "date": "2027-06-21",
-   "name": "Δευτέρα του Αγίου Πνεύματος"
+   "name": "Pentecost Monday",
+   "local_name": "Δευτέρα του Αγίου Πνεύματος"
   },
   {
    "date": "2027-08-15",
-   "name": "Κοίμηση της Θεοτόκου"
+   "name": "Dormition of the Mother of God",
+   "local_name": "Κοίμηση της Θεοτόκου"
   },
   {
    "date": "2027-10-28",
-   "name": "Ημέρα του Όχι"
+   "name": "Ohi Day",
+   "local_name": "Ημέρα του Όχι"
   },
   {
    "date": "2027-12-25",
-   "name": "Χριστούγεννα"
+   "name": "Christmas Day",
+   "local_name": "Χριστούγεννα"
   },
   {
    "date": "2027-12-26",
-   "name": "Σύναξη της Υπεραγίας Θεοτόκου"
+   "name": "Glorifying Mother of God",
+   "local_name": "Σύναξη της Υπεραγίας Θεοτόκου"
   }
  ]
 }

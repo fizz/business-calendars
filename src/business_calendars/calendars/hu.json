@@ -38,187 +38,233 @@
  "holidays": [
   {
    "date": "2025-01-01",
-   "name": "Újév"
+   "name": "New Year's Day",
+   "local_name": "Újév"
   },
   {
    "date": "2025-03-15",
-   "name": "Nemzeti ünnep"
+   "name": "National Day",
+   "local_name": "Nemzeti ünnep"
   },
   {
    "date": "2025-04-18",
-   "name": "Nagypéntek"
+   "name": "Good Friday",
+   "local_name": "Nagypéntek"
   },
   {
    "date": "2025-04-20",
-   "name": "Húsvét"
+   "name": "Easter",
+   "local_name": "Húsvét"
   },
   {
    "date": "2025-04-21",
-   "name": "Húsvét Hétfő"
+   "name": "Easter Monday",
+   "local_name": "Húsvét Hétfő"
   },
   {
    "date": "2025-05-01",
-   "name": "A Munka ünnepe"
+   "name": "Labor Day",
+   "local_name": "A Munka ünnepe"
   },
   {
    "date": "2025-05-02",
-   "name": "Pihenőnap (2025. 05. 17.-től helyettesítve)"
+   "name": "Day off (substituted from 05/17/2025)",
+   "local_name": "Pihenőnap (2025. 05. 17.-től helyettesítve)"
   },
   {
    "date": "2025-06-08",
-   "name": "Pünkösd"
+   "name": "Pentecost",
+   "local_name": "Pünkösd"
   },
   {
    "date": "2025-06-09",
-   "name": "Pünkösdhétfő"
+   "name": "Pentecost Monday",
+   "local_name": "Pünkösdhétfő"
   },
   {
    "date": "2025-08-20",
-   "name": "Az államalapítás ünnepe"
+   "name": "State Foundation Day",
+   "local_name": "Az államalapítás ünnepe"
   },
   {
    "date": "2025-10-23",
-   "name": "Nemzeti ünnep"
+   "name": "National Day",
+   "local_name": "Nemzeti ünnep"
   },
   {
    "date": "2025-10-24",
-   "name": "Pihenőnap (2025. 10. 18.-től helyettesítve)"
+   "name": "Day off (substituted from 10/18/2025)",
+   "local_name": "Pihenőnap (2025. 10. 18.-től helyettesítve)"
   },
   {
    "date": "2025-11-01",
-   "name": "Mindenszentek"
+   "name": "All Saints' Day",
+   "local_name": "Mindenszentek"
   },
   {
    "date": "2025-12-24",
-   "name": "Pihenőnap (2025. 12. 13.-től helyettesítve)"
+   "name": "Day off (substituted from 12/13/2025)",
+   "local_name": "Pihenőnap (2025. 12. 13.-től helyettesítve)"
   },
   {
    "date": "2025-12-25",
-   "name": "Karácsony"
+   "name": "Christmas Day",
+   "local_name": "Karácsony"
   },
   {
    "date": "2025-12-26",
-   "name": "Karácsony másnapja"
+   "name": "Second Day of Christmas",
+   "local_name": "Karácsony másnapja"
   },
   {
    "date": "2026-01-01",
-   "name": "Újév"
+   "name": "New Year's Day",
+   "local_name": "Újév"
   },
   {
    "date": "2026-01-02",
-   "name": "Pihenőnap (2026. 01. 10.-től helyettesítve)"
+   "name": "Day off (substituted from 01/10/2026)",
+   "local_name": "Pihenőnap (2026. 01. 10.-től helyettesítve)"
   },
   {
    "date": "2026-03-15",
-   "name": "Nemzeti ünnep"
+   "name": "National Day",
+   "local_name": "Nemzeti ünnep"
   },
   {
    "date": "2026-04-03",
-   "name": "Nagypéntek"
+   "name": "Good Friday",
+   "local_name": "Nagypéntek"
   },
   {
    "date": "2026-04-05",
-   "name": "Húsvét"
+   "name": "Easter",
+   "local_name": "Húsvét"
   },
   {
    "date": "2026-04-06",
-   "name": "Húsvét Hétfő"
+   "name": "Easter Monday",
+   "local_name": "Húsvét Hétfő"
   },
   {
    "date": "2026-05-01",
-   "name": "A Munka ünnepe"
+   "name": "Labor Day",
+   "local_name": "A Munka ünnepe"
   },
   {
    "date": "2026-05-24",
-   "name": "Pünkösd"
+   "name": "Pentecost",
+   "local_name": "Pünkösd"
   },
   {
    "date": "2026-05-25",
-   "name": "Pünkösdhétfő"
+   "name": "Pentecost Monday",
+   "local_name": "Pünkösdhétfő"
   },
   {
    "date": "2026-08-20",
-   "name": "Az államalapítás ünnepe"
+   "name": "State Foundation Day",
+   "local_name": "Az államalapítás ünnepe"
   },
   {
    "date": "2026-08-21",
-   "name": "Pihenőnap (2026. 08. 08.-től helyettesítve)"
+   "name": "Day off (substituted from 08/08/2026)",
+   "local_name": "Pihenőnap (2026. 08. 08.-től helyettesítve)"
   },
   {
    "date": "2026-10-23",
-   "name": "Nemzeti ünnep"
+   "name": "National Day",
+   "local_name": "Nemzeti ünnep"
   },
   {
    "date": "2026-11-01",
-   "name": "Mindenszentek"
+   "name": "All Saints' Day",
+   "local_name": "Mindenszentek"
   },
   {
    "date": "2026-12-24",
-   "name": "Szenteste"
+   "name": "Christmas Eve",
+   "local_name": "Szenteste"
   },
   {
    "date": "2026-12-25",
-   "name": "Karácsony"
+   "name": "Christmas Day",
+   "local_name": "Karácsony"
   },
   {
    "date": "2026-12-26",
-   "name": "Karácsony másnapja"
+   "name": "Second Day of Christmas",
+   "local_name": "Karácsony másnapja"
   },
   {
    "date": "2027-01-01",
-   "name": "Újév"
+   "name": "New Year's Day",
+   "local_name": "Újév"
   },
   {
    "date": "2027-03-15",
-   "name": "Nemzeti ünnep"
+   "name": "National Day",
+   "local_name": "Nemzeti ünnep"
   },
   {
    "date": "2027-03-26",
-   "name": "Nagypéntek"
+   "name": "Good Friday",
+   "local_name": "Nagypéntek"
   },
   {
    "date": "2027-03-28",
-   "name": "Húsvét"
+   "name": "Easter",
+   "local_name": "Húsvét"
   },
   {
    "date": "2027-03-29",
-   "name": "Húsvét Hétfő"
+   "name": "Easter Monday",
+   "local_name": "Húsvét Hétfő"
   },
   {
    "date": "2027-05-01",
-   "name": "A Munka ünnepe"
+   "name": "Labor Day",
+   "local_name": "A Munka ünnepe"
   },
   {
    "date": "2027-05-16",
-   "name": "Pünkösd"
+   "name": "Pentecost",
+   "local_name": "Pünkösd"
   },
   {
    "date": "2027-05-17",
-   "name": "Pünkösdhétfő"
+   "name": "Pentecost Monday",
+   "local_name": "Pünkösdhétfő"
   },
   {
    "date": "2027-08-20",
-   "name": "Az államalapítás ünnepe"
+   "name": "State Foundation Day",
+   "local_name": "Az államalapítás ünnepe"
   },
   {
    "date": "2027-10-23",
-   "name": "Nemzeti ünnep"
+   "name": "National Day",
+   "local_name": "Nemzeti ünnep"
   },
   {
    "date": "2027-11-01",
-   "name": "Mindenszentek"
+   "name": "All Saints' Day",
+   "local_name": "Mindenszentek"
   },
   {
    "date": "2027-12-24",
-   "name": "Szenteste"
+   "name": "Christmas Eve",
+   "local_name": "Szenteste"
   },
   {
    "date": "2027-12-25",
-   "name": "Karácsony"
+   "name": "Christmas Day",
+   "local_name": "Karácsony"
   },
   {
    "date": "2027-12-26",
-   "name": "Karácsony másnapja"
+   "name": "Second Day of Christmas",
+   "local_name": "Karácsony másnapja"
   }
  ]
 }

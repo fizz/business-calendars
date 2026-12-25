@@ -15,51 +15,63 @@
  "holidays": [
   {
    "date": "2025-01-01",
-   "name": "Neujahrstag"
+   "name": "New Year's Day",
+   "local_name": "Neujahrstag"
   },
   {
    "date": "2025-05-29",
-   "name": "Auffahrt"
+   "name": "Ascension Day",
+   "local_name": "Auffahrt"
   },
   {
    "date": "2025-08-01",
-   "name": "Nationalfeiertag"
+   "name": "National Day",
+   "local_name": "Nationalfeiertag"
   },
   {
    "date": "2025-12-25",
-   "name": "Weihnachten"
+   "name": "Christmas Day",
+   "local_name": "Weihnachten"
   },
   {
    "date": "2026-01-01",
-   "name": "Neujahrstag"
+   "name": "New Year's Day",
+   "local_name": "Neujahrstag"
   },
   {
    "date": "2026-05-14",
-   "name": "Auffahrt"
+   "name": "Ascension Day",
+   "local_name": "Auffahrt"
   },
   {
    "date": "2026-08-01",
-   "name": "Nationalfeiertag"
+   "name": "National Day",
+   "local_name": "Nationalfeiertag"
   },
   {
    "date": "2026-12-25",
-   "name": "Weihnachten"
+   "name": "Christmas Day",
+   "local_name": "Weihnachten"
   },
   {
    "date": "2027-01-01",
-   "name": "Neujahrstag"
+   "name": "New Year's Day",
+   "local_name": "Neujahrstag"
   },
   {
    "date": "2027-05-06",
-   "name": "Auffahrt"
+   "name": "Ascension Day",
+   "local_name": "Auffahrt"
   },
   {
    "date": "2027-08-01",
-   "name": "Nationalfeiertag"
+   "name": "National Day",
+   "local_name": "Nationalfeiertag"
   },
   {
    "date": "2027-12-25",
-   "name": "Weihnachten"
+   "name": "Christmas Day",
+   "local_name": "Weihnachten"
   }
  ]
 }

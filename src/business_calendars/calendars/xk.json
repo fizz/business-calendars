@@ -15,191 +15,238 @@
  "holidays": [
   {
    "date": "2025-01-01",
-   "name": "Viti i Ri"
+   "name": "New Year's Day",
+   "local_name": "Viti i Ri"
   },
   {
    "date": "2025-01-02",
-   "name": "Viti i Ri"
+   "name": "New Year's Day",
+   "local_name": "Viti i Ri"
   },
   {
    "date": "2025-01-07",
-   "name": "Krishtlindjet Ortodokse"
+   "name": "Orthodox Christmas Day",
+   "local_name": "Krishtlindjet Ortodokse"
   },
   {
    "date": "2025-02-17",
-   "name": "Dita e Pavarësisë së Republikës së Kosovës"
+   "name": "Independence Day",
+   "local_name": "Dita e Pavarësisë së Republikës së Kosovës"
   },
   {
    "date": "2025-03-30",
-   "name": "Bajrami i Madh, dita e parë (e vlerësuar)"
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "Bajrami i Madh, dita e parë (e vlerësuar)"
   },
   {
    "date": "2025-03-31",
-   "name": "Bajrami i Madh, dita e parë (ditë pushimi e shtyrë, e vlerësuar)"
+   "name": "Eid al-Fitr (observed, estimated)",
+   "local_name": "Bajrami i Madh, dita e parë (ditë pushimi e shtyrë, e vlerësuar)"
   },
   {
    "date": "2025-04-09",
-   "name": "Dita e Kushtetutës së Republikës së Kosovës"
+   "name": "Constitution Day",
+   "local_name": "Dita e Kushtetutës së Republikës së Kosovës"
   },
   {
    "date": "2025-04-20",
-   "name": "Pashkët Katolike; Pashkët Ortodokse"
+   "name": "Catholic Easter; Orthodox Easter",
+   "local_name": "Pashkët Katolike; Pashkët Ortodokse"
   },
   {
    "date": "2025-04-21",
-   "name": "Pashkët Katolike (ditë pushimi e shtyrë); Pashkët Ortodokse (ditë pushimi e shtyrë)"
+   "name": "Catholic Easter (observed); Orthodox Easter (observed)",
+   "local_name": "Pashkët Katolike (ditë pushimi e shtyrë); Pashkët Ortodokse (ditë pushimi e shtyrë)"
   },
   {
    "date": "2025-05-01",
-   "name": "Dita Ndërkombëtare e Punës"
+   "name": "International Labor Day",
+   "local_name": "Dita Ndërkombëtare e Punës"
   },
   {
    "date": "2025-05-09",
-   "name": "Dita e Evropës"
+   "name": "Europe Day",
+   "local_name": "Dita e Evropës"
   },
   {
    "date": "2025-06-06",
-   "name": "Bajrami i Vogël, dita e parë (e vlerësuar)"
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "Bajrami i Vogël, dita e parë (e vlerësuar)"
   },
   {
    "date": "2025-12-25",
-   "name": "Krishtlindjet Katolike"
+   "name": "Catholic Christmas Day",
+   "local_name": "Krishtlindjet Katolike"
   },
   {
    "date": "2026-01-01",
-   "name": "Viti i Ri"
+   "name": "New Year's Day",
+   "local_name": "Viti i Ri"
   },
   {
    "date": "2026-01-02",
-   "name": "Viti i Ri"
+   "name": "New Year's Day",
+   "local_name": "Viti i Ri"
   },
   {
    "date": "2026-01-07",
-   "name": "Krishtlindjet Ortodokse"
+   "name": "Orthodox Christmas Day",
+   "local_name": "Krishtlindjet Ortodokse"
   },
   {
    "date": "2026-02-17",
-   "name": "Dita e Pavarësisë së Republikës së Kosovës"
+   "name": "Independence Day",
+   "local_name": "Dita e Pavarësisë së Republikës së Kosovës"
   },
   {
    "date": "2026-03-20",
-   "name": "Bajrami i Madh, dita e parë (e vlerësuar)"
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "Bajrami i Madh, dita e parë (e vlerësuar)"
   },
   {
    "date": "2026-04-05",
-   "name": "Pashkët Katolike"
+   "name": "Catholic Easter",
+   "local_name": "Pashkët Katolike"
   },
   {
    "date": "2026-04-06",
-   "name": "Pashkët Katolike (ditë pushimi e shtyrë)"
+   "name": "Catholic Easter (observed)",
+   "local_name": "Pashkët Katolike (ditë pushimi e shtyrë)"
   },
   {
    "date": "2026-04-09",
-   "name": "Dita e Kushtetutës së Republikës së Kosovës"
+   "name": "Constitution Day",
+   "local_name": "Dita e Kushtetutës së Republikës së Kosovës"
   },
   {
    "date": "2026-04-12",
-   "name": "Pashkët Ortodokse"
+   "name": "Orthodox Easter",
+   "local_name": "Pashkët Ortodokse"
   },
   {
    "date": "2026-04-13",
-   "name": "Pashkët Ortodokse (ditë pushimi e shtyrë)"
+   "name": "Orthodox Easter (observed)",
+   "local_name": "Pashkët Ortodokse (ditë pushimi e shtyrë)"
   },
   {
    "date": "2026-05-01",
-   "name": "Dita Ndërkombëtare e Punës"
+   "name": "International Labor Day",
+   "local_name": "Dita Ndërkombëtare e Punës"
   },
   {
    "date": "2026-05-09",
-   "name": "Dita e Evropës"
+   "name": "Europe Day",
+   "local_name": "Dita e Evropës"
   },
   {
    "date": "2026-05-11",
-   "name": "Dita e Evropës (ditë pushimi e shtyrë)"
+   "name": "Europe Day (observed)",
+   "local_name": "Dita e Evropës (ditë pushimi e shtyrë)"
   },
   {
    "date": "2026-05-27",
-   "name": "Bajrami i Vogël, dita e parë (e vlerësuar)"
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "Bajrami i Vogël, dita e parë (e vlerësuar)"
   },
   {
    "date": "2026-12-25",
-   "name": "Krishtlindjet Katolike"
+   "name": "Catholic Christmas Day",
+   "local_name": "Krishtlindjet Katolike"
   },
   {
    "date": "2027-01-01",
-   "name": "Viti i Ri"
+   "name": "New Year's Day",
+   "local_name": "Viti i Ri"
   },
   {
    "date": "2027-01-02",
-   "name": "Viti i Ri"
+   "name": "New Year's Day",
+   "local_name": "Viti i Ri"
   },
   {
    "date": "2027-01-04",
-   "name": "Viti i Ri (ditë pushimi e shtyrë)"
+   "name": "New Year's Day (observed)",
+   "local_name": "Viti i Ri (ditë pushimi e shtyrë)"
   },
   {
    "date": "2027-01-07",
-   "name": "Krishtlindjet Ortodokse"
+   "name": "Orthodox Christmas Day",
+   "local_name": "Krishtlindjet Ortodokse"
   },
   {
    "date": "2027-02-17",
-   "name": "Dita e Pavarësisë së Republikës së Kosovës"
+   "name": "Independence Day",
+   "local_name": "Dita e Pavarësisë së Republikës së Kosovës"
   },
   {
    "date": "2027-03-09",
-   "name": "Bajrami i Madh, dita e parë (e vlerësuar)"
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "Bajrami i Madh, dita e parë (e vlerësuar)"
   },
   {
    "date": "2027-03-28",
-   "name": "Pashkët Katolike"
+   "name": "Catholic Easter",
+   "local_name": "Pashkët Katolike"
   },
   {
    "date": "2027-03-29",
-   "name": "Pashkët Katolike (ditë pushimi e shtyrë)"
+   "name": "Catholic Easter (observed)",
+   "local_name": "Pashkët Katolike (ditë pushimi e shtyrë)"
   },
   {
    "date": "2027-04-09",
-   "name": "Dita e Kushtetutës së Republikës së Kosovës"
+   "name": "Constitution Day",
+   "local_name": "Dita e Kushtetutës së Republikës së Kosovës"
   },
   {
    "date": "2027-05-01",
-   "name": "Dita Ndërkombëtare e Punës"
+   "name": "International Labor Day",
+   "local_name": "Dita Ndërkombëtare e Punës"
   },
   {
    "date": "2027-05-02",
-   "name": "Pashkët Ortodokse"
+   "name": "Orthodox Easter",
+   "local_name": "Pashkët Ortodokse"
   },
   {
    "date": "2027-05-03",
-   "name": "Dita Ndërkombëtare e Punës (ditë pushimi e shtyrë)"
+   "name": "International Labor Day (observed)",
+   "local_name": "Dita Ndërkombëtare e Punës (ditë pushimi e shtyrë)"
   },
   {
    "date": "2027-05-04",
-   "name": "Pashkët Ortodokse (ditë pushimi e shtyrë)"
+   "name": "Orthodox Easter (observed)",
+   "local_name": "Pashkët Ortodokse (ditë pushimi e shtyrë)"
   },
   {
    "date": "2027-05-09",
-   "name": "Dita e Evropës"
+   "name": "Europe Day",
+   "local_name": "Dita e Evropës"
   },
   {
    "date": "2027-05-10",
-   "name": "Dita e Evropës (ditë pushimi e shtyrë)"
+   "name": "Europe Day (observed)",
+   "local_name": "Dita e Evropës (ditë pushimi e shtyrë)"
   },
   {
    "date": "2027-05-16",
-   "name": "Bajrami i Vogël, dita e parë (e vlerësuar)"
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "Bajrami i Vogël, dita e parë (e vlerësuar)"
   },
   {
    "date": "2027-05-17",
-   "name": "Bajrami i Vogël, dita e parë (ditë pushimi e shtyrë, e vlerësuar)"
+   "name": "Eid al-Adha (observed, estimated)",
+   "local_name": "Bajrami i Vogël, dita e parë (ditë pushimi e shtyrë, e vlerësuar)"
   },
   {
    "date": "2027-12-25",
-   "name": "Krishtlindjet Katolike"
+   "name": "Catholic Christmas Day",
+   "local_name": "Krishtlindjet Katolike"
   },
   {
    "date": "2027-12-27",
-   "name": "Krishtlindjet Katolike (ditë pushimi e shtyrë)"
+   "name": "Catholic Christmas Day (observed)",
+   "local_name": "Krishtlindjet Katolike (ditë pushimi e shtyrë)"
   }
  ]
 }

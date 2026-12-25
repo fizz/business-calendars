@@ -15,171 +15,213 @@
  "holidays": [
   {
    "date": "2025-01-01",
-   "name": "Nieuwjaarsdag"
+   "name": "New Year's Day",
+   "local_name": "Nieuwjaarsdag"
   },
   {
    "date": "2025-04-18",
-   "name": "Goede vrijdag"
+   "name": "Good Friday",
+   "local_name": "Goede vrijdag"
   },
   {
    "date": "2025-04-20",
-   "name": "Eerste paasdag"
+   "name": "Easter Sunday",
+   "local_name": "Eerste paasdag"
   },
   {
    "date": "2025-04-21",
-   "name": "Tweede paasdag"
+   "name": "Easter Monday",
+   "local_name": "Tweede paasdag"
   },
   {
    "date": "2025-04-26",
-   "name": "Koningsdag"
+   "name": "King's Day",
+   "local_name": "Koningsdag"
   },
   {
    "date": "2025-04-30",
-   "name": "Carnavalsdag"
+   "name": "Carnival Day",
+   "local_name": "Carnavalsdag"
   },
   {
    "date": "2025-05-01",
-   "name": "Dag van de Arbeid"
+   "name": "Labor Day",
+   "local_name": "Dag van de Arbeid"
   },
   {
    "date": "2025-05-29",
-   "name": "Hemelvaartsdag"
+   "name": "Ascension Day",
+   "local_name": "Hemelvaartsdag"
   },
   {
    "date": "2025-06-08",
-   "name": "Eerste pinksterdag"
+   "name": "Pentecost",
+   "local_name": "Eerste pinksterdag"
   },
   {
    "date": "2025-07-01",
-   "name": "Dag van de Bevrijding"
+   "name": "Emancipation Day",
+   "local_name": "Dag van de Bevrijding"
   },
   {
    "date": "2025-10-13",
-   "name": "Dag van de Constitutie"
+   "name": "Constitution Day",
+   "local_name": "Dag van de Constitutie"
   },
   {
    "date": "2025-11-11",
-   "name": "Sint-Maartensdag"
+   "name": "Sint Maarten Day",
+   "local_name": "Sint-Maartensdag"
   },
   {
    "date": "2025-12-25",
-   "name": "Eerste kerstdag"
+   "name": "Christmas Day",
+   "local_name": "Eerste kerstdag"
   },
   {
    "date": "2025-12-26",
-   "name": "Tweede kerstdag"
+   "name": "Second Day of Christmas",
+   "local_name": "Tweede kerstdag"
   },
   {
    "date": "2026-01-01",
-   "name": "Nieuwjaarsdag"
+   "name": "New Year's Day",
+   "local_name": "Nieuwjaarsdag"
   },
   {
    "date": "2026-04-03",
-   "name": "Goede vrijdag"
+   "name": "Good Friday",
+   "local_name": "Goede vrijdag"
   },
   {
    "date": "2026-04-05",
-   "name": "Eerste paasdag"
+   "name": "Easter Sunday",
+   "local_name": "Eerste paasdag"
   },
   {
    "date": "2026-04-06",
-   "name": "Tweede paasdag"
+   "name": "Easter Monday",
+   "local_name": "Tweede paasdag"
   },
   {
    "date": "2026-04-27",
-   "name": "Koningsdag"
+   "name": "King's Day",
+   "local_name": "Koningsdag"
   },
   {
    "date": "2026-04-30",
-   "name": "Carnavalsdag"
+   "name": "Carnival Day",
+   "local_name": "Carnavalsdag"
   },
   {
    "date": "2026-05-01",
-   "name": "Dag van de Arbeid"
+   "name": "Labor Day",
+   "local_name": "Dag van de Arbeid"
   },
   {
    "date": "2026-05-14",
-   "name": "Hemelvaartsdag"
+   "name": "Ascension Day",
+   "local_name": "Hemelvaartsdag"
   },
   {
    "date": "2026-05-24",
-   "name": "Eerste pinksterdag"
+   "name": "Pentecost",
+   "local_name": "Eerste pinksterdag"
   },
   {
    "date": "2026-07-01",
-   "name": "Dag van de Bevrijding"
+   "name": "Emancipation Day",
+   "local_name": "Dag van de Bevrijding"
   },
   {
    "date": "2026-10-12",
-   "name": "Dag van de Constitutie"
+   "name": "Constitution Day",
+   "local_name": "Dag van de Constitutie"
   },
   {
    "date": "2026-11-11",
-   "name": "Sint-Maartensdag"
+   "name": "Sint Maarten Day",
+   "local_name": "Sint-Maartensdag"
   },
   {
    "date": "2026-12-25",
-   "name": "Eerste kerstdag"
+   "name": "Christmas Day",
+   "local_name": "Eerste kerstdag"
   },
   {
    "date": "2026-12-26",
-   "name": "Tweede kerstdag"
+   "name": "Second Day of Christmas",
+   "local_name": "Tweede kerstdag"
   },
   {
    "date": "2027-01-01",
-   "name": "Nieuwjaarsdag"
+   "name": "New Year's Day",
+   "local_name": "Nieuwjaarsdag"
   },
   {
    "date": "2027-03-26",
-   "name": "Goede vrijdag"
+   "name": "Good Friday",
+   "local_name": "Goede vrijdag"
   },
   {
    "date": "2027-03-28",
-   "name": "Eerste paasdag"
+   "name": "Easter Sunday",
+   "local_name": "Eerste paasdag"
   },
   {
    "date": "2027-03-29",
-   "name": "Tweede paasdag"
+   "name": "Easter Monday",
+   "local_name": "Tweede paasdag"
   },
   {
    "date": "2027-04-27",
-   "name": "Koningsdag"
+   "name": "King's Day",
+   "local_name": "Koningsdag"
   },
   {
    "date": "2027-04-30",
-   "name": "Carnavalsdag"
+   "name": "Carnival Day",
+   "local_name": "Carnavalsdag"
   },
   {
    "date": "2027-05-01",
-   "name": "Dag van de Arbeid"
+   "name": "Labor Day",
+   "local_name": "Dag van de Arbeid"
   },
   {
    "date": "2027-05-06",
-   "name": "Hemelvaartsdag"
+   "name": "Ascension Day",
+   "local_name": "Hemelvaartsdag"
   },
   {
    "date": "2027-05-16",
-   "name": "Eerste pinksterdag"
+   "name": "Pentecost",
+   "local_name": "Eerste pinksterdag"
   },
   {
    "date": "2027-07-01",
-   "name": "Dag van de Bevrijding"
+   "name": "Emancipation Day",
+   "local_name": "Dag van de Bevrijding"
   },
   {
    "date": "2027-10-11",
-   "name": "Dag van de Constitutie"
+   "name": "Constitution Day",
+   "local_name": "Dag van de Constitutie"
   },
   {
    "date": "2027-11-11",
-   "name": "Sint-Maartensdag"
+   "name": "Sint Maarten Day",
+   "local_name": "Sint-Maartensdag"
   },
   {
    "date": "2027-12-25",
-   "name": "Eerste kerstdag"
+   "name": "Christmas Day",
+   "local_name": "Eerste kerstdag"
   },
   {
    "date": "2027-12-26",
-   "name": "Tweede kerstdag"
+   "name": "Second Day of Christmas",
+   "local_name": "Tweede kerstdag"
   }
  ]
 }

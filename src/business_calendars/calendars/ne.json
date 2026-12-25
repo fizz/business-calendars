@@ -14,7 +14,8 @@
  "holidays": [
   {
    "date": "2025-01-01",
-   "name": "Jour de l'An"
+   "name": "New Year's Day",
+   "local_name": "Jour de l'An"
   },
   {
    "date": "2025-03-27",
@@ -22,183 +23,228 @@
   },
   {
    "date": "2025-03-30",
-   "name": "Korité"
+   "name": "Eid al-Fitr",
+   "local_name": "Korité"
   },
   {
    "date": "2025-03-31",
-   "name": "Korité (observé)"
+   "name": "Eid al-Fitr (observed)",
+   "local_name": "Korité (observé)"
   },
   {
    "date": "2025-04-21",
-   "name": "Lundi de Pâques"
+   "name": "Easter Monday",
+   "local_name": "Lundi de Pâques"
   },
   {
    "date": "2025-04-24",
-   "name": "Fête nationale de la Concorde"
+   "name": "National Concord Day",
+   "local_name": "Fête nationale de la Concorde"
   },
   {
    "date": "2025-05-01",
-   "name": "Journée internationale du travail"
+   "name": "International Labor Day",
+   "local_name": "Journée internationale du travail"
   },
   {
    "date": "2025-06-07",
-   "name": "Tabaski"
+   "name": "Eid al-Adha",
+   "local_name": "Tabaski"
   },
   {
    "date": "2025-06-08",
-   "name": "Lendemain de la Tabaski"
+   "name": "Day after Eid al-Adha",
+   "local_name": "Lendemain de la Tabaski"
   },
   {
    "date": "2025-06-09",
-   "name": "Lendemain de la Tabaski (observé)"
+   "name": "Day after Eid al-Adha (observed)",
+   "local_name": "Lendemain de la Tabaski (observé)"
   },
   {
    "date": "2025-06-27",
-   "name": "Jour de l'An musulman"
+   "name": "Islamic New Year",
+   "local_name": "Jour de l'An musulman"
   },
   {
    "date": "2025-07-26",
-   "name": "Anniversaire du coup d'État du CNSP"
+   "name": "Anniversary of the CNSP Coup",
+   "local_name": "Anniversaire du coup d'État du CNSP"
   },
   {
    "date": "2025-08-03",
-   "name": "L'anniversaire de la proclamation de l'indépendance"
+   "name": "Anniversary of the Proclamation of Independence",
+   "local_name": "L'anniversaire de la proclamation de l'indépendance"
   },
   {
    "date": "2025-08-04",
-   "name": "L'anniversaire de la proclamation de l'indépendance (observé)"
+   "name": "Anniversary of the Proclamation of Independence (observed)",
+   "local_name": "L'anniversaire de la proclamation de l'indépendance (observé)"
   },
   {
    "date": "2025-09-05",
-   "name": "Mouloud"
+   "name": "Prophet's Birthday",
+   "local_name": "Mouloud"
   },
   {
    "date": "2025-12-18",
-   "name": "Fête nationale"
+   "name": "National Day",
+   "local_name": "Fête nationale"
   },
   {
    "date": "2025-12-25",
-   "name": "Noël"
+   "name": "Christmas Day",
+   "local_name": "Noël"
   },
   {
    "date": "2026-01-01",
-   "name": "Jour de l'An"
+   "name": "New Year's Day",
+   "local_name": "Jour de l'An"
   },
   {
    "date": "2026-03-16",
-   "name": "Laylat al-Qadr (estimé)"
+   "name": "Laylat al-Qadr (estimated)",
+   "local_name": "Laylat al-Qadr (estimé)"
   },
   {
    "date": "2026-03-20",
-   "name": "Korité (estimé)"
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "Korité (estimé)"
   },
   {
    "date": "2026-04-06",
-   "name": "Lundi de Pâques"
+   "name": "Easter Monday",
+   "local_name": "Lundi de Pâques"
   },
   {
    "date": "2026-04-24",
-   "name": "Fête nationale de la Concorde"
+   "name": "National Concord Day",
+   "local_name": "Fête nationale de la Concorde"
   },
   {
    "date": "2026-05-01",
-   "name": "Journée internationale du travail"
+   "name": "International Labor Day",
+   "local_name": "Journée internationale du travail"
   },
   {
    "date": "2026-05-27",
-   "name": "Tabaski (estimé)"
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "Tabaski (estimé)"
   },
   {
    "date": "2026-05-28",
-   "name": "Lendemain de la Tabaski (estimé)"
+   "name": "Day after Eid al-Adha (estimated)",
+   "local_name": "Lendemain de la Tabaski (estimé)"
   },
   {
    "date": "2026-06-16",
-   "name": "Jour de l'An musulman (estimé)"
+   "name": "Islamic New Year (estimated)",
+   "local_name": "Jour de l'An musulman (estimé)"
   },
   {
    "date": "2026-07-26",
-   "name": "Anniversaire du coup d'État du CNSP"
+   "name": "Anniversary of the CNSP Coup",
+   "local_name": "Anniversaire du coup d'État du CNSP"
   },
   {
    "date": "2026-07-27",
-   "name": "Anniversaire du coup d'État du CNSP (observé)"
+   "name": "Anniversary of the CNSP Coup (observed)",
+   "local_name": "Anniversaire du coup d'État du CNSP (observé)"
   },
   {
    "date": "2026-08-03",
-   "name": "L'anniversaire de la proclamation de l'indépendance"
+   "name": "Anniversary of the Proclamation of Independence",
+   "local_name": "L'anniversaire de la proclamation de l'indépendance"
   },
   {
    "date": "2026-08-25",
-   "name": "Mouloud (estimé)"
+   "name": "Prophet's Birthday (estimated)",
+   "local_name": "Mouloud (estimé)"
   },
   {
    "date": "2026-12-18",
-   "name": "Fête nationale"
+   "name": "National Day",
+   "local_name": "Fête nationale"
   },
   {
    "date": "2026-12-25",
-   "name": "Noël"
+   "name": "Christmas Day",
+   "local_name": "Noël"
   },
   {
    "date": "2027-01-01",
-   "name": "Jour de l'An"
+   "name": "New Year's Day",
+   "local_name": "Jour de l'An"
   },
   {
    "date": "2027-03-06",
-   "name": "Laylat al-Qadr (estimé)"
+   "name": "Laylat al-Qadr (estimated)",
+   "local_name": "Laylat al-Qadr (estimé)"
   },
   {
    "date": "2027-03-09",
-   "name": "Korité (estimé)"
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "Korité (estimé)"
   },
   {
    "date": "2027-03-29",
-   "name": "Lundi de Pâques"
+   "name": "Easter Monday",
+   "local_name": "Lundi de Pâques"
   },
   {
    "date": "2027-04-24",
-   "name": "Fête nationale de la Concorde"
+   "name": "National Concord Day",
+   "local_name": "Fête nationale de la Concorde"
   },
   {
    "date": "2027-05-01",
-   "name": "Journée internationale du travail"
+   "name": "International Labor Day",
+   "local_name": "Journée internationale du travail"
   },
   {
    "date": "2027-05-16",
-   "name": "Tabaski (estimé)"
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "Tabaski (estimé)"
   },
   {
    "date": "2027-05-17",
-   "name": "Lendemain de la Tabaski (estimé)"
+   "name": "Day after Eid al-Adha (estimated)",
+   "local_name": "Lendemain de la Tabaski (estimé)"
   },
   {
    "date": "2027-06-06",
-   "name": "Jour de l'An musulman (estimé)"
+   "name": "Islamic New Year (estimated)",
+   "local_name": "Jour de l'An musulman (estimé)"
   },
   {
    "date": "2027-06-07",
-   "name": "Jour de l'An musulman (observé, estimé)"
+   "name": "Islamic New Year (observed, estimated)",
+   "local_name": "Jour de l'An musulman (observé, estimé)"
   },
   {
    "date": "2027-07-26",
-   "name": "Anniversaire du coup d'État du CNSP"
+   "name": "Anniversary of the CNSP Coup",
+   "local_name": "Anniversaire du coup d'État du CNSP"
   },
   {
    "date": "2027-08-03",
-   "name": "L'anniversaire de la proclamation de l'indépendance"
+   "name": "Anniversary of the Proclamation of Independence",
+   "local_name": "L'anniversaire de la proclamation de l'indépendance"
   },
   {
    "date": "2027-08-14",
-   "name": "Mouloud (estimé)"
+   "name": "Prophet's Birthday (estimated)",
+   "local_name": "Mouloud (estimé)"
   },
   {
    "date": "2027-12-18",
-   "name": "Fête nationale"
+   "name": "National Day",
+   "local_name": "Fête nationale"
   },
   {
    "date": "2027-12-25",
-   "name": "Noël"
+   "name": "Christmas Day",
+   "local_name": "Noël"
   }
  ]
 }
