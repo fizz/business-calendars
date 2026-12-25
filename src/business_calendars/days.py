@@ -86,7 +86,7 @@ def _unknown(places):
         found = [f"{code} ({_country_names()[code]})" for code in _suggestions(place)]
         guess = f": did you mean {' or '.join(filter(None, [', '.join(found[:-1]), found[-1]]))}?" if found else ""
         lines.append(f"no country or calendar file named {place!r}{guess}")
-    return "\n".join([*lines, "run business-calendars --list for every country and its code"])
+    return "\n".join([*lines, "run business-calendars list for every country and its code"])
 
 
 def _weekend(names):
@@ -152,41 +152,41 @@ def load(*specs):
     return [_load_one(*one) for one in found]
 
 
-def answers(day, calendars, who=None):
+def answers(day, calendars, must_work=None):
     """Like is_business_day, with a list: one reason for each country that decides the answer."""
     if not calendars:
         raise ValueError("name at least one country or calendar file")
-    if who not in ("any", "all") and (who or len(calendars) > 1):
+    if must_work not in ("any", "all") and (must_work or len(calendars) > 1):
         raise ValueError("with several calendars, say any or all: does one of them at work make it a business day, or must all of them work?")
     found = [(one.label, one.day_off(day)) for one in calendars]
     off = [f"{label}: {reason}" for label, reason in found if reason]
     works = [f"{label}: business day" for label, reason in found if not reason]
-    if not off or (works and who == "any"):
+    if not off or (works and must_work == "any"):
         return True, works
     return False, off
 
 
-def is_business_day(day, calendars, who=None):
+def is_business_day(day, calendars, must_work=None):
     """Return (is_business_day, reason).
 
-    With several calendars, who is "all" when everyone must work for the day to
+    With several calendars, must_work is "all" when everyone must work for the day to
     count, or "any" when one of them is enough. There is no default: "all" shuts
     things down while somebody works, and "any" books a meeting on a holiday.
     """
-    works, reasons = answers(day, calendars, who)
+    works, reasons = answers(day, calendars, must_work)
     return works, "; ".join(reasons)
 
 
-def next_business_day(day, calendars, who=None):
+def next_business_day(day, calendars, must_work=None):
     """The first business day after day."""
     for _ in range(366):
         day += dt.timedelta(days=1)
-        if is_business_day(day, calendars, who)[0]:
+        if is_business_day(day, calendars, must_work)[0]:
             return day
     raise ValueError("no business day in the next 366 days")
 
 
-def business_days_in_month(year, month, calendars, who=None):
+def business_days_in_month(year, month, calendars, must_work=None):
     """How many days of the month are business days."""
     last = _cal.monthrange(year, month)[1]
-    return sum(is_business_day(dt.date(year, month, d), calendars, who)[0] for d in range(1, last + 1))
+    return sum(is_business_day(dt.date(year, month, d), calendars, must_work)[0] for d in range(1, last + 1))

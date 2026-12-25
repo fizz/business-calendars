@@ -8,6 +8,7 @@ import tempfile
 import unicodedata
 import unittest
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 from business_calendars import (
     business_days_in_month,
@@ -108,6 +109,12 @@ class SeveralCountriesTest(unittest.TestCase):
             with self.subTest(who), self.assertRaisesRegex(ValueError, "any or all"):
                 is_business_day(D(2026, 11, 2), load("us", "eg"), who)
 
+    def test_any_or_all_has_a_name_in_python(self):
+        both = load("us", "in")
+        self.assertEqual(is_business_day(D(2026, 11, 26), both, must_work="any"), (True, "in (India): business day"))
+        self.assertEqual(next_business_day(D(2026, 11, 25), both, must_work="all"), D(2026, 11, 27))
+        self.assertEqual(business_days_in_month(2026, 11, both, must_work="all"), 18)
+
     def test_nobody_is_not_everybody(self):
         with self.assertRaisesRegex(ValueError, "at least one"):
             is_business_day(D(2026, 11, 2), [])
@@ -157,7 +164,7 @@ class CountryNameTest(unittest.TestCase):
         self.assertIn("'tun': did you mean tn (Tunisia)?", said)
         self.assertIn("'ku': did you mean kw (Kuwait)?", said)
         self.assertNotIn("'jo'", said)
-        self.assertEqual(said.count("--list"), 1)
+        self.assertEqual(said.count("business-calendars list"), 1)
 
     def test_it_lists_every_country_you_could_mean(self):
         self.assertIn("'tu': did you mean tn (Tunisia), tr (Turkey), tm (Turkmenistan), tc (Turks and Caicos Islands) or tv (Tuvalu)?",
@@ -177,7 +184,7 @@ class CountryNameTest(unittest.TestCase):
                 said = self.complaint(name)
                 self.assertIn(f"{name!r}", said)
                 self.assertNotIn("did you mean", said)
-                self.assertIn("--list", said)
+                self.assertIn("business-calendars list", said)
 
 
 class HolidayTest(unittest.TestCase):
@@ -228,8 +235,8 @@ class OwnFileTest(unittest.TestCase):
 
     def test_an_unconfirmed_year_says_so(self):
         page = self.write("office.json", {"weekend": ["Sunday"], "years": [2026, 2027], "unconfirmed": [2027]})
-        self.assertEqual(run("--when", "2026-11-02", page), (0, "2026-11-02 office: business day"))
-        for words in (["--when", "2027-11-02"], ["--count", "2027-11"]):
+        self.assertEqual(run("2026-11-02", page), (0, "2026-11-02 office: business day"))
+        for words in (["2027-11-02"], ["count", "2027-11"]):
             code, printed = run(*words, page)
             self.assertEqual(code, 0)
             self.assertIn("office: 2027 is unconfirmed", printed)
@@ -298,42 +305,87 @@ class CountriesTest(unittest.TestCase):
 
 class CommandTest(unittest.TestCase):
     def test_exit_codes(self):
-        self.assertEqual(run("--when", "2026-11-02", "us")[0], 0)
-        self.assertEqual(run("--when", "2026-11-11", "us"), (1, "2026-11-11 us (United States): Veterans Day"))
-        self.assertEqual(run("--count", "2026-11", "US"), (0, "19"))
+        self.assertEqual(run("2026-11-02", "us")[0], 0)
+        self.assertEqual(run("2026-11-11", "us"), (1, "2026-11-11 us (United States): Veterans Day"))
+        self.assertEqual(run("count", "2026-11", "US"), (0, "19"))
 
     def test_bad_input_is_exit_2(self):
-        for words in (["--when", "2026-11-02", "atlantis"], ["--when", "2026-11-02", "us:someday"],
-                      ["--when", "2026-11-02", "us", "eg"], ["--when", "2040-01-02", "us"], ["--when", "soon", "us"], ["--count", "2026-13", "us"]):
+        for words in (["2026-11-02", "atlantis"], ["2026-11-02", "us:someday"], ["2026-11-02", "us", "eg"], ["2040-01-02", "us"],
+                      ["2026-02-30", "us"], ["count", "2026-13", "us"], ["count", "us"], ["count", "2026-11"], ["list", "us"],
+                      ["2026-11-02", "2026-11-03", "us"], ["today", "us", "--tz", "Mars/Olympus"], ["list", "--tz", "Mars/Olympus"]):
             with self.subTest(words):
                 self.assertEqual(run(*words)[0], 2)
 
+    def test_the_day_comes_first(self):
+        for words in (["us"], ["any", "us", "in"], ["us", "2026-11-02"], ["soon", "us"], ["20261102", "us"], ["2026-W45-1", "us"]):
+            with self.subTest(words):
+                code, said = run(*words)
+                self.assertEqual(code, 2)
+                self.assertIn("say the day first: today, tomorrow or a date such as 2026-12-25", said)
+
+    def test_a_time_says_that_times_do_not_work_yet(self):
+        for when in ("now", "2026-12-24T14:00", "2026-12-24T14:00-05:00", "2026-12-24 14:00", "14:00"):
+            with self.subTest(when):
+                code, said = run(when, "us")
+                self.assertEqual(code, 2)
+                self.assertIn("times are not supported yet", said)
+
+    def test_no_country_is_assumed(self):
+        for words in (["2026-11-02"], ["2026-11-02", "any"], ["count", "2026-11"]):
+            with self.subTest(words):
+                code, said = run(*words)
+                self.assertEqual(code, 2)
+                self.assertIn("name at least one country", said)
+
     def test_any_and_all(self):
-        self.assertEqual(run("--when", "2026-11-26", "--any", "us", "in"), (0, "2026-11-26 in (India): business day"))
-        self.assertEqual(run("--when", "2026-11-26", "--all", "us", "in"), (1, "2026-11-26 us (United States): Thanksgiving Day"))
-        self.assertEqual(run("--count", "2026-11", "--any", "us", "in"), (0, "21"))
+        self.assertEqual(run("2026-11-26", "any", "us", "in"), (0, "2026-11-26 in (India): business day"))
+        self.assertEqual(run("2026-11-26", "all", "us", "in"), (1, "2026-11-26 us (United States): Thanksgiving Day"))
+        self.assertEqual(run("count", "2026-11", "any", "us", "in"), (0, "21"))
+        self.assertEqual(run("2026-11-26", "any", "in")[0], 0)
+
+    def test_any_and_all_come_before_the_countries(self):
+        for words in (["2026-11-26", "us", "any", "in"], ["2026-11-26", "us", "in", "all"], ["2026-11-26", "any", "all", "us"]):
+            with self.subTest(words):
+                code, said = run(*words)
+                self.assertEqual(code, 2)
+                self.assertIn("goes before the countries", said)
+
+    def test_today_and_tomorrow_follow_the_time_zone(self):
+        for zone in ("Pacific/Kiritimati", "Pacific/Pago_Pago"):
+            today = dt.datetime.now(ZoneInfo(zone)).date()
+            for words in (["today", "us", "--tz", zone], ["today", "--tz", zone, "us"], ["--tz", zone, "today", "us"]):
+                with self.subTest(words):
+                    self.assertEqual(run(*words)[1].split()[0], today.isoformat())
+            self.assertEqual(run("tomorrow", "us", "--tz", zone)[1].split()[0], (today + dt.timedelta(days=1)).isoformat())
+
+    def test_the_old_options_are_gone(self):
+        for words in (["--when", "2026-11-02", "us"], ["2026-11-02", "--any", "us", "in"], ["2026-11-02", "--all", "us"],
+                      ["--count", "2026-11", "us"], ["--list"]):
+            with self.subTest(words), self.assertRaises(SystemExit) as stop:
+                run(*words)
+            self.assertEqual(stop.exception.code, 2)
 
     def test_each_country_has_its_own_line(self):
-        self.assertEqual(run("--when", "2026-11-07", "--all", "us", "eg", "hk"),
+        self.assertEqual(run("2026-11-07", "all", "us", "eg", "hk"),
                          (1, "2026-11-07 us (United States): weekend (Saturday)\n2026-11-07 eg (Egypt): weekend (Saturday)"))
-        self.assertEqual(run("--when", "2026-05-27", "--all", "ag", "mo"),
+        self.assertEqual(run("2026-05-27", "all", "ag", "mo"),
                          (0, "2026-05-27 ag (Antigua and Barbuda): business day\n2026-05-27 mo (Macau): business day"))
 
     def test_two_holidays_on_one_day_stay_on_one_line(self):
         with tempfile.TemporaryDirectory() as folder:
             page = Path(folder, "office.json")
             page.write_text(json.dumps({"weekend": ["Friday"], "holidays": [{"date": "2026-11-09", "name": "Moving day; Inventory"}]}))
-            self.assertEqual(run("--when", "2026-11-09", str(page)), (1, "2026-11-09 office: Moving day; Inventory"))
-
-    def test_no_country_is_assumed(self):
-        with self.assertRaises(SystemExit) as stop:
-            run("--when", "2026-11-02")
-        self.assertEqual(stop.exception.code, 2)
+            self.assertEqual(run("2026-11-09", str(page)), (1, "2026-11-09 office: Moving day; Inventory"))
 
     def test_list_shows_each_weekend(self):
-        code, printed = run("--list")
+        code, printed = run("list")
         self.assertEqual(code, 0)
         self.assertRegex(printed, r"(?m)^ps\s+Palestine\s+Friday, Saturday$")
+
+    def test_no_words_is_an_error_that_shows_how(self):
+        code, said = run()
+        self.assertEqual(code, 2)
+        self.assertIn("say the day first", said)
 
 
 if __name__ == "__main__":

@@ -6,20 +6,16 @@ branding:
   color: blue
 
 inputs:
-  calendars:
-    description: >-
-      Country codes or names, separated by spaces or new lines, such as "us in" or
-      "saudi-arabia". "ps:sun" replaces a country's weekend. A path to your own calendar
-      file works too.
+  when:
+    description: today, tomorrow or YYYY-MM-DD
     required: true
   who:
     description: >-
-      Needed with more than one calendar. "any": a business day when at least one of them
-      works. "all": a business day only when all of them work.
-    default: ''
-  when:
-    description: tomorrow (default), today, or YYYY-MM-DD
-    default: tomorrow
+      Country codes or names, separated by spaces or new lines, such as "us" or
+      "saudi-arabia". "ps:sun" replaces a country's weekend. A path to your own calendar
+      file works too. With more than one, start with "any" or "all", such as "any us in":
+      a business day when at least one of them works, or only when all of them work.
+    required: true
   tz:
     description: Time zone that decides today and tomorrow, for example America/Chicago
     default: UTC
@@ -49,21 +45,20 @@ runs:
     - id: check
       shell: bash
       env:
-        CALENDARS: ${{ inputs.calendars }}
-        WHO: ${{ inputs.who }}
         WHEN: ${{ inputs.when }}
+        WHO: ${{ inputs.who }}
         TZ_NAME: ${{ inputs.tz }}
         ACTION_DIR: ${{ github.action_path }}
         PYTHON: ${{ steps.python.outputs.python-path }}
       run: |
-        case "$WHO" in
-          ''|any|all) ;;
-          *) echo "who must be any or all, not $WHO" >&2; exit 2 ;;
+        case "$WHEN" in
+          today|tomorrow|[0-9]*) ;;
+          *) echo "when must be today, tomorrow or YYYY-MM-DD, not '$WHEN'" >&2; exit 2 ;;
         esac
         set +e
         # shellcheck disable=SC2086
         OUT=$(PYTHONPATH="$ACTION_DIR/src" "$PYTHON" -m business_calendars.cli \
-          --tz "$TZ_NAME" --when "$WHEN" ${WHO:+"--$WHO"} $CALENDARS)
+          --tz "$TZ_NAME" "$WHEN" $WHO)
         RC=$?
         set -e
         echo "$OUT"
