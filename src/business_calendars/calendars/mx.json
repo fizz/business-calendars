@@ -6,48 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Año Nuevo"
-  },
-  {
-   "date": "2025-02-03",
-   "name": "Constitution Day",
-   "local_name": "Día de la Constitución"
-  },
-  {
-   "date": "2025-03-17",
-   "name": "Benito Juárez's birthday",
-   "local_name": "Natalicio de Benito Juárez"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "Labor Day",
-   "local_name": "Día del Trabajo"
-  },
-  {
-   "date": "2025-09-16",
-   "name": "Independence Day",
-   "local_name": "Día de la Independencia"
-  },
-  {
-   "date": "2025-11-17",
-   "name": "Revolution Day",
-   "local_name": "Día de la Revolución"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Christmas Day",
-   "local_name": "Navidad"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -115,6 +80,41 @@
   },
   {
    "date": "2027-12-25",
+   "name": "Christmas Day",
+   "local_name": "Navidad"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Año Nuevo"
+  },
+  {
+   "date": "2028-02-07",
+   "name": "Constitution Day",
+   "local_name": "Día de la Constitución"
+  },
+  {
+   "date": "2028-03-20",
+   "name": "Benito Juárez's birthday",
+   "local_name": "Natalicio de Benito Juárez"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "Labor Day",
+   "local_name": "Día del Trabajo"
+  },
+  {
+   "date": "2028-09-16",
+   "name": "Independence Day",
+   "local_name": "Día de la Independencia"
+  },
+  {
+   "date": "2028-11-20",
+   "name": "Revolution Day",
+   "local_name": "Día de la Revolución"
+  },
+  {
+   "date": "2028-12-25",
    "name": "Christmas Day",
    "local_name": "Navidad"
   }

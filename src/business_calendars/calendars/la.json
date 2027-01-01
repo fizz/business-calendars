@@ -6,53 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "ວັນປີໃໝ່ສາກົນ"
-  },
-  {
-   "date": "2025-03-08",
-   "name": "International Women's Rights Day",
-   "local_name": "ວັນແມ່ຍິງສາກົນ"
-  },
-  {
-   "date": "2025-03-10",
-   "name": "International Women's Rights Day (in lieu)",
-   "local_name": "ພັກຊົດເຊີຍວັນແມ່ຍິງສາກົນ"
-  },
-  {
-   "date": "2025-04-14",
-   "name": "Lao New Year's Day",
-   "local_name": "ບຸນປີໃໝ່ລາວ"
-  },
-  {
-   "date": "2025-04-15",
-   "name": "Lao New Year's Day",
-   "local_name": "ບຸນປີໃໝ່ລາວ"
-  },
-  {
-   "date": "2025-04-16",
-   "name": "Lao New Year's Day",
-   "local_name": "ບຸນປີໃໝ່ລາວ"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "International Labor Day",
-   "local_name": "ວັນກຳມະກອນສາກົນ"
-  },
-  {
-   "date": "2025-12-02",
-   "name": "Lao National Day",
-   "local_name": "ວັນຊາດ"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -132,6 +92,61 @@
    "date": "2027-12-02",
    "name": "Lao National Day",
    "local_name": "ວັນຊາດ"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "ວັນປີໃໝ່ສາກົນ"
+  },
+  {
+   "date": "2028-01-03",
+   "name": "New Year's Day (in lieu)",
+   "local_name": "ພັກຊົດເຊີຍວັນປີໃໝ່ສາກົນ"
+  },
+  {
+   "date": "2028-03-08",
+   "name": "International Women's Rights Day",
+   "local_name": "ວັນແມ່ຍິງສາກົນ"
+  },
+  {
+   "date": "2028-04-14",
+   "name": "Lao New Year's Day",
+   "local_name": "ບຸນປີໃໝ່ລາວ"
+  },
+  {
+   "date": "2028-04-15",
+   "name": "Lao New Year's Day",
+   "local_name": "ບຸນປີໃໝ່ລາວ"
+  },
+  {
+   "date": "2028-04-16",
+   "name": "Lao New Year's Day",
+   "local_name": "ບຸນປີໃໝ່ລາວ"
+  },
+  {
+   "date": "2028-04-17",
+   "name": "Lao New Year's Day (in lieu)",
+   "local_name": "ພັກຊົດເຊີຍບຸນປີໃໝ່ລາວ"
+  },
+  {
+   "date": "2028-04-18",
+   "name": "Lao New Year's Day (in lieu)",
+   "local_name": "ພັກຊົດເຊີຍບຸນປີໃໝ່ລາວ"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "International Labor Day",
+   "local_name": "ວັນກຳມະກອນສາກົນ"
+  },
+  {
+   "date": "2028-12-02",
+   "name": "Lao National Day",
+   "local_name": "ວັນຊາດ"
+  },
+  {
+   "date": "2028-12-04",
+   "name": "Lao National Day (in lieu)",
+   "local_name": "ພັກຊົດເຊີຍວັນຊາດ"
   }
  ]
 }

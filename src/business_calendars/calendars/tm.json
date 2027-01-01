@@ -6,83 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Täze ýyl"
-  },
-  {
-   "date": "2025-03-08",
-   "name": "International Women's Day",
-   "local_name": "Halkara zenanlar güni"
-  },
-  {
-   "date": "2025-03-21",
-   "name": "Spring Festival",
-   "local_name": "Milli bahar baýramy"
-  },
-  {
-   "date": "2025-03-22",
-   "name": "Spring Festival",
-   "local_name": "Milli bahar baýramy"
-  },
-  {
-   "date": "2025-03-30",
-   "name": "Eid al-Fitr",
-   "local_name": "Oraza baýramy"
-  },
-  {
-   "date": "2025-03-31",
-   "name": "Eid al-Fitr (observed)",
-   "local_name": "Oraza baýramy (dynç güni)"
-  },
-  {
-   "date": "2025-05-18",
-   "name": "Constitution and State Flag Day",
-   "local_name": "Türkmenistanyň Konstitusiýasynyň we Döwlet baýdagynyň güni"
-  },
-  {
-   "date": "2025-05-19",
-   "name": "Constitution and State Flag Day (observed)",
-   "local_name": "Türkmenistanyň Konstitusiýasynyň we Döwlet baýdagynyň güni (dynç güni)"
-  },
-  {
-   "date": "2025-06-06",
-   "name": "Eid al-Adha",
-   "local_name": "Gurban baýramy"
-  },
-  {
-   "date": "2025-09-27",
-   "name": "Independence Day",
-   "local_name": "Türkmenistanyň Garaşsyzlyk güni"
-  },
-  {
-   "date": "2025-10-06",
-   "name": "Memorial Day",
-   "local_name": "Hatyra güni"
-  },
-  {
-   "date": "2025-12-11",
-   "name": "Non-working day",
-   "local_name": "Iş güni däl"
-  },
-  {
-   "date": "2025-12-12",
-   "name": "International Neutrality Day",
-   "local_name": "Halkara Bitaraplyk güni"
-  },
-  {
-   "date": "2025-12-13",
-   "name": "Non-working day",
-   "local_name": "Iş güni däl"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -217,6 +147,56 @@
    "date": "2027-12-13",
    "name": "International Neutrality Day (observed)",
    "local_name": "Halkara Bitaraplyk güni (dynç güni)"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Täze ýyl"
+  },
+  {
+   "date": "2028-02-26",
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "Oraza baýramy (çak edilýär)"
+  },
+  {
+   "date": "2028-03-08",
+   "name": "International Women's Day",
+   "local_name": "Halkara zenanlar güni"
+  },
+  {
+   "date": "2028-03-21",
+   "name": "Spring Festival",
+   "local_name": "Milli bahar baýramy"
+  },
+  {
+   "date": "2028-03-22",
+   "name": "Spring Festival",
+   "local_name": "Milli bahar baýramy"
+  },
+  {
+   "date": "2028-05-05",
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "Gurban baýramy (çak edilýär)"
+  },
+  {
+   "date": "2028-05-18",
+   "name": "Constitution and State Flag Day",
+   "local_name": "Türkmenistanyň Konstitusiýasynyň we Döwlet baýdagynyň güni"
+  },
+  {
+   "date": "2028-09-27",
+   "name": "Independence Day",
+   "local_name": "Türkmenistanyň Garaşsyzlyk güni"
+  },
+  {
+   "date": "2028-10-06",
+   "name": "Memorial Day",
+   "local_name": "Hatyra güni"
+  },
+  {
+   "date": "2028-12-12",
+   "name": "International Neutrality Day",
+   "local_name": "Halkara Bitaraplyk güni"
   }
  ]
 }

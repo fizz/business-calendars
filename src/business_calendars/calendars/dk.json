@@ -6,63 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Nytårsdag"
-  },
-  {
-   "date": "2025-04-17",
-   "name": "Maundy Thursday",
-   "local_name": "Skærtorsdag"
-  },
-  {
-   "date": "2025-04-18",
-   "name": "Good Friday",
-   "local_name": "Langfredag"
-  },
-  {
-   "date": "2025-04-20",
-   "name": "Easter Sunday",
-   "local_name": "Påskedag"
-  },
-  {
-   "date": "2025-04-21",
-   "name": "Easter Monday",
-   "local_name": "Anden påskedag"
-  },
-  {
-   "date": "2025-05-29",
-   "name": "Ascension Day",
-   "local_name": "Kristi himmelfartsdag"
-  },
-  {
-   "date": "2025-06-08",
-   "name": "Pentecost",
-   "local_name": "Pinsedag"
-  },
-  {
-   "date": "2025-06-09",
-   "name": "Pentecost Monday",
-   "local_name": "Anden pinsedag"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Christmas Day",
-   "local_name": "Juledag"
-  },
-  {
-   "date": "2025-12-26",
-   "name": "Second Day of Christmas",
-   "local_name": "Anden juledag"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -160,6 +110,56 @@
   },
   {
    "date": "2027-12-26",
+   "name": "Second Day of Christmas",
+   "local_name": "Anden juledag"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Nytårsdag"
+  },
+  {
+   "date": "2028-04-13",
+   "name": "Maundy Thursday",
+   "local_name": "Skærtorsdag"
+  },
+  {
+   "date": "2028-04-14",
+   "name": "Good Friday",
+   "local_name": "Langfredag"
+  },
+  {
+   "date": "2028-04-16",
+   "name": "Easter Sunday",
+   "local_name": "Påskedag"
+  },
+  {
+   "date": "2028-04-17",
+   "name": "Easter Monday",
+   "local_name": "Anden påskedag"
+  },
+  {
+   "date": "2028-05-25",
+   "name": "Ascension Day",
+   "local_name": "Kristi himmelfartsdag"
+  },
+  {
+   "date": "2028-06-04",
+   "name": "Pentecost",
+   "local_name": "Pinsedag"
+  },
+  {
+   "date": "2028-06-05",
+   "name": "Pentecost Monday",
+   "local_name": "Anden pinsedag"
+  },
+  {
+   "date": "2028-12-25",
+   "name": "Christmas Day",
+   "local_name": "Juledag"
+  },
+  {
+   "date": "2028-12-26",
    "name": "Second Day of Christmas",
    "local_name": "Anden juledag"
   }

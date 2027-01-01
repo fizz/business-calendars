@@ -6,72 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Año Nuevo"
-  },
-  {
-   "date": "2025-01-06",
-   "name": "Epiphany",
-   "local_name": "Día de los Santos Reyes"
-  },
-  {
-   "date": "2025-01-21",
-   "name": "Lady of Altagracia",
-   "local_name": "Día de la Altagracia"
-  },
-  {
-   "date": "2025-01-26",
-   "name": "Juan Pablo Duarte Day",
-   "local_name": "Día de Duarte"
-  },
-  {
-   "date": "2025-02-27",
-   "name": "National Independence Day",
-   "local_name": "Día de la Independencia Nacional"
-  },
-  {
-   "date": "2025-04-18",
-   "name": "Good Friday",
-   "local_name": "Viernes Santo"
-  },
-  {
-   "date": "2025-05-05",
-   "name": "Labor Day",
-   "local_name": "Día del Trabajo"
-  },
-  {
-   "date": "2025-06-19",
-   "name": "Corpus Christi"
-  },
-  {
-   "date": "2025-08-16",
-   "name": "Restoration Day",
-   "local_name": "Día de la Restauración"
-  },
-  {
-   "date": "2025-09-24",
-   "name": "Our Lady of Mercedes Day",
-   "local_name": "Día de las Mercedes"
-  },
-  {
-   "date": "2025-11-10",
-   "name": "Constitution Day",
-   "local_name": "Día de la Constitución"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Christmas Day",
-   "local_name": "Día de Navidad"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -187,6 +128,65 @@
   },
   {
    "date": "2027-12-25",
+   "name": "Christmas Day",
+   "local_name": "Día de Navidad"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Año Nuevo"
+  },
+  {
+   "date": "2028-01-10",
+   "name": "Epiphany",
+   "local_name": "Día de los Santos Reyes"
+  },
+  {
+   "date": "2028-01-21",
+   "name": "Lady of Altagracia",
+   "local_name": "Día de la Altagracia"
+  },
+  {
+   "date": "2028-01-24",
+   "name": "Juan Pablo Duarte Day",
+   "local_name": "Día de Duarte"
+  },
+  {
+   "date": "2028-02-27",
+   "name": "National Independence Day",
+   "local_name": "Día de la Independencia Nacional"
+  },
+  {
+   "date": "2028-04-14",
+   "name": "Good Friday",
+   "local_name": "Viernes Santo"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "Labor Day",
+   "local_name": "Día del Trabajo"
+  },
+  {
+   "date": "2028-06-15",
+   "name": "Corpus Christi"
+  },
+  {
+   "date": "2028-08-16",
+   "name": "Restoration Day",
+   "local_name": "Día de la Restauración"
+  },
+  {
+   "date": "2028-09-24",
+   "name": "Our Lady of Mercedes Day",
+   "local_name": "Día de las Mercedes"
+  },
+  {
+   "date": "2028-11-06",
+   "name": "Constitution Day",
+   "local_name": "Día de la Constitución"
+  },
+  {
+   "date": "2028-12-25",
    "name": "Christmas Day",
    "local_name": "Día de Navidad"
   }

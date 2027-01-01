@@ -6,72 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Año Nuevo"
-  },
-  {
-   "date": "2025-01-22",
-   "name": "Plurinational State Foundation Day",
-   "local_name": "Día de la Creación del Estado Plurinacional de Bolivia"
-  },
-  {
-   "date": "2025-03-03",
-   "name": "Carnival",
-   "local_name": "Carnaval"
-  },
-  {
-   "date": "2025-03-04",
-   "name": "Carnival",
-   "local_name": "Carnaval"
-  },
-  {
-   "date": "2025-04-18",
-   "name": "Good Friday",
-   "local_name": "Viernes Santo"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "Labor Day",
-   "local_name": "Día del Trabajo"
-  },
-  {
-   "date": "2025-06-19",
-   "name": "Corpus Christi"
-  },
-  {
-   "date": "2025-06-21",
-   "name": "Aymara New Year",
-   "local_name": "Año Nuevo Aymara Amazónico"
-  },
-  {
-   "date": "2025-08-06",
-   "name": "Independence Day",
-   "local_name": "Día de la Independencia de Bolivia"
-  },
-  {
-   "date": "2025-10-17",
-   "name": "National Dignity Day",
-   "local_name": "Día de la Dignidad Nacional"
-  },
-  {
-   "date": "2025-11-02",
-   "name": "All Souls' Day",
-   "local_name": "Día de Todos los Difuntos"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Christmas Day",
-   "local_name": "Navidad"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -192,6 +133,70 @@
   },
   {
    "date": "2027-12-25",
+   "name": "Christmas Day",
+   "local_name": "Navidad"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Año Nuevo"
+  },
+  {
+   "date": "2028-01-22",
+   "name": "Plurinational State Foundation Day",
+   "local_name": "Día de la Creación del Estado Plurinacional de Bolivia"
+  },
+  {
+   "date": "2028-02-28",
+   "name": "Carnival",
+   "local_name": "Carnaval"
+  },
+  {
+   "date": "2028-02-29",
+   "name": "Carnival",
+   "local_name": "Carnaval"
+  },
+  {
+   "date": "2028-04-14",
+   "name": "Good Friday",
+   "local_name": "Viernes Santo"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "Labor Day",
+   "local_name": "Día del Trabajo"
+  },
+  {
+   "date": "2028-06-15",
+   "name": "Corpus Christi"
+  },
+  {
+   "date": "2028-06-21",
+   "name": "Aymara New Year",
+   "local_name": "Año Nuevo Aymara Amazónico"
+  },
+  {
+   "date": "2028-08-06",
+   "name": "Independence Day",
+   "local_name": "Día de la Independencia de Bolivia"
+  },
+  {
+   "date": "2028-08-07",
+   "name": "Independence Day (observed)",
+   "local_name": "Día de la Independencia de Bolivia (observado)"
+  },
+  {
+   "date": "2028-10-17",
+   "name": "National Dignity Day",
+   "local_name": "Día de la Dignidad Nacional"
+  },
+  {
+   "date": "2028-11-02",
+   "name": "All Souls' Day",
+   "local_name": "Día de Todos los Difuntos"
+  },
+  {
+   "date": "2028-12-25",
    "name": "Christmas Day",
    "local_name": "Navidad"
   }

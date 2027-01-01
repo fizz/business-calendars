@@ -6,78 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "Day of the Establishment of the Slovak Republic",
-   "local_name": "Deň vzniku Slovenskej republiky"
-  },
-  {
-   "date": "2025-01-06",
-   "name": "Epiphany (Three Kings' Day and Orthodox Christmas)",
-   "local_name": "Zjavenie Pána (Traja králi a vianočný sviatok pravoslávnych kresťanov)"
-  },
-  {
-   "date": "2025-04-18",
-   "name": "Good Friday",
-   "local_name": "Veľký piatok"
-  },
-  {
-   "date": "2025-04-21",
-   "name": "Easter Monday",
-   "local_name": "Veľkonočný pondelok"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "Labor Day",
-   "local_name": "Sviatok práce"
-  },
-  {
-   "date": "2025-05-08",
-   "name": "Day of Victory over Fascism",
-   "local_name": "Deň víťazstva nad fašizmom"
-  },
-  {
-   "date": "2025-07-05",
-   "name": "Saints Cyril and Methodius Day",
-   "local_name": "Sviatok svätého Cyrila a svätého Metoda"
-  },
-  {
-   "date": "2025-08-29",
-   "name": "Slovak National Uprising Anniversary",
-   "local_name": "Výročie Slovenského národného povstania"
-  },
-  {
-   "date": "2025-09-15",
-   "name": "Day of Our Lady of the Seven Sorrows",
-   "local_name": "Sedembolestná Panna Mária"
-  },
-  {
-   "date": "2025-11-01",
-   "name": "All Saints' Day",
-   "local_name": "Sviatok Všetkých svätých"
-  },
-  {
-   "date": "2025-12-24",
-   "name": "Christmas Eve",
-   "local_name": "Štedrý deň"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Christmas Day",
-   "local_name": "Prvý sviatok vianočný"
-  },
-  {
-   "date": "2025-12-26",
-   "name": "Second Day of Christmas",
-   "local_name": "Druhý sviatok vianočný"
-  },
   {
    "date": "2026-01-01",
    "name": "Day of the Establishment of the Slovak Republic",
@@ -195,6 +130,71 @@
   },
   {
    "date": "2027-12-26",
+   "name": "Second Day of Christmas",
+   "local_name": "Druhý sviatok vianočný"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "Day of the Establishment of the Slovak Republic",
+   "local_name": "Deň vzniku Slovenskej republiky"
+  },
+  {
+   "date": "2028-01-06",
+   "name": "Epiphany (Three Kings' Day and Orthodox Christmas)",
+   "local_name": "Zjavenie Pána (Traja králi a vianočný sviatok pravoslávnych kresťanov)"
+  },
+  {
+   "date": "2028-04-14",
+   "name": "Good Friday",
+   "local_name": "Veľký piatok"
+  },
+  {
+   "date": "2028-04-17",
+   "name": "Easter Monday",
+   "local_name": "Veľkonočný pondelok"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "Labor Day",
+   "local_name": "Sviatok práce"
+  },
+  {
+   "date": "2028-05-08",
+   "name": "Day of Victory over Fascism",
+   "local_name": "Deň víťazstva nad fašizmom"
+  },
+  {
+   "date": "2028-07-05",
+   "name": "Saints Cyril and Methodius Day",
+   "local_name": "Sviatok svätého Cyrila a svätého Metoda"
+  },
+  {
+   "date": "2028-08-29",
+   "name": "Slovak National Uprising Anniversary",
+   "local_name": "Výročie Slovenského národného povstania"
+  },
+  {
+   "date": "2028-09-15",
+   "name": "Day of Our Lady of the Seven Sorrows",
+   "local_name": "Sedembolestná Panna Mária"
+  },
+  {
+   "date": "2028-11-01",
+   "name": "All Saints' Day",
+   "local_name": "Sviatok Všetkých svätých"
+  },
+  {
+   "date": "2028-12-24",
+   "name": "Christmas Eve",
+   "local_name": "Štedrý deň"
+  },
+  {
+   "date": "2028-12-25",
+   "name": "Christmas Day",
+   "local_name": "Prvý sviatok vianočný"
+  },
+  {
+   "date": "2028-12-26",
    "name": "Second Day of Christmas",
    "local_name": "Druhý sviatok vianočný"
   }

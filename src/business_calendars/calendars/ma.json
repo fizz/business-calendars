@@ -6,78 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-11",
-   "name": "Proclamation of Independence Day",
-   "local_name": "ذكرى تقديم وثيقة الاستقلال"
-  },
-  {
-   "date": "2025-01-14",
-   "name": "Amazigh New Year",
-   "local_name": "رأس السنة الأمازيغية"
-  },
-  {
-   "date": "2025-03-31",
-   "name": "Eid al-Fitr",
-   "local_name": "عيد الفطر"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "Labor Day",
-   "local_name": "عيد العمال"
-  },
-  {
-   "date": "2025-06-07",
-   "name": "Eid al-Adha",
-   "local_name": "عيد الأضحى"
-  },
-  {
-   "date": "2025-06-27",
-   "name": "Islamic New Year",
-   "local_name": "رأس السنة الهجرية"
-  },
-  {
-   "date": "2025-07-30",
-   "name": "Throne Day",
-   "local_name": "عيد العرش"
-  },
-  {
-   "date": "2025-08-14",
-   "name": "Oued Ed-Dahab Day",
-   "local_name": "ذكرى استرجاع إقليم وادي الذهب"
-  },
-  {
-   "date": "2025-08-20",
-   "name": "Revolution Day",
-   "local_name": "ذكرى ثورة الملك والشعب"
-  },
-  {
-   "date": "2025-08-21",
-   "name": "Youth Day",
-   "local_name": "عيد الشباب"
-  },
-  {
-   "date": "2025-09-05",
-   "name": "Prophet's Birthday",
-   "local_name": "عيد المولد النبوي"
-  },
-  {
-   "date": "2025-11-06",
-   "name": "Green March",
-   "local_name": "ذكرى المسيرة الخضراء"
-  },
-  {
-   "date": "2025-11-18",
-   "name": "Independence Day",
-   "local_name": "عيد الاستقلال"
-  },
   {
    "date": "2026-01-11",
    "name": "Proclamation of Independence Day",
@@ -215,6 +150,76 @@
   },
   {
    "date": "2027-11-18",
+   "name": "Independence Day",
+   "local_name": "عيد الاستقلال"
+  },
+  {
+   "date": "2028-01-11",
+   "name": "Proclamation of Independence Day",
+   "local_name": "ذكرى تقديم وثيقة الاستقلال"
+  },
+  {
+   "date": "2028-01-14",
+   "name": "Amazigh New Year",
+   "local_name": "رأس السنة الأمازيغية"
+  },
+  {
+   "date": "2028-02-27",
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "عيد الفطر (تقديري)"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "Labor Day",
+   "local_name": "عيد العمال"
+  },
+  {
+   "date": "2028-05-06",
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "عيد الأضحى (تقديري)"
+  },
+  {
+   "date": "2028-05-26",
+   "name": "Islamic New Year (estimated)",
+   "local_name": "رأس السنة الهجرية (تقديري)"
+  },
+  {
+   "date": "2028-07-30",
+   "name": "Throne Day",
+   "local_name": "عيد العرش"
+  },
+  {
+   "date": "2028-08-04",
+   "name": "Prophet's Birthday (estimated)",
+   "local_name": "عيد المولد النبوي (تقديري)"
+  },
+  {
+   "date": "2028-08-14",
+   "name": "Oued Ed-Dahab Day",
+   "local_name": "ذكرى استرجاع إقليم وادي الذهب"
+  },
+  {
+   "date": "2028-08-20",
+   "name": "Revolution Day",
+   "local_name": "ذكرى ثورة الملك والشعب"
+  },
+  {
+   "date": "2028-08-21",
+   "name": "Youth Day",
+   "local_name": "عيد الشباب"
+  },
+  {
+   "date": "2028-10-31",
+   "name": "Unity Day",
+   "local_name": "عيد الوحدة"
+  },
+  {
+   "date": "2028-11-06",
+   "name": "Green March",
+   "local_name": "ذكرى المسيرة الخضراء"
+  },
+  {
+   "date": "2028-11-18",
    "name": "Independence Day",
    "local_name": "عيد الاستقلال"
   }

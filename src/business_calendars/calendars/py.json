@@ -5,78 +5,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Año Nuevo"
-  },
-  {
-   "date": "2025-03-03",
-   "name": "Patriots Day",
-   "local_name": "Día de los Héroes de la Patria"
-  },
-  {
-   "date": "2025-04-17",
-   "name": "Maundy Thursday",
-   "local_name": "Jueves Santo"
-  },
-  {
-   "date": "2025-04-18",
-   "name": "Good Friday",
-   "local_name": "Viernes Santo"
-  },
-  {
-   "date": "2025-04-20",
-   "name": "Easter Sunday",
-   "local_name": "Domingo de Resurrección"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "Workers' Day",
-   "local_name": "Día de los Trabajadores"
-  },
-  {
-   "date": "2025-05-14",
-   "name": "National Holiday",
-   "local_name": "Feriado Nacional"
-  },
-  {
-   "date": "2025-05-15",
-   "name": "National Independence Day",
-   "local_name": "Día de la Independencia Nacional"
-  },
-  {
-   "date": "2025-06-16",
-   "name": "Chaco Armistice Day",
-   "local_name": "Día de la Paz del Chaco"
-  },
-  {
-   "date": "2025-08-15",
-   "name": "Asuncion Foundation's Day",
-   "local_name": "Día de la Fundación de Asunción"
-  },
-  {
-   "date": "2025-09-29",
-   "name": "Boqueron Battle Day",
-   "local_name": "Día de la Batalla de Boquerón"
-  },
-  {
-   "date": "2025-12-08",
-   "name": "Caacupe Virgin Day",
-   "local_name": "Día de la Virgen de Caacupé"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Christmas Day",
-   "local_name": "Día de la Navidad"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -214,6 +149,76 @@
   },
   {
    "date": "2027-12-25",
+   "name": "Christmas Day",
+   "local_name": "Día de la Navidad"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Año Nuevo"
+  },
+  {
+   "date": "2028-03-01",
+   "name": "Patriots Day",
+   "local_name": "Día de los Héroes de la Patria"
+  },
+  {
+   "date": "2028-04-13",
+   "name": "Maundy Thursday",
+   "local_name": "Jueves Santo"
+  },
+  {
+   "date": "2028-04-14",
+   "name": "Good Friday",
+   "local_name": "Viernes Santo"
+  },
+  {
+   "date": "2028-04-16",
+   "name": "Easter Sunday",
+   "local_name": "Domingo de Resurrección"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "Workers' Day",
+   "local_name": "Día de los Trabajadores"
+  },
+  {
+   "date": "2028-05-14",
+   "name": "National Holiday",
+   "local_name": "Feriado Nacional"
+  },
+  {
+   "date": "2028-05-15",
+   "name": "National Independence Day",
+   "local_name": "Día de la Independencia Nacional"
+  },
+  {
+   "date": "2028-06-12",
+   "name": "Chaco Armistice Day",
+   "local_name": "Día de la Paz del Chaco"
+  },
+  {
+   "date": "2028-06-20",
+   "name": "Constitution Oath Day",
+   "local_name": "Día de la Jura de la Constitución Nacional"
+  },
+  {
+   "date": "2028-08-15",
+   "name": "Asuncion Foundation's Day",
+   "local_name": "Día de la Fundación de Asunción"
+  },
+  {
+   "date": "2028-09-29",
+   "name": "Boqueron Battle Day",
+   "local_name": "Día de la Batalla de Boquerón"
+  },
+  {
+   "date": "2028-12-08",
+   "name": "Caacupe Virgin Day",
+   "local_name": "Día de la Virgen de Caacupé"
+  },
+  {
+   "date": "2028-12-25",
    "name": "Christmas Day",
    "local_name": "Día de la Navidad"
   }

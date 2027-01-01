@@ -6,93 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Naujųjų metų diena"
-  },
-  {
-   "date": "2025-02-16",
-   "name": "Day of Restoration of the State of Lithuania",
-   "local_name": "Lietuvos valstybės atkūrimo diena"
-  },
-  {
-   "date": "2025-03-11",
-   "name": "Day of Restoration of Independence of Lithuania",
-   "local_name": "Lietuvos nepriklausomybės atkūrimo diena"
-  },
-  {
-   "date": "2025-04-20",
-   "name": "Easter Sunday",
-   "local_name": "Šv. Velykos"
-  },
-  {
-   "date": "2025-04-21",
-   "name": "Easter Monday",
-   "local_name": "Antroji šv. Velykų diena"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "International Workers' Day",
-   "local_name": "Tarptautinė darbo diena"
-  },
-  {
-   "date": "2025-05-04",
-   "name": "Mother's Day",
-   "local_name": "Motinos diena"
-  },
-  {
-   "date": "2025-06-01",
-   "name": "Father's Day",
-   "local_name": "Tėvo diena"
-  },
-  {
-   "date": "2025-06-24",
-   "name": "Day of Dew and Saint John",
-   "local_name": "Rasos ir Joninių diena"
-  },
-  {
-   "date": "2025-07-06",
-   "name": "Statehood Day",
-   "local_name": "Valstybės (Lietuvos karaliaus Mindaugo karūnavimo) ir Tautiškos giesmės diena"
-  },
-  {
-   "date": "2025-08-15",
-   "name": "Assumption Day",
-   "local_name": "Žolinė (Švč. Mergelės Marijos ėmimo į dangų diena)"
-  },
-  {
-   "date": "2025-11-01",
-   "name": "All Saints' Day",
-   "local_name": "Visų Šventųjų diena"
-  },
-  {
-   "date": "2025-11-02",
-   "name": "All Souls' Day",
-   "local_name": "Mirusiųjų atminimo (Vėlinių) diena"
-  },
-  {
-   "date": "2025-12-24",
-   "name": "Christmas Eve",
-   "local_name": "Kūčių diena"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Christmas Day",
-   "local_name": "Šv. Kalėdų pirma diena"
-  },
-  {
-   "date": "2025-12-26",
-   "name": "Second Day of Christmas",
-   "local_name": "Šv. Kalėdų antra diena"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -250,6 +170,86 @@
   },
   {
    "date": "2027-12-26",
+   "name": "Second Day of Christmas",
+   "local_name": "Šv. Kalėdų antra diena"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Naujųjų metų diena"
+  },
+  {
+   "date": "2028-02-16",
+   "name": "Day of Restoration of the State of Lithuania",
+   "local_name": "Lietuvos valstybės atkūrimo diena"
+  },
+  {
+   "date": "2028-03-11",
+   "name": "Day of Restoration of Independence of Lithuania",
+   "local_name": "Lietuvos nepriklausomybės atkūrimo diena"
+  },
+  {
+   "date": "2028-04-16",
+   "name": "Easter Sunday",
+   "local_name": "Šv. Velykos"
+  },
+  {
+   "date": "2028-04-17",
+   "name": "Easter Monday",
+   "local_name": "Antroji šv. Velykų diena"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "International Workers' Day",
+   "local_name": "Tarptautinė darbo diena"
+  },
+  {
+   "date": "2028-05-07",
+   "name": "Mother's Day",
+   "local_name": "Motinos diena"
+  },
+  {
+   "date": "2028-06-04",
+   "name": "Father's Day",
+   "local_name": "Tėvo diena"
+  },
+  {
+   "date": "2028-06-24",
+   "name": "Day of Dew and Saint John",
+   "local_name": "Rasos ir Joninių diena"
+  },
+  {
+   "date": "2028-07-06",
+   "name": "Statehood Day",
+   "local_name": "Valstybės (Lietuvos karaliaus Mindaugo karūnavimo) ir Tautiškos giesmės diena"
+  },
+  {
+   "date": "2028-08-15",
+   "name": "Assumption Day",
+   "local_name": "Žolinė (Švč. Mergelės Marijos ėmimo į dangų diena)"
+  },
+  {
+   "date": "2028-11-01",
+   "name": "All Saints' Day",
+   "local_name": "Visų Šventųjų diena"
+  },
+  {
+   "date": "2028-11-02",
+   "name": "All Souls' Day",
+   "local_name": "Mirusiųjų atminimo (Vėlinių) diena"
+  },
+  {
+   "date": "2028-12-24",
+   "name": "Christmas Eve",
+   "local_name": "Kūčių diena"
+  },
+  {
+   "date": "2028-12-25",
+   "name": "Christmas Day",
+   "local_name": "Šv. Kalėdų pirma diena"
+  },
+  {
+   "date": "2028-12-26",
    "name": "Second Day of Christmas",
    "local_name": "Šv. Kalėdų antra diena"
   }

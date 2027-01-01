@@ -6,98 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-02",
-   "name": "Winter Solstice",
-   "local_name": "དགུན་ཉི་ལྡོག་གི་ངལ་གསོལ།"
-  },
-  {
-   "date": "2025-01-30",
-   "name": "Traditional Day of Offering",
-   "local_name": "སྔར་སྲོལ་འབུལ་བའི་ལོ་གསར་གྱི་ངལ་གསོལ།"
-  },
-  {
-   "date": "2025-02-21",
-   "name": "Birth Anniversary of His Majesty the King",
-   "local_name": "མི་དབང་མངའ་བདག་རིན་པོ་ཆེའི་འཁྲུངས་སྐར་དུས་ཆེན་ངལ་གསོལ།"
-  },
-  {
-   "date": "2025-02-22",
-   "name": "Birth Anniversary of His Majesty the King",
-   "local_name": "མི་དབང་མངའ་བདག་རིན་པོ་ཆེའི་འཁྲུངས་སྐར་དུས་ཆེན་ངལ་གསོལ།"
-  },
-  {
-   "date": "2025-02-23",
-   "name": "Birth Anniversary of His Majesty the King",
-   "local_name": "མི་དབང་མངའ་བདག་རིན་པོ་ཆེའི་འཁྲུངས་སྐར་དུས་ཆེན་ངལ་གསོལ།"
-  },
-  {
-   "date": "2025-02-28",
-   "name": "Losar",
-   "local_name": "གནམ་ལོ་གསར་ཚེས་ཀྱིས་དུས་སྟོན་ངལ་གསོལ།"
-  },
-  {
-   "date": "2025-03-01",
-   "name": "Losar",
-   "local_name": "གནམ་ལོ་གསར་ཚེས་ཀྱིས་དུས་སྟོན་ངལ་གསོལ།"
-  },
-  {
-   "date": "2025-05-02",
-   "name": "Birth Anniversary of the 3rd Druk Gyalpo",
-   "local_name": "མི་དབང་འབྲུག་རྒྱལ་གསུམ་པའི་འཁྲུངས་སྐར་དུས་ཆེན་ངལ་གསོལ།"
-  },
-  {
-   "date": "2025-05-07",
-   "name": "Death Anniversary of Zhabdrung",
-   "local_name": "མཐུ་ཆེན་ཆོས་ཀྱི་རྒྱལ་པོའི་དུས་ཆེན་ངལ་གསོལ།"
-  },
-  {
-   "date": "2025-06-11",
-   "name": "Lord Buddha's Parinirvana",
-   "local_name": "སངས་རྒྱས་བཅོམ་ལྡན་འདས་ཀྱི་དུས་ཆེན་ལྔ་འཛོམས་ངལ་གསོལ།"
-  },
-  {
-   "date": "2025-07-05",
-   "name": "Birth Anniversary of Guru Rinpoche",
-   "local_name": "ཨོ་རྒྱན་གུ་རུ་རིན་པོ་ཆེའི་འཁྲུངས་སྐར་དུས་ཆེན་ངལ་གསོ།"
-  },
-  {
-   "date": "2025-07-28",
-   "name": "First Sermon of Lord Buddha",
-   "local_name": "སྟོན་པ་མཆོག་ཝ་ར་ན་སིར་བདེན་བཞིའི་ཆོས་འཁོར་བསྐོར་བའི་དུས་ཆེན་ངལ་གསོ།"
-  },
-  {
-   "date": "2025-09-23",
-   "name": "Blessed Rainy Day",
-   "local_name": "རྒྱལ་ཡོངས་ཁྲུས་བབས་ངལ་གསོ།"
-  },
-  {
-   "date": "2025-10-02",
-   "name": "Dassain",
-   "local_name": "ལྷོ་མཚམས་ད་སའིན་ངལ་གསོ།"
-  },
-  {
-   "date": "2025-11-01",
-   "name": "Coronation of His Majesty the King",
-   "local_name": "མི་དབང་མངའ་བདག་རིན་པོ་ཆེའི་གསེར་ཁྲི་མངའ་གསོལ་གྱི་དུས་ཆེན་ངལ་གསོལ།"
-  },
-  {
-   "date": "2025-11-11",
-   "name": "Birth Anniversary of the 4th Druk Gyalpo - Constitution Day; Descending Day of Lord Buddha",
-   "local_name": "མི་དབང་འབྲུག་རྒྱལ་བཞི་པའི་འཁྲུངས་སྐར་དུས་ཆེན་ངལ་གསོལ།; རྒྱལ་བ་ལྷ་ལས་བབས་པའི་དུས་ཆེན་ངལ་གསོ།"
-  },
-  {
-   "date": "2025-12-17",
-   "name": "National Day",
-   "local_name": "རྒྱལ་ཡོངས་དུས་ཆེན་གྱི་ངལ་གསོལ།"
-  },
   {
    "date": "2026-01-02",
    "name": "Winter Solstice",
@@ -270,6 +185,96 @@
   },
   {
    "date": "2027-12-17",
+   "name": "National Day",
+   "local_name": "རྒྱལ་ཡོངས་དུས་ཆེན་གྱི་ངལ་གསོལ།"
+  },
+  {
+   "date": "2028-01-02",
+   "name": "Winter Solstice",
+   "local_name": "དགུན་ཉི་ལྡོག་གི་ངལ་གསོལ།"
+  },
+  {
+   "date": "2028-01-27",
+   "name": "Traditional Day of Offering",
+   "local_name": "སྔར་སྲོལ་འབུལ་བའི་ལོ་གསར་གྱི་ངལ་གསོལ།"
+  },
+  {
+   "date": "2028-02-21",
+   "name": "Birth Anniversary of His Majesty the King",
+   "local_name": "མི་དབང་མངའ་བདག་རིན་པོ་ཆེའི་འཁྲུངས་སྐར་དུས་ཆེན་ངལ་གསོལ།"
+  },
+  {
+   "date": "2028-02-22",
+   "name": "Birth Anniversary of His Majesty the King",
+   "local_name": "མི་དབང་མངའ་བདག་རིན་པོ་ཆེའི་འཁྲུངས་སྐར་དུས་ཆེན་ངལ་གསོལ།"
+  },
+  {
+   "date": "2028-02-23",
+   "name": "Birth Anniversary of His Majesty the King",
+   "local_name": "མི་དབང་མངའ་བདག་རིན་པོ་ཆེའི་འཁྲུངས་སྐར་དུས་ཆེན་ངལ་གསོལ།"
+  },
+  {
+   "date": "2028-02-26",
+   "name": "Losar",
+   "local_name": "གནམ་ལོ་གསར་ཚེས་ཀྱིས་དུས་སྟོན་ངལ་གསོལ།"
+  },
+  {
+   "date": "2028-02-27",
+   "name": "Losar",
+   "local_name": "གནམ་ལོ་གསར་ཚེས་ཀྱིས་དུས་སྟོན་ངལ་གསོལ།"
+  },
+  {
+   "date": "2028-05-02",
+   "name": "Birth Anniversary of the 3rd Druk Gyalpo",
+   "local_name": "མི་དབང་འབྲུག་རྒྱལ་གསུམ་པའི་འཁྲུངས་སྐར་དུས་ཆེན་ངལ་གསོལ།"
+  },
+  {
+   "date": "2028-05-04",
+   "name": "Death Anniversary of Zhabdrung",
+   "local_name": "མཐུ་ཆེན་ཆོས་ཀྱི་རྒྱལ་པོའི་དུས་ཆེན་ངལ་གསོལ།"
+  },
+  {
+   "date": "2028-06-07",
+   "name": "Lord Buddha's Parinirvana",
+   "local_name": "སངས་རྒྱས་བཅོམ་ལྡན་འདས་ཀྱི་དུས་ཆེན་ལྔ་འཛོམས་ངལ་གསོལ།"
+  },
+  {
+   "date": "2028-07-01",
+   "name": "Birth Anniversary of Guru Rinpoche",
+   "local_name": "ཨོ་རྒྱན་གུ་རུ་རིན་པོ་ཆེའི་འཁྲུངས་སྐར་དུས་ཆེན་ངལ་གསོ།"
+  },
+  {
+   "date": "2028-07-25",
+   "name": "First Sermon of Lord Buddha",
+   "local_name": "སྟོན་པ་མཆོག་ཝ་ར་ན་སིར་བདེན་བཞིའི་ཆོས་འཁོར་བསྐོར་བའི་དུས་ཆེན་ངལ་གསོ།"
+  },
+  {
+   "date": "2028-09-23",
+   "name": "Blessed Rainy Day",
+   "local_name": "རྒྱལ་ཡོངས་ཁྲུས་བབས་ངལ་གསོ།"
+  },
+  {
+   "date": "2028-09-27",
+   "name": "Dassain (estimated)",
+   "local_name": "ལྷོ་མཚམས་ད་སའིན་ངལ་གསོ། (ཚོད་དཔག་གི།)"
+  },
+  {
+   "date": "2028-11-01",
+   "name": "Coronation of His Majesty the King",
+   "local_name": "མི་དབང་མངའ་བདག་རིན་པོ་ཆེའི་གསེར་ཁྲི་མངའ་གསོལ་གྱི་དུས་ཆེན་ངལ་གསོལ།"
+  },
+  {
+   "date": "2028-11-09",
+   "name": "Descending Day of Lord Buddha",
+   "local_name": "རྒྱལ་བ་ལྷ་ལས་བབས་པའི་དུས་ཆེན་ངལ་གསོ།"
+  },
+  {
+   "date": "2028-11-11",
+   "name": "Birth Anniversary of the 4th Druk Gyalpo - Constitution Day",
+   "local_name": "མི་དབང་འབྲུག་རྒྱལ་བཞི་པའི་འཁྲུངས་སྐར་དུས་ཆེན་ངལ་གསོལ།"
+  },
+  {
+   "date": "2028-12-17",
    "name": "National Day",
    "local_name": "རྒྱལ་ཡོངས་དུས་ཆེན་གྱི་ངལ་གསོལ།"
   }

@@ -6,83 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Nova godina"
-  },
-  {
-   "date": "2025-01-06",
-   "name": "Epiphany",
-   "local_name": "Bogojavljenje ili Sveta tri kralja"
-  },
-  {
-   "date": "2025-04-20",
-   "name": "Easter Sunday",
-   "local_name": "Uskrs"
-  },
-  {
-   "date": "2025-04-21",
-   "name": "Easter Monday",
-   "local_name": "Uskrsni ponedjeljak"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "Labor Day",
-   "local_name": "Praznik rada"
-  },
-  {
-   "date": "2025-05-30",
-   "name": "Statehood Day",
-   "local_name": "Dan državnosti"
-  },
-  {
-   "date": "2025-06-19",
-   "name": "Corpus Christi",
-   "local_name": "Tijelovo"
-  },
-  {
-   "date": "2025-06-22",
-   "name": "Anti-Fascist Struggle Day",
-   "local_name": "Dan antifašističke borbe"
-  },
-  {
-   "date": "2025-08-05",
-   "name": "Victory and Homeland Thanksgiving Day and Croatian Veterans Day",
-   "local_name": "Dan pobjede i domovinske zahvalnosti i Dan hrvatskih branitelja"
-  },
-  {
-   "date": "2025-08-15",
-   "name": "Assumption Day",
-   "local_name": "Velika Gospa"
-  },
-  {
-   "date": "2025-11-01",
-   "name": "All Saints' Day",
-   "local_name": "Svi sveti"
-  },
-  {
-   "date": "2025-11-18",
-   "name": "Remembrance Day",
-   "local_name": "Dan sjećanja na žrtve Domovinskog rata i Dan sjećanja na žrtvu Vukovara i Škabrnje"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Christmas Day",
-   "local_name": "Božić"
-  },
-  {
-   "date": "2025-12-26",
-   "name": "Saint Stephen's Day",
-   "local_name": "Sveti Stjepan"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -220,6 +150,76 @@
   },
   {
    "date": "2027-12-26",
+   "name": "Saint Stephen's Day",
+   "local_name": "Sveti Stjepan"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Nova godina"
+  },
+  {
+   "date": "2028-01-06",
+   "name": "Epiphany",
+   "local_name": "Bogojavljenje ili Sveta tri kralja"
+  },
+  {
+   "date": "2028-04-16",
+   "name": "Easter Sunday",
+   "local_name": "Uskrs"
+  },
+  {
+   "date": "2028-04-17",
+   "name": "Easter Monday",
+   "local_name": "Uskrsni ponedjeljak"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "Labor Day",
+   "local_name": "Praznik rada"
+  },
+  {
+   "date": "2028-05-30",
+   "name": "Statehood Day",
+   "local_name": "Dan državnosti"
+  },
+  {
+   "date": "2028-06-15",
+   "name": "Corpus Christi",
+   "local_name": "Tijelovo"
+  },
+  {
+   "date": "2028-06-22",
+   "name": "Anti-Fascist Struggle Day",
+   "local_name": "Dan antifašističke borbe"
+  },
+  {
+   "date": "2028-08-05",
+   "name": "Victory and Homeland Thanksgiving Day and Croatian Veterans Day",
+   "local_name": "Dan pobjede i domovinske zahvalnosti i Dan hrvatskih branitelja"
+  },
+  {
+   "date": "2028-08-15",
+   "name": "Assumption Day",
+   "local_name": "Velika Gospa"
+  },
+  {
+   "date": "2028-11-01",
+   "name": "All Saints' Day",
+   "local_name": "Svi sveti"
+  },
+  {
+   "date": "2028-11-18",
+   "name": "Remembrance Day",
+   "local_name": "Dan sjećanja na žrtve Domovinskog rata i Dan sjećanja na žrtvu Vukovara i Škabrnje"
+  },
+  {
+   "date": "2028-12-25",
+   "name": "Christmas Day",
+   "local_name": "Božić"
+  },
+  {
+   "date": "2028-12-26",
    "name": "Saint Stephen's Day",
    "local_name": "Sveti Stjepan"
   }

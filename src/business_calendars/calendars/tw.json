@@ -6,108 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
- "workdays": [
-  {
-   "date": "2025-02-08",
-   "name": "make-up workday"
-  }
- ],
+ "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "Founding Day of the Republic of China",
-   "local_name": "中華民國開國紀念日"
-  },
-  {
-   "date": "2025-01-27",
-   "name": "Day off (substituted from 02/08/2025)",
-   "local_name": "放假日（2025-02-08 補班）"
-  },
-  {
-   "date": "2025-01-28",
-   "name": "Chinese New Year's Eve",
-   "local_name": "農曆除夕"
-  },
-  {
-   "date": "2025-01-29",
-   "name": "Chinese New Year",
-   "local_name": "春節"
-  },
-  {
-   "date": "2025-01-30",
-   "name": "Chinese New Year",
-   "local_name": "春節"
-  },
-  {
-   "date": "2025-01-31",
-   "name": "Chinese New Year",
-   "local_name": "春節"
-  },
-  {
-   "date": "2025-02-28",
-   "name": "Peace Memorial Day",
-   "local_name": "和平紀念日"
-  },
-  {
-   "date": "2025-04-03",
-   "name": "Children's Day (observed)",
-   "local_name": "兒童節（補假）"
-  },
-  {
-   "date": "2025-04-04",
-   "name": "Children's Day; Tomb-Sweeping Day",
-   "local_name": "兒童節; 民族掃墓節"
-  },
-  {
-   "date": "2025-05-30",
-   "name": "Dragon Boat Festival (observed)",
-   "local_name": "端午節（補假）"
-  },
-  {
-   "date": "2025-05-31",
-   "name": "Dragon Boat Festival",
-   "local_name": "端午節"
-  },
-  {
-   "date": "2025-09-28",
-   "name": "Confucius' Birthday",
-   "local_name": "孔子誕辰紀念日"
-  },
-  {
-   "date": "2025-09-29",
-   "name": "Confucius' Birthday (observed)",
-   "local_name": "孔子誕辰紀念日（補假）"
-  },
-  {
-   "date": "2025-10-06",
-   "name": "Mid-Autumn Festival",
-   "local_name": "中秋節"
-  },
-  {
-   "date": "2025-10-10",
-   "name": "National Day",
-   "local_name": "國慶日"
-  },
-  {
-   "date": "2025-10-24",
-   "name": "Taiwan Restoration and Guningtou Victory Memorial Day (observed)",
-   "local_name": "臺灣光復暨金門古寧頭大捷紀念日（補假）"
-  },
-  {
-   "date": "2025-10-25",
-   "name": "Taiwan Restoration and Guningtou Victory Memorial Day",
-   "local_name": "臺灣光復暨金門古寧頭大捷紀念日"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Constitution Day",
-   "local_name": "行憲紀念日"
-  },
   {
    "date": "2026-01-01",
    "name": "Founding Day of the Republic of China",
@@ -337,6 +242,91 @@
    "date": "2027-12-31",
    "name": "Founding Day of the Republic of China (observed)",
    "local_name": "中華民國開國紀念日（補假）"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "Founding Day of the Republic of China",
+   "local_name": "中華民國開國紀念日"
+  },
+  {
+   "date": "2028-01-24",
+   "name": "Chinese New Year's Eve",
+   "local_name": "農曆除夕"
+  },
+  {
+   "date": "2028-01-25",
+   "name": "Chinese New Year's Eve",
+   "local_name": "農曆除夕"
+  },
+  {
+   "date": "2028-01-26",
+   "name": "Chinese New Year",
+   "local_name": "春節"
+  },
+  {
+   "date": "2028-01-27",
+   "name": "Chinese New Year",
+   "local_name": "春節"
+  },
+  {
+   "date": "2028-01-28",
+   "name": "Chinese New Year",
+   "local_name": "春節"
+  },
+  {
+   "date": "2028-02-28",
+   "name": "Peace Memorial Day",
+   "local_name": "和平紀念日"
+  },
+  {
+   "date": "2028-04-03",
+   "name": "Children's Day (observed)",
+   "local_name": "兒童節（補假）"
+  },
+  {
+   "date": "2028-04-04",
+   "name": "Children's Day; Tomb-Sweeping Day",
+   "local_name": "兒童節; 民族掃墓節"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "Labor Day",
+   "local_name": "勞動節"
+  },
+  {
+   "date": "2028-05-28",
+   "name": "Dragon Boat Festival",
+   "local_name": "端午節"
+  },
+  {
+   "date": "2028-05-29",
+   "name": "Dragon Boat Festival (observed)",
+   "local_name": "端午節（補假）"
+  },
+  {
+   "date": "2028-09-28",
+   "name": "Confucius' Birthday",
+   "local_name": "孔子誕辰紀念日"
+  },
+  {
+   "date": "2028-10-03",
+   "name": "Mid-Autumn Festival",
+   "local_name": "中秋節"
+  },
+  {
+   "date": "2028-10-10",
+   "name": "National Day",
+   "local_name": "國慶日"
+  },
+  {
+   "date": "2028-10-25",
+   "name": "Taiwan Restoration and Guningtou Victory Memorial Day",
+   "local_name": "臺灣光復暨金門古寧頭大捷紀念日"
+  },
+  {
+   "date": "2028-12-25",
+   "name": "Constitution Day",
+   "local_name": "行憲紀念日"
   }
  ]
 }

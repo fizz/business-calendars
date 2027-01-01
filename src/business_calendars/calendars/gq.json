@@ -6,87 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Año Nuevo"
-  },
-  {
-   "date": "2025-03-08",
-   "name": "International Women's Day",
-   "local_name": "Día Internacional de la Mujer"
-  },
-  {
-   "date": "2025-04-17",
-   "name": "Maundy Thursday",
-   "local_name": "Jueves Santo"
-  },
-  {
-   "date": "2025-04-18",
-   "name": "Good Friday",
-   "local_name": "Viernes Santo"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "International Labor Day",
-   "local_name": "Día Internacional del Trabajo"
-  },
-  {
-   "date": "2025-05-25",
-   "name": "African Liberation Day",
-   "local_name": "Día de la liberación Africana"
-  },
-  {
-   "date": "2025-06-05",
-   "name": "President's Day",
-   "local_name": "Natalicio de Su Excelencia el Presidente de la República"
-  },
-  {
-   "date": "2025-06-19",
-   "name": "Corpus Christi"
-  },
-  {
-   "date": "2025-08-03",
-   "name": "Armed Forces Day",
-   "local_name": "Día de las Fuerzas Armadas"
-  },
-  {
-   "date": "2025-08-04",
-   "name": "Armed Forces Day (observed)",
-   "local_name": "Día de las Fuerzas Armadas (observado)"
-  },
-  {
-   "date": "2025-08-15",
-   "name": "Constitution Day",
-   "local_name": "Día de la Constitución"
-  },
-  {
-   "date": "2025-10-12",
-   "name": "National Independence Day",
-   "local_name": "Día de la Independencia Nacional"
-  },
-  {
-   "date": "2025-10-13",
-   "name": "National Independence Day (observed)",
-   "local_name": "Día de la Independencia Nacional (observado)"
-  },
-  {
-   "date": "2025-12-08",
-   "name": "Immaculate Conception",
-   "local_name": "Festividad de la Inmaculada Concepción de María"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Christmas Day",
-   "local_name": "Día de Navidad"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -239,6 +165,75 @@
    "date": "2027-12-27",
    "name": "Christmas Day (observed)",
    "local_name": "Día de Navidad (observado)"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Año Nuevo"
+  },
+  {
+   "date": "2028-01-03",
+   "name": "New Year's Day (observed)",
+   "local_name": "Año Nuevo (observado)"
+  },
+  {
+   "date": "2028-03-08",
+   "name": "International Women's Day",
+   "local_name": "Día Internacional de la Mujer"
+  },
+  {
+   "date": "2028-04-13",
+   "name": "Maundy Thursday",
+   "local_name": "Jueves Santo"
+  },
+  {
+   "date": "2028-04-14",
+   "name": "Good Friday",
+   "local_name": "Viernes Santo"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "International Labor Day",
+   "local_name": "Día Internacional del Trabajo"
+  },
+  {
+   "date": "2028-05-25",
+   "name": "African Liberation Day",
+   "local_name": "Día de la liberación Africana"
+  },
+  {
+   "date": "2028-06-05",
+   "name": "President's Day",
+   "local_name": "Natalicio de Su Excelencia el Presidente de la República"
+  },
+  {
+   "date": "2028-06-15",
+   "name": "Corpus Christi"
+  },
+  {
+   "date": "2028-08-03",
+   "name": "Armed Forces Day",
+   "local_name": "Día de las Fuerzas Armadas"
+  },
+  {
+   "date": "2028-08-15",
+   "name": "Constitution Day",
+   "local_name": "Día de la Constitución"
+  },
+  {
+   "date": "2028-10-12",
+   "name": "National Independence Day",
+   "local_name": "Día de la Independencia Nacional"
+  },
+  {
+   "date": "2028-12-08",
+   "name": "Immaculate Conception",
+   "local_name": "Festividad de la Inmaculada Concepción de María"
+  },
+  {
+   "date": "2028-12-25",
+   "name": "Christmas Day",
+   "local_name": "Día de Navidad"
   }
  ]
 }

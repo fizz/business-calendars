@@ -13,188 +13,13 @@
   }
  ],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-11",
-   "name": "Prithvi Jayanti",
-   "local_name": "पृथ्वी जयन्ती"
-  },
-  {
-   "date": "2025-01-14",
-   "name": "Maghe Sankranti",
-   "local_name": "माघे संक्रान्ति"
-  },
-  {
-   "date": "2025-01-29",
-   "name": "Martyr's Day",
-   "local_name": "शहीद दिवस"
-  },
-  {
-   "date": "2025-01-30",
-   "name": "Sonam Lhochhar",
-   "local_name": "सोनम ल्होछार"
-  },
-  {
-   "date": "2025-02-19",
-   "name": "National Democracy Day",
-   "local_name": "राष्ट्रिय प्रजातन्त्र दिवस"
-  },
-  {
-   "date": "2025-02-26",
-   "name": "Maha Shivaratri",
-   "local_name": "महाशिवरात्रि"
-  },
-  {
-   "date": "2025-02-28",
-   "name": "Gyalpo Lhosar",
-   "local_name": "ग्याल्पो ल्होसार"
-  },
-  {
-   "date": "2025-03-08",
-   "name": "International Women's Day",
-   "local_name": "अन्तर्राष्ट्रिय महिला दिवस"
-  },
-  {
-   "date": "2025-03-13",
-   "name": "Fagu Poornima",
-   "local_name": "फागुपूर्णिमा"
-  },
-  {
-   "date": "2025-03-14",
-   "name": "Fagu Poornima (Terai)",
-   "local_name": "फागुपूर्णिमा (तराई)"
-  },
-  {
-   "date": "2025-03-31",
-   "name": "Eid al-Fitr",
-   "local_name": "ईद (ईद उल फित्र)"
-  },
-  {
-   "date": "2025-04-06",
-   "name": "Ram Navami",
-   "local_name": "राम नवमी"
-  },
-  {
-   "date": "2025-04-14",
-   "name": "Nepali New Year",
-   "local_name": "नेपाली नयाँ वर्ष"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "International Labor Day",
-   "local_name": "अन्तर्राष्ट्रिय श्रम दिवस"
-  },
-  {
-   "date": "2025-05-12",
-   "name": "Buddha Jayanti",
-   "local_name": "बुद्ध जयन्ती"
-  },
-  {
-   "date": "2025-05-28",
-   "name": "Republic Day",
-   "local_name": "गणतन्त्र दिवस"
-  },
-  {
-   "date": "2025-06-07",
-   "name": "Eid al-Adha",
-   "local_name": "बकर ईद (ईद उल अजहा)"
-  },
-  {
-   "date": "2025-08-09",
-   "name": "Janai Poornima",
-   "local_name": "जनै पूर्णिमा"
-  },
-  {
-   "date": "2025-08-16",
-   "name": "Shree Krishna Janmashtami",
-   "local_name": "श्रीकृष्ण जन्माष्टमी"
-  },
-  {
-   "date": "2025-09-19",
-   "name": "Constitution Day",
-   "local_name": "संविधान दिवस"
-  },
-  {
-   "date": "2025-09-22",
-   "name": "Ghatasthapana",
-   "local_name": "घटस्थापना"
-  },
-  {
-   "date": "2025-09-29",
-   "name": "Fulpati",
-   "local_name": "फुलपाती"
-  },
-  {
-   "date": "2025-09-30",
-   "name": "Maha Ashtami",
-   "local_name": "महा अष्टमी"
-  },
-  {
-   "date": "2025-10-01",
-   "name": "Maha Navami",
-   "local_name": "महा नवमी"
-  },
-  {
-   "date": "2025-10-02",
-   "name": "Bijaya Dashami",
-   "local_name": "विजया दशमी"
-  },
-  {
-   "date": "2025-10-03",
-   "name": "Ekadashi (Dashain)",
-   "local_name": "एकादशी (दशैं)"
-  },
-  {
-   "date": "2025-10-04",
-   "name": "Duwadashi (Dashain)",
-   "local_name": "दुवादशी (दशैं)"
-  },
-  {
-   "date": "2025-10-20",
-   "name": "Laxmi Pooja",
-   "local_name": "लक्ष्मीपूजा"
-  },
-  {
-   "date": "2025-10-21",
-   "name": "Gai Tihar",
-   "local_name": "गाई तिहार"
-  },
-  {
-   "date": "2025-10-22",
-   "name": "Gobardhan Pooja; Mha Pooja",
-   "local_name": "गोवर्धन पूजा; म्ह पूजा"
-  },
-  {
-   "date": "2025-10-23",
-   "name": "Bhai Tika",
-   "local_name": "भाइटीका"
-  },
-  {
-   "date": "2025-10-24",
-   "name": "Tihar Holiday",
-   "local_name": "तिहार बिदा"
-  },
-  {
-   "date": "2025-10-27",
-   "name": "Chhath Parva",
-   "local_name": "छठ पर्व"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Christmas Day",
-   "local_name": "क्रिसमसको दिन"
-  },
-  {
-   "date": "2025-12-30",
-   "name": "Tamu Lhochhar",
-   "local_name": "तमु ल्हाेसार"
-  },
   {
    "date": "2026-01-11",
    "name": "Prithvi Jayanti",
@@ -512,6 +337,161 @@
   },
   {
    "date": "2027-12-30",
+   "name": "Tamu Lhochhar",
+   "local_name": "तमु ल्हाेसार"
+  },
+  {
+   "date": "2028-01-11",
+   "name": "Prithvi Jayanti",
+   "local_name": "पृथ्वी जयन्ती"
+  },
+  {
+   "date": "2028-01-15",
+   "name": "Maghe Sankranti",
+   "local_name": "माघे संक्रान्ति"
+  },
+  {
+   "date": "2028-01-29",
+   "name": "Martyr's Day",
+   "local_name": "शहीद दिवस"
+  },
+  {
+   "date": "2028-02-19",
+   "name": "National Democracy Day",
+   "local_name": "राष्ट्रिय प्रजातन्त्र दिवस"
+  },
+  {
+   "date": "2028-02-23",
+   "name": "Maha Shivaratri",
+   "local_name": "महाशिवरात्रि"
+  },
+  {
+   "date": "2028-02-26",
+   "name": "Gyalpo Lhosar; Sonam Lhochhar",
+   "local_name": "ग्याल्पो ल्होसार; सोनम ल्होछार"
+  },
+  {
+   "date": "2028-02-27",
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "ईद (ईद उल फित्र) (अनुमानित)"
+  },
+  {
+   "date": "2028-03-08",
+   "name": "International Women's Day",
+   "local_name": "अन्तर्राष्ट्रिय महिला दिवस"
+  },
+  {
+   "date": "2028-03-10",
+   "name": "Fagu Poornima",
+   "local_name": "फागुपूर्णिमा"
+  },
+  {
+   "date": "2028-03-11",
+   "name": "Fagu Poornima (Terai)",
+   "local_name": "फागुपूर्णिमा (तराई)"
+  },
+  {
+   "date": "2028-04-03",
+   "name": "Ram Navami",
+   "local_name": "राम नवमी"
+  },
+  {
+   "date": "2028-04-13",
+   "name": "Nepali New Year",
+   "local_name": "नेपाली नयाँ वर्ष"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "International Labor Day",
+   "local_name": "अन्तर्राष्ट्रिय श्रम दिवस"
+  },
+  {
+   "date": "2028-05-06",
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "बकर ईद (ईद उल अजहा) (अनुमानित)"
+  },
+  {
+   "date": "2028-05-08",
+   "name": "Buddha Jayanti",
+   "local_name": "बुद्ध जयन्ती"
+  },
+  {
+   "date": "2028-05-28",
+   "name": "Republic Day",
+   "local_name": "गणतन्त्र दिवस"
+  },
+  {
+   "date": "2028-08-05",
+   "name": "Janai Poornima",
+   "local_name": "जनै पूर्णिमा"
+  },
+  {
+   "date": "2028-08-13",
+   "name": "Shree Krishna Janmashtami",
+   "local_name": "श्रीकृष्ण जन्माष्टमी"
+  },
+  {
+   "date": "2028-09-18",
+   "name": "Constitution Day",
+   "local_name": "संविधान दिवस"
+  },
+  {
+   "date": "2028-09-19",
+   "name": "Ghatasthapana",
+   "local_name": "घटस्थापना"
+  },
+  {
+   "date": "2028-09-25",
+   "name": "Fulpati",
+   "local_name": "फुलपाती"
+  },
+  {
+   "date": "2028-09-26",
+   "name": "Maha Ashtami; Maha Navami",
+   "local_name": "महा अष्टमी; महा नवमी"
+  },
+  {
+   "date": "2028-09-27",
+   "name": "Bijaya Dashami",
+   "local_name": "विजया दशमी"
+  },
+  {
+   "date": "2028-09-28",
+   "name": "Ekadashi (Dashain)",
+   "local_name": "एकादशी (दशैं)"
+  },
+  {
+   "date": "2028-09-29",
+   "name": "Duwadashi (Dashain)",
+   "local_name": "दुवादशी (दशैं)"
+  },
+  {
+   "date": "2028-10-17",
+   "name": "Gai Tihar; Laxmi Pooja",
+   "local_name": "गाई तिहार; लक्ष्मीपूजा"
+  },
+  {
+   "date": "2028-10-18",
+   "name": "Gobardhan Pooja; Mha Pooja",
+   "local_name": "गोवर्धन पूजा; म्ह पूजा"
+  },
+  {
+   "date": "2028-10-19",
+   "name": "Bhai Tika",
+   "local_name": "भाइटीका"
+  },
+  {
+   "date": "2028-10-23",
+   "name": "Chhath Parva",
+   "local_name": "छठ पर्व"
+  },
+  {
+   "date": "2028-12-25",
+   "name": "Christmas Day",
+   "local_name": "क्रिसमसको दिन"
+  },
+  {
+   "date": "2028-12-30",
    "name": "Tamu Lhochhar",
    "local_name": "तमु ल्हाेसार"
   }

@@ -6,58 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-02",
-   "name": "New Year's Holiday",
-   "local_name": "عطلة رأس السنة"
-  },
-  {
-   "date": "2025-02-11",
-   "name": "National Sports Day",
-   "local_name": "اليوم الوطني للرياضة"
-  },
-  {
-   "date": "2025-03-30",
-   "name": "Eid al-Fitr",
-   "local_name": "عيد الفطر"
-  },
-  {
-   "date": "2025-03-31",
-   "name": "Eid al-Fitr",
-   "local_name": "عيد الفطر"
-  },
-  {
-   "date": "2025-04-01",
-   "name": "Eid al-Fitr",
-   "local_name": "عيد الفطر"
-  },
-  {
-   "date": "2025-06-06",
-   "name": "Eid al-Adha",
-   "local_name": "عيد الأضحى"
-  },
-  {
-   "date": "2025-06-07",
-   "name": "Eid al-Adha",
-   "local_name": "عيد الأضحى"
-  },
-  {
-   "date": "2025-06-08",
-   "name": "Eid al-Adha",
-   "local_name": "عيد الأضحى"
-  },
-  {
-   "date": "2025-12-18",
-   "name": "Qatar National Day",
-   "local_name": "اليوم الوطني لقطر"
-  },
   {
    "date": "2026-02-10",
    "name": "National Sports Day",
@@ -135,6 +90,46 @@
   },
   {
    "date": "2027-12-18",
+   "name": "Qatar National Day",
+   "local_name": "اليوم الوطني لقطر"
+  },
+  {
+   "date": "2028-02-08",
+   "name": "National Sports Day",
+   "local_name": "اليوم الوطني للرياضة"
+  },
+  {
+   "date": "2028-02-26",
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "عيد الفطر (تقديري)"
+  },
+  {
+   "date": "2028-02-27",
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "عيد الفطر (تقديري)"
+  },
+  {
+   "date": "2028-02-28",
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "عيد الفطر (تقديري)"
+  },
+  {
+   "date": "2028-05-05",
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "عيد الأضحى (تقديري)"
+  },
+  {
+   "date": "2028-05-06",
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "عيد الأضحى (تقديري)"
+  },
+  {
+   "date": "2028-05-07",
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "عيد الأضحى (تقديري)"
+  },
+  {
+   "date": "2028-12-18",
    "name": "Qatar National Day",
    "local_name": "اليوم الوطني لقطر"
   }

@@ -6,98 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Mwaka Mpya"
-  },
-  {
-   "date": "2025-01-12",
-   "name": "Zanzibar Revolution Day",
-   "local_name": "Mapinduzi ya Zanzibar"
-  },
-  {
-   "date": "2025-03-31",
-   "name": "Eid al-Fitr",
-   "local_name": "Eid El-Fitri"
-  },
-  {
-   "date": "2025-04-01",
-   "name": "Eid al-Fitr",
-   "local_name": "Eid El-Fitri"
-  },
-  {
-   "date": "2025-04-07",
-   "name": "The Sheikh Abeid Amani Karume Day",
-   "local_name": "Siku ya kumbukumbu ya Rais wa Kwanza wa Serikali ya Mapinduzi Zanzibar Sheikh Abeid Amani Karume"
-  },
-  {
-   "date": "2025-04-18",
-   "name": "Good Friday",
-   "local_name": "Ijumaa Kuu"
-  },
-  {
-   "date": "2025-04-21",
-   "name": "Easter Monday",
-   "local_name": "Jumatatu ya Pasaka"
-  },
-  {
-   "date": "2025-04-26",
-   "name": "Union Celebrations",
-   "local_name": "Muungano wa Tanzania"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "International Workers' Day",
-   "local_name": "Sikukuu ya Wafanyakazi Ulimwenguni"
-  },
-  {
-   "date": "2025-06-07",
-   "name": "Eid al-Adha",
-   "local_name": "Eid El Hajj"
-  },
-  {
-   "date": "2025-07-07",
-   "name": "International Trade Fair",
-   "local_name": "Sabasaba"
-  },
-  {
-   "date": "2025-08-08",
-   "name": "Peasants' Day",
-   "local_name": "Sikukuu ya Wakulima"
-  },
-  {
-   "date": "2025-09-04",
-   "name": "Prophet's Birthday",
-   "local_name": "Maulidi"
-  },
-  {
-   "date": "2025-10-14",
-   "name": "The Mwalimu Nyerere Day and Climax of the Uhuru Torch Race",
-   "local_name": "Kumbukumbu ya Mwalimu Nyerere na Kilele cha mbio za Mwenge"
-  },
-  {
-   "date": "2025-12-09",
-   "name": "Independence and Republic Day",
-   "local_name": "Uhuru na Jamhuri"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Christmas Day",
-   "local_name": "Kuzaliwa Kristo"
-  },
-  {
-   "date": "2025-12-26",
-   "name": "Boxing Day",
-   "local_name": "Siku ya Kupeana Zawadi"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -265,6 +180,91 @@
   },
   {
    "date": "2027-12-26",
+   "name": "Boxing Day",
+   "local_name": "Siku ya Kupeana Zawadi"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Mwaka Mpya"
+  },
+  {
+   "date": "2028-01-12",
+   "name": "Zanzibar Revolution Day",
+   "local_name": "Mapinduzi ya Zanzibar"
+  },
+  {
+   "date": "2028-02-27",
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "Eid El-Fitri (makisio)"
+  },
+  {
+   "date": "2028-02-28",
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "Eid El-Fitri (makisio)"
+  },
+  {
+   "date": "2028-04-07",
+   "name": "The Sheikh Abeid Amani Karume Day",
+   "local_name": "Siku ya kumbukumbu ya Rais wa Kwanza wa Serikali ya Mapinduzi Zanzibar Sheikh Abeid Amani Karume"
+  },
+  {
+   "date": "2028-04-14",
+   "name": "Good Friday",
+   "local_name": "Ijumaa Kuu"
+  },
+  {
+   "date": "2028-04-17",
+   "name": "Easter Monday",
+   "local_name": "Jumatatu ya Pasaka"
+  },
+  {
+   "date": "2028-04-26",
+   "name": "Union Celebrations",
+   "local_name": "Muungano wa Tanzania"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "International Workers' Day",
+   "local_name": "Sikukuu ya Wafanyakazi Ulimwenguni"
+  },
+  {
+   "date": "2028-05-06",
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "Eid El Hajj (makisio)"
+  },
+  {
+   "date": "2028-07-07",
+   "name": "International Trade Fair",
+   "local_name": "Sabasaba"
+  },
+  {
+   "date": "2028-08-04",
+   "name": "Prophet's Birthday (estimated)",
+   "local_name": "Maulidi (makisio)"
+  },
+  {
+   "date": "2028-08-08",
+   "name": "Peasants' Day",
+   "local_name": "Sikukuu ya Wakulima"
+  },
+  {
+   "date": "2028-10-14",
+   "name": "The Mwalimu Nyerere Day and Climax of the Uhuru Torch Race",
+   "local_name": "Kumbukumbu ya Mwalimu Nyerere na Kilele cha mbio za Mwenge"
+  },
+  {
+   "date": "2028-12-09",
+   "name": "Independence and Republic Day",
+   "local_name": "Uhuru na Jamhuri"
+  },
+  {
+   "date": "2028-12-25",
+   "name": "Christmas Day",
+   "local_name": "Kuzaliwa Kristo"
+  },
+  {
+   "date": "2028-12-26",
    "name": "Boxing Day",
    "local_name": "Siku ya Kupeana Zawadi"
   }

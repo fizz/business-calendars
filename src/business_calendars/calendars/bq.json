@@ -6,63 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Nieuwjaarsdag"
-  },
-  {
-   "date": "2025-04-18",
-   "name": "Good Friday",
-   "local_name": "Goede vrijdag"
-  },
-  {
-   "date": "2025-04-20",
-   "name": "Easter Sunday",
-   "local_name": "Eerste paasdag"
-  },
-  {
-   "date": "2025-04-21",
-   "name": "Easter Monday",
-   "local_name": "Tweede paasdag"
-  },
-  {
-   "date": "2025-04-26",
-   "name": "King's Day",
-   "local_name": "Koningsdag"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "Labour Day",
-   "local_name": "Dag van de Arbeid"
-  },
-  {
-   "date": "2025-05-29",
-   "name": "Ascension Day",
-   "local_name": "Hemelvaartsdag"
-  },
-  {
-   "date": "2025-06-08",
-   "name": "Whit Sunday",
-   "local_name": "Eerste pinksterdag"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Christmas Day",
-   "local_name": "Eerste kerstdag"
-  },
-  {
-   "date": "2025-12-26",
-   "name": "Second Day of Christmas",
-   "local_name": "Tweede kerstdag"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -160,6 +110,56 @@
   },
   {
    "date": "2027-12-26",
+   "name": "Second Day of Christmas",
+   "local_name": "Tweede kerstdag"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Nieuwjaarsdag"
+  },
+  {
+   "date": "2028-04-14",
+   "name": "Good Friday",
+   "local_name": "Goede vrijdag"
+  },
+  {
+   "date": "2028-04-16",
+   "name": "Easter Sunday",
+   "local_name": "Eerste paasdag"
+  },
+  {
+   "date": "2028-04-17",
+   "name": "Easter Monday",
+   "local_name": "Tweede paasdag"
+  },
+  {
+   "date": "2028-04-27",
+   "name": "King's Day",
+   "local_name": "Koningsdag"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "Labour Day",
+   "local_name": "Dag van de Arbeid"
+  },
+  {
+   "date": "2028-05-25",
+   "name": "Ascension Day",
+   "local_name": "Hemelvaartsdag"
+  },
+  {
+   "date": "2028-06-04",
+   "name": "Whit Sunday",
+   "local_name": "Eerste pinksterdag"
+  },
+  {
+   "date": "2028-12-25",
+   "name": "Christmas Day",
+   "local_name": "Eerste kerstdag"
+  },
+  {
+   "date": "2028-12-26",
    "name": "Second Day of Christmas",
    "local_name": "Tweede kerstdag"
   }

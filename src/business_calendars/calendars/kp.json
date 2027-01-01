@@ -6,123 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "양력설"
-  },
-  {
-   "date": "2025-01-29",
-   "name": "Korean New Year",
-   "local_name": "설명절"
-  },
-  {
-   "date": "2025-02-08",
-   "name": "Founding Day of the Korean People's Army",
-   "local_name": "조선인민군창건일"
-  },
-  {
-   "date": "2025-02-12",
-   "name": "Daeboreum",
-   "local_name": "대보름"
-  },
-  {
-   "date": "2025-02-16",
-   "name": "Day of the Shining Star",
-   "local_name": "광명성절"
-  },
-  {
-   "date": "2025-02-17",
-   "name": "Day of the Shining Star",
-   "local_name": "광명성절"
-  },
-  {
-   "date": "2025-03-08",
-   "name": "International Women's Day",
-   "local_name": "국제부녀절"
-  },
-  {
-   "date": "2025-04-04",
-   "name": "Cheongmyeong Festival",
-   "local_name": "청명"
-  },
-  {
-   "date": "2025-04-15",
-   "name": "Day of the Sun",
-   "local_name": "태양절"
-  },
-  {
-   "date": "2025-04-16",
-   "name": "Day of the Sun",
-   "local_name": "태양절"
-  },
-  {
-   "date": "2025-04-25",
-   "name": "Founding Day of the Korean People's Revolutionary Army",
-   "local_name": "조선인민혁명군 창건일"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "International Workers' Day",
-   "local_name": "전세계근로자들의 국제적명절"
-  },
-  {
-   "date": "2025-06-06",
-   "name": "Foundation Day of the Korean Children's Union",
-   "local_name": "조선소년단 창립절"
-  },
-  {
-   "date": "2025-07-27",
-   "name": "Day of Victory in the Great Fatherland Liberation War",
-   "local_name": "조국해방전쟁승리기념일"
-  },
-  {
-   "date": "2025-08-15",
-   "name": "Liberation Day",
-   "local_name": "조국해방절"
-  },
-  {
-   "date": "2025-08-25",
-   "name": "Day of Songun",
-   "local_name": "선군절"
-  },
-  {
-   "date": "2025-08-28",
-   "name": "Youth Day",
-   "local_name": "청년절"
-  },
-  {
-   "date": "2025-09-09",
-   "name": "Founding Day of the DPRK",
-   "local_name": "조선민주주의인민공화국창건일"
-  },
-  {
-   "date": "2025-10-06",
-   "name": "Chuseok",
-   "local_name": "추석"
-  },
-  {
-   "date": "2025-10-10",
-   "name": "Foundation Day of the Workers' Party of Korea",
-   "local_name": "조선로동당창건일"
-  },
-  {
-   "date": "2025-11-16",
-   "name": "Mother's Day",
-   "local_name": "어머니날"
-  },
-  {
-   "date": "2025-12-27",
-   "name": "Socialist Constitution Day",
-   "local_name": "사회주의헌법절"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -335,6 +225,116 @@
   },
   {
    "date": "2027-12-27",
+   "name": "Socialist Constitution Day",
+   "local_name": "사회주의헌법절"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "양력설"
+  },
+  {
+   "date": "2028-01-27",
+   "name": "Korean New Year",
+   "local_name": "설명절"
+  },
+  {
+   "date": "2028-02-08",
+   "name": "Founding Day of the Korean People's Army",
+   "local_name": "조선인민군창건일"
+  },
+  {
+   "date": "2028-02-10",
+   "name": "Daeboreum",
+   "local_name": "대보름"
+  },
+  {
+   "date": "2028-02-16",
+   "name": "Day of the Shining Star",
+   "local_name": "광명성절"
+  },
+  {
+   "date": "2028-02-17",
+   "name": "Day of the Shining Star",
+   "local_name": "광명성절"
+  },
+  {
+   "date": "2028-03-08",
+   "name": "International Women's Day",
+   "local_name": "국제부녀절"
+  },
+  {
+   "date": "2028-04-04",
+   "name": "Cheongmyeong Festival",
+   "local_name": "청명"
+  },
+  {
+   "date": "2028-04-15",
+   "name": "Day of the Sun",
+   "local_name": "태양절"
+  },
+  {
+   "date": "2028-04-16",
+   "name": "Day of the Sun",
+   "local_name": "태양절"
+  },
+  {
+   "date": "2028-04-25",
+   "name": "Founding Day of the Korean People's Revolutionary Army",
+   "local_name": "조선인민혁명군 창건일"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "International Workers' Day",
+   "local_name": "전세계근로자들의 국제적명절"
+  },
+  {
+   "date": "2028-06-06",
+   "name": "Foundation Day of the Korean Children's Union",
+   "local_name": "조선소년단 창립절"
+  },
+  {
+   "date": "2028-07-27",
+   "name": "Day of Victory in the Great Fatherland Liberation War",
+   "local_name": "조국해방전쟁승리기념일"
+  },
+  {
+   "date": "2028-08-15",
+   "name": "Liberation Day",
+   "local_name": "조국해방절"
+  },
+  {
+   "date": "2028-08-25",
+   "name": "Day of Songun",
+   "local_name": "선군절"
+  },
+  {
+   "date": "2028-08-28",
+   "name": "Youth Day",
+   "local_name": "청년절"
+  },
+  {
+   "date": "2028-09-09",
+   "name": "Founding Day of the DPRK",
+   "local_name": "조선민주주의인민공화국창건일"
+  },
+  {
+   "date": "2028-10-03",
+   "name": "Chuseok",
+   "local_name": "추석"
+  },
+  {
+   "date": "2028-10-10",
+   "name": "Foundation Day of the Workers' Party of Korea",
+   "local_name": "조선로동당창건일"
+  },
+  {
+   "date": "2028-11-16",
+   "name": "Mother's Day",
+   "local_name": "어머니날"
+  },
+  {
+   "date": "2028-12-27",
    "name": "Socialist Constitution Day",
    "local_name": "사회주의헌법절"
   }

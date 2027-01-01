@@ -5,73 +5,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Nouvel an"
-  },
-  {
-   "date": "2025-01-04",
-   "name": "Martyrs' Day",
-   "local_name": "Martyrs de l'indépendance"
-  },
-  {
-   "date": "2025-01-16",
-   "name": "National Hero Laurent Désiré Kabila Day",
-   "local_name": "Journée du héros national Laurent Désiré Kabila"
-  },
-  {
-   "date": "2025-01-17",
-   "name": "National Hero Patrice Emery Lumumba Day",
-   "local_name": "Journée du héros national Patrice Emery Lumumba"
-  },
-  {
-   "date": "2025-04-05",
-   "name": "Day of the Struggle of Simon Kimbangu and African Consciousness (observed)",
-   "local_name": "Journée du combat de Simon Kimbangu et de la conscience africaine (observé)"
-  },
-  {
-   "date": "2025-04-06",
-   "name": "Day of the Struggle of Simon Kimbangu and African Consciousness",
-   "local_name": "Journée du combat de Simon Kimbangu et de la conscience africaine"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "Labor Day",
-   "local_name": "Fête du travail"
-  },
-  {
-   "date": "2025-05-17",
-   "name": "Revolution and Armed Forces Day",
-   "local_name": "Journée de la Révolution et des Forces Armées"
-  },
-  {
-   "date": "2025-06-30",
-   "name": "Independence Day",
-   "local_name": "Journée de l'indépendance"
-  },
-  {
-   "date": "2025-08-01",
-   "name": "Parents' Day",
-   "local_name": "Fête des parents"
-  },
-  {
-   "date": "2025-08-02",
-   "name": "Congolese Genocide Memorial Day",
-   "local_name": "Journée commémorative du génocide Congolais"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Christmas Day",
-   "local_name": "Noël"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -194,6 +134,66 @@
   },
   {
    "date": "2027-12-25",
+   "name": "Christmas Day",
+   "local_name": "Noël"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Nouvel an"
+  },
+  {
+   "date": "2028-01-04",
+   "name": "Martyrs' Day",
+   "local_name": "Martyrs de l'indépendance"
+  },
+  {
+   "date": "2028-01-15",
+   "name": "National Hero Laurent Désiré Kabila Day (observed)",
+   "local_name": "Journée du héros national Laurent Désiré Kabila (observé)"
+  },
+  {
+   "date": "2028-01-16",
+   "name": "National Hero Laurent Désiré Kabila Day",
+   "local_name": "Journée du héros national Laurent Désiré Kabila"
+  },
+  {
+   "date": "2028-01-17",
+   "name": "National Hero Patrice Emery Lumumba Day",
+   "local_name": "Journée du héros national Patrice Emery Lumumba"
+  },
+  {
+   "date": "2028-04-06",
+   "name": "Day of the Struggle of Simon Kimbangu and African Consciousness",
+   "local_name": "Journée du combat de Simon Kimbangu et de la conscience africaine"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "Labor Day",
+   "local_name": "Fête du travail"
+  },
+  {
+   "date": "2028-05-17",
+   "name": "Revolution and Armed Forces Day",
+   "local_name": "Journée de la Révolution et des Forces Armées"
+  },
+  {
+   "date": "2028-06-30",
+   "name": "Independence Day",
+   "local_name": "Journée de l'indépendance"
+  },
+  {
+   "date": "2028-08-01",
+   "name": "Parents' Day",
+   "local_name": "Fête des parents"
+  },
+  {
+   "date": "2028-08-02",
+   "name": "Congolese Genocide Memorial Day",
+   "local_name": "Journée commémorative du génocide Congolais"
+  },
+  {
+   "date": "2028-12-25",
    "name": "Christmas Day",
    "local_name": "Noël"
   }

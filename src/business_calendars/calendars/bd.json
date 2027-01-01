@@ -6,98 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-02-15",
-   "name": "Shab-e-Barat",
-   "local_name": "শবে বরাত"
-  },
-  {
-   "date": "2025-02-21",
-   "name": "Shaheed Day and International Mother Language Day",
-   "local_name": "শহীদ দিবস ও আন্তর্জাতিক মাতৃভাষা দিবস"
-  },
-  {
-   "date": "2025-03-26",
-   "name": "Independence Day",
-   "local_name": "স্বাধীনতা দিবস"
-  },
-  {
-   "date": "2025-03-28",
-   "name": "Jumu'atul-Wida; Shab-e-Qadr",
-   "local_name": "জুমাতুল বিদা; শবে কদর"
-  },
-  {
-   "date": "2025-03-31",
-   "name": "Eid-ul-Fitr",
-   "local_name": "ঈদুল ফিতর"
-  },
-  {
-   "date": "2025-04-01",
-   "name": "Eid-ul-Fitr",
-   "local_name": "ঈদুল ফিতর"
-  },
-  {
-   "date": "2025-04-02",
-   "name": "Eid-ul-Fitr",
-   "local_name": "ঈদুল ফিতর"
-  },
-  {
-   "date": "2025-04-14",
-   "name": "Pohela Boishakh",
-   "local_name": "পহেলা বৈশাখ"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "May Day",
-   "local_name": "মে দিবস"
-  },
-  {
-   "date": "2025-06-07",
-   "name": "Eid-ul-Adha",
-   "local_name": "ঈদুল আজহা"
-  },
-  {
-   "date": "2025-06-08",
-   "name": "Eid-ul-Adha",
-   "local_name": "ঈদুল আজহা"
-  },
-  {
-   "date": "2025-06-09",
-   "name": "Eid-ul-Adha",
-   "local_name": "ঈদুল আজহা"
-  },
-  {
-   "date": "2025-07-06",
-   "name": "Ashura",
-   "local_name": "আশুরা"
-  },
-  {
-   "date": "2025-08-05",
-   "name": "July Mass Uprising Day",
-   "local_name": "জুলাই গণ-অভ্যুত্থান দিবস"
-  },
-  {
-   "date": "2025-09-06",
-   "name": "Eid-e-Miladunnabi",
-   "local_name": "ঈদে মিলাদুন্নবী"
-  },
-  {
-   "date": "2025-12-16",
-   "name": "Victory Day",
-   "local_name": "বিজয় দিবস"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Christmas Day",
-   "local_name": "বড়দিন"
-  },
   {
    "date": "2026-02-04",
    "name": "Shab-e-Barat",
@@ -285,6 +200,101 @@
   },
   {
    "date": "2027-12-25",
+   "name": "Christmas Day",
+   "local_name": "বড়দিন"
+  },
+  {
+   "date": "2028-01-13",
+   "name": "Shab-e-Barat (estimated)",
+   "local_name": "শবে বরাত (আনুমানিক)"
+  },
+  {
+   "date": "2028-02-21",
+   "name": "Shaheed Day and International Mother Language Day",
+   "local_name": "শহীদ দিবস ও আন্তর্জাতিক মাতৃভাষা দিবস"
+  },
+  {
+   "date": "2028-02-24",
+   "name": "Shab-e-Qadr (estimated)",
+   "local_name": "শবে কদর (আনুমানিক)"
+  },
+  {
+   "date": "2028-02-25",
+   "name": "Jumu'atul-Wida (estimated)",
+   "local_name": "জুমাতুল বিদা (আনুমানিক)"
+  },
+  {
+   "date": "2028-02-27",
+   "name": "Eid-ul-Fitr (estimated)",
+   "local_name": "ঈদুল ফিতর (আনুমানিক)"
+  },
+  {
+   "date": "2028-02-28",
+   "name": "Eid-ul-Fitr (estimated)",
+   "local_name": "ঈদুল ফিতর (আনুমানিক)"
+  },
+  {
+   "date": "2028-02-29",
+   "name": "Eid-ul-Fitr (estimated)",
+   "local_name": "ঈদুল ফিতর (আনুমানিক)"
+  },
+  {
+   "date": "2028-03-26",
+   "name": "Independence Day",
+   "local_name": "স্বাধীনতা দিবস"
+  },
+  {
+   "date": "2028-04-14",
+   "name": "Pohela Boishakh",
+   "local_name": "পহেলা বৈশাখ"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "May Day",
+   "local_name": "মে দিবস"
+  },
+  {
+   "date": "2028-05-06",
+   "name": "Eid-ul-Adha (estimated)",
+   "local_name": "ঈদুল আজহা (আনুমানিক)"
+  },
+  {
+   "date": "2028-05-07",
+   "name": "Eid-ul-Adha (estimated)",
+   "local_name": "ঈদুল আজহা (আনুমানিক)"
+  },
+  {
+   "date": "2028-05-08",
+   "name": "Eid-ul-Adha (estimated)",
+   "local_name": "ঈদুল আজহা (আনুমানিক)"
+  },
+  {
+   "date": "2028-06-04",
+   "name": "Ashura (estimated)",
+   "local_name": "আশুরা (আনুমানিক)"
+  },
+  {
+   "date": "2028-08-04",
+   "name": "Eid-e-Miladunnabi (estimated)",
+   "local_name": "ঈদে মিলাদুন্নবী (আনুমানিক)"
+  },
+  {
+   "date": "2028-08-05",
+   "name": "July Mass Uprising Day",
+   "local_name": "জুলাই গণ-অভ্যুত্থান দিবস"
+  },
+  {
+   "date": "2028-11-07",
+   "name": "National Revolution and Solidarity Day",
+   "local_name": "জাতীয় বিপ্লব ও সংহতি দিবস"
+  },
+  {
+   "date": "2028-12-16",
+   "name": "Victory Day",
+   "local_name": "বিজয় দিবস"
+  },
+  {
+   "date": "2028-12-25",
    "name": "Christmas Day",
    "local_name": "বড়দিন"
   }

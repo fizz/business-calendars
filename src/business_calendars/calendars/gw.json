@@ -6,68 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Ano Novo"
-  },
-  {
-   "date": "2025-01-20",
-   "name": "National Heroes' Day",
-   "local_name": "Dia dos Heróis Nacionais"
-  },
-  {
-   "date": "2025-01-23",
-   "name": "Day of the Beginning of the Armed Struggle",
-   "local_name": "Dia do Início da Luta Armada"
-  },
-  {
-   "date": "2025-03-08",
-   "name": "International Women's Day",
-   "local_name": "Dia Internacional da Mulher"
-  },
-  {
-   "date": "2025-03-30",
-   "name": "Eid al-Fitr",
-   "local_name": "Korité"
-  },
-  {
-   "date": "2025-04-20",
-   "name": "Easter Sunday",
-   "local_name": "Páscoa"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "Worker's Day",
-   "local_name": "Dia do Trabalhador"
-  },
-  {
-   "date": "2025-06-06",
-   "name": "Eid al-Adha",
-   "local_name": "Tabaski"
-  },
-  {
-   "date": "2025-08-03",
-   "name": "Pidjiguiti Day",
-   "local_name": "Dia de Pidjiguiti"
-  },
-  {
-   "date": "2025-09-24",
-   "name": "Independence Day",
-   "local_name": "Dia da Independência"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Christmas Day",
-   "local_name": "Dia de Natal"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -175,6 +120,61 @@
   },
   {
    "date": "2027-12-25",
+   "name": "Christmas Day",
+   "local_name": "Dia de Natal"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Ano Novo"
+  },
+  {
+   "date": "2028-01-20",
+   "name": "National Heroes' Day",
+   "local_name": "Dia dos Heróis Nacionais"
+  },
+  {
+   "date": "2028-01-23",
+   "name": "Day of the Beginning of the Armed Struggle",
+   "local_name": "Dia do Início da Luta Armada"
+  },
+  {
+   "date": "2028-02-26",
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "Korité (prevista)"
+  },
+  {
+   "date": "2028-03-08",
+   "name": "International Women's Day",
+   "local_name": "Dia Internacional da Mulher"
+  },
+  {
+   "date": "2028-04-16",
+   "name": "Easter Sunday",
+   "local_name": "Páscoa"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "Worker's Day",
+   "local_name": "Dia do Trabalhador"
+  },
+  {
+   "date": "2028-05-05",
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "Tabaski (prevista)"
+  },
+  {
+   "date": "2028-08-03",
+   "name": "Pidjiguiti Day",
+   "local_name": "Dia de Pidjiguiti"
+  },
+  {
+   "date": "2028-09-24",
+   "name": "Independence Day",
+   "local_name": "Dia da Independência"
+  },
+  {
+   "date": "2028-12-25",
    "name": "Christmas Day",
    "local_name": "Dia de Natal"
   }

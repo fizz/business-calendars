@@ -6,83 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Nowy Rok"
-  },
-  {
-   "date": "2025-01-06",
-   "name": "Epiphany",
-   "local_name": "Święto Trzech Króli"
-  },
-  {
-   "date": "2025-04-20",
-   "name": "Easter Sunday",
-   "local_name": "Niedziela Wielkanocna"
-  },
-  {
-   "date": "2025-04-21",
-   "name": "Easter Monday",
-   "local_name": "Poniedziałek Wielkanocny"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "National Day",
-   "local_name": "Święto Państwowe"
-  },
-  {
-   "date": "2025-05-03",
-   "name": "National Day of the Third of May",
-   "local_name": "Święto Narodowe Trzeciego Maja"
-  },
-  {
-   "date": "2025-06-08",
-   "name": "Pentecost",
-   "local_name": "Zielone Świątki"
-  },
-  {
-   "date": "2025-06-19",
-   "name": "Corpus Christi",
-   "local_name": "Dzień Bożego Ciała"
-  },
-  {
-   "date": "2025-08-15",
-   "name": "Assumption Day",
-   "local_name": "Wniebowzięcie Najświętszej Marii Panny"
-  },
-  {
-   "date": "2025-11-01",
-   "name": "All Saints' Day",
-   "local_name": "Uroczystość Wszystkich Świętych"
-  },
-  {
-   "date": "2025-11-11",
-   "name": "National Independence Day",
-   "local_name": "Narodowe Święto Niepodległości"
-  },
-  {
-   "date": "2025-12-24",
-   "name": "Christmas Eve",
-   "local_name": "Wigilia Bożego Narodzenia"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Christmas Day",
-   "local_name": "Boże Narodzenie (pierwszy dzień)"
-  },
-  {
-   "date": "2025-12-26",
-   "name": "Second Day of Christmas",
-   "local_name": "Boże Narodzenie (drugi dzień)"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -220,6 +150,76 @@
   },
   {
    "date": "2027-12-26",
+   "name": "Second Day of Christmas",
+   "local_name": "Boże Narodzenie (drugi dzień)"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Nowy Rok"
+  },
+  {
+   "date": "2028-01-06",
+   "name": "Epiphany",
+   "local_name": "Święto Trzech Króli"
+  },
+  {
+   "date": "2028-04-16",
+   "name": "Easter Sunday",
+   "local_name": "Niedziela Wielkanocna"
+  },
+  {
+   "date": "2028-04-17",
+   "name": "Easter Monday",
+   "local_name": "Poniedziałek Wielkanocny"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "National Day",
+   "local_name": "Święto Państwowe"
+  },
+  {
+   "date": "2028-05-03",
+   "name": "National Day of the Third of May",
+   "local_name": "Święto Narodowe Trzeciego Maja"
+  },
+  {
+   "date": "2028-06-04",
+   "name": "Pentecost",
+   "local_name": "Zielone Świątki"
+  },
+  {
+   "date": "2028-06-15",
+   "name": "Corpus Christi",
+   "local_name": "Dzień Bożego Ciała"
+  },
+  {
+   "date": "2028-08-15",
+   "name": "Assumption Day",
+   "local_name": "Wniebowzięcie Najświętszej Marii Panny"
+  },
+  {
+   "date": "2028-11-01",
+   "name": "All Saints' Day",
+   "local_name": "Uroczystość Wszystkich Świętych"
+  },
+  {
+   "date": "2028-11-11",
+   "name": "National Independence Day",
+   "local_name": "Narodowe Święto Niepodległości"
+  },
+  {
+   "date": "2028-12-24",
+   "name": "Christmas Eve",
+   "local_name": "Wigilia Bożego Narodzenia"
+  },
+  {
+   "date": "2028-12-25",
+   "name": "Christmas Day",
+   "local_name": "Boże Narodzenie (pierwszy dzień)"
+  },
+  {
+   "date": "2028-12-26",
    "name": "Second Day of Christmas",
    "local_name": "Boże Narodzenie (drugi dzień)"
   }

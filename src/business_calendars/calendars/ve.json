@@ -5,98 +5,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Año Nuevo"
-  },
-  {
-   "date": "2025-03-03",
-   "name": "Carnival Monday",
-   "local_name": "Lunes de Carnaval"
-  },
-  {
-   "date": "2025-03-04",
-   "name": "Carnival Tuesday",
-   "local_name": "Martes de Carnaval"
-  },
-  {
-   "date": "2025-04-17",
-   "name": "Maundy Thursday",
-   "local_name": "Jueves Santo"
-  },
-  {
-   "date": "2025-04-18",
-   "name": "Good Friday",
-   "local_name": "Viernes Santo"
-  },
-  {
-   "date": "2025-04-19",
-   "name": "Declaration of Independence",
-   "local_name": "Declaración de la Independencia"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "International Worker's Day",
-   "local_name": "Dia Mundial del Trabajador"
-  },
-  {
-   "date": "2025-05-15",
-   "name": "Family Day",
-   "local_name": "Día de la Familia"
-  },
-  {
-   "date": "2025-06-24",
-   "name": "Battle of Carabobo",
-   "local_name": "Batalla de Carabobo"
-  },
-  {
-   "date": "2025-07-05",
-   "name": "Independence Day",
-   "local_name": "Día de la Independencia"
-  },
-  {
-   "date": "2025-07-24",
-   "name": "Birthday of Simon Bolivar",
-   "local_name": "Natalicio de Simón Bolívar"
-  },
-  {
-   "date": "2025-10-12",
-   "name": "Day of Indigenous Resistance",
-   "local_name": "Día de la Resistencia Indígena"
-  },
-  {
-   "date": "2025-10-19",
-   "name": "Canonization of José Gregorio Hernández and Mother Carmen Rendiles",
-   "local_name": "Canonización de José Gregorio Hernández y la Madre Carmen Rendiles"
-  },
-  {
-   "date": "2025-10-20",
-   "name": "Canonization of José Gregorio Hernández and Mother Carmen Rendiles",
-   "local_name": "Canonización de José Gregorio Hernández y la Madre Carmen Rendiles"
-  },
-  {
-   "date": "2025-12-24",
-   "name": "Christmas Eve",
-   "local_name": "Nochebuena"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Christmas Day",
-   "local_name": "Día de Navidad"
-  },
-  {
-   "date": "2025-12-31",
-   "name": "New Year's Eve",
-   "local_name": "Fiesta de Fin de Año"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -244,6 +159,81 @@
   },
   {
    "date": "2027-12-31",
+   "name": "New Year's Eve",
+   "local_name": "Fiesta de Fin de Año"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Año Nuevo"
+  },
+  {
+   "date": "2028-02-28",
+   "name": "Carnival Monday",
+   "local_name": "Lunes de Carnaval"
+  },
+  {
+   "date": "2028-02-29",
+   "name": "Carnival Tuesday",
+   "local_name": "Martes de Carnaval"
+  },
+  {
+   "date": "2028-04-13",
+   "name": "Maundy Thursday",
+   "local_name": "Jueves Santo"
+  },
+  {
+   "date": "2028-04-14",
+   "name": "Good Friday",
+   "local_name": "Viernes Santo"
+  },
+  {
+   "date": "2028-04-19",
+   "name": "Declaration of Independence",
+   "local_name": "Declaración de la Independencia"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "International Worker's Day",
+   "local_name": "Dia Mundial del Trabajador"
+  },
+  {
+   "date": "2028-05-15",
+   "name": "Family Day",
+   "local_name": "Día de la Familia"
+  },
+  {
+   "date": "2028-06-24",
+   "name": "Battle of Carabobo",
+   "local_name": "Batalla de Carabobo"
+  },
+  {
+   "date": "2028-07-05",
+   "name": "Independence Day",
+   "local_name": "Día de la Independencia"
+  },
+  {
+   "date": "2028-07-24",
+   "name": "Birthday of Simon Bolivar",
+   "local_name": "Natalicio de Simón Bolívar"
+  },
+  {
+   "date": "2028-10-12",
+   "name": "Day of Indigenous Resistance",
+   "local_name": "Día de la Resistencia Indígena"
+  },
+  {
+   "date": "2028-12-24",
+   "name": "Christmas Eve",
+   "local_name": "Nochebuena"
+  },
+  {
+   "date": "2028-12-25",
+   "name": "Christmas Day",
+   "local_name": "Día de Navidad"
+  },
+  {
+   "date": "2028-12-31",
    "name": "New Year's Eve",
    "local_name": "Fiesta de Fin de Año"
   }

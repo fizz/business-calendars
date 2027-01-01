@@ -6,78 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Anul Nou"
-  },
-  {
-   "date": "2025-01-07",
-   "name": "Christmas Day (by old style)",
-   "local_name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
-  },
-  {
-   "date": "2025-01-08",
-   "name": "Christmas Day (by old style)",
-   "local_name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
-  },
-  {
-   "date": "2025-03-08",
-   "name": "International Women's Day",
-   "local_name": "Ziua internațională a femeii"
-  },
-  {
-   "date": "2025-04-20",
-   "name": "Easter",
-   "local_name": "Paștele"
-  },
-  {
-   "date": "2025-04-21",
-   "name": "Easter",
-   "local_name": "Paștele"
-  },
-  {
-   "date": "2025-04-28",
-   "name": "Day of Rejoicing",
-   "local_name": "Paștele blajinilor"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "International Workers' Solidarity Day",
-   "local_name": "Ziua internațională a solidarității oamenilor muncii"
-  },
-  {
-   "date": "2025-05-09",
-   "name": "Europe Day; Victory Day and Commemoration of the heroes fallen for Independence of Fatherland",
-   "local_name": "Ziua Europei; Ziua Victoriei și a comemorării eroilor căzuți pentru Independența Patriei"
-  },
-  {
-   "date": "2025-06-01",
-   "name": "International Children's Day",
-   "local_name": "Ziua Ocrotirii Copilului"
-  },
-  {
-   "date": "2025-08-27",
-   "name": "Republic of Moldova Independence Day",
-   "local_name": "Ziua independenței Republicii Moldova"
-  },
-  {
-   "date": "2025-08-31",
-   "name": "National Language Day",
-   "local_name": "Limba noastră"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Christmas Day (by new style)",
-   "local_name": "Nașterea lui Iisus Hristos (Crăciunul pe stil nou)"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -205,6 +140,71 @@
   },
   {
    "date": "2027-12-25",
+   "name": "Christmas Day (by new style)",
+   "local_name": "Nașterea lui Iisus Hristos (Crăciunul pe stil nou)"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Anul Nou"
+  },
+  {
+   "date": "2028-01-07",
+   "name": "Christmas Day (by old style)",
+   "local_name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+  },
+  {
+   "date": "2028-01-08",
+   "name": "Christmas Day (by old style)",
+   "local_name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+  },
+  {
+   "date": "2028-03-08",
+   "name": "International Women's Day",
+   "local_name": "Ziua internațională a femeii"
+  },
+  {
+   "date": "2028-04-16",
+   "name": "Easter",
+   "local_name": "Paștele"
+  },
+  {
+   "date": "2028-04-17",
+   "name": "Easter",
+   "local_name": "Paștele"
+  },
+  {
+   "date": "2028-04-24",
+   "name": "Day of Rejoicing",
+   "local_name": "Paștele blajinilor"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "International Workers' Solidarity Day",
+   "local_name": "Ziua internațională a solidarității oamenilor muncii"
+  },
+  {
+   "date": "2028-05-09",
+   "name": "Europe Day; Victory Day and Commemoration of the heroes fallen for Independence of Fatherland",
+   "local_name": "Ziua Europei; Ziua Victoriei și a comemorării eroilor căzuți pentru Independența Patriei"
+  },
+  {
+   "date": "2028-06-01",
+   "name": "International Children's Day",
+   "local_name": "Ziua Ocrotirii Copilului"
+  },
+  {
+   "date": "2028-08-27",
+   "name": "Republic of Moldova Independence Day",
+   "local_name": "Ziua independenței Republicii Moldova"
+  },
+  {
+   "date": "2028-08-31",
+   "name": "National Language Day",
+   "local_name": "Limba noastră"
+  },
+  {
+   "date": "2028-12-25",
    "name": "Christmas Day (by new style)",
    "local_name": "Nașterea lui Iisus Hristos (Crăciunul pe stil nou)"
   }

@@ -6,88 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-02-17",
-   "name": "Anniversary of the February 17 Revolution",
-   "local_name": "ثورة 17 فبراير"
-  },
-  {
-   "date": "2025-03-31",
-   "name": "Eid al-Fitr",
-   "local_name": "عيد الفطر"
-  },
-  {
-   "date": "2025-04-01",
-   "name": "Eid al-Fitr",
-   "local_name": "عيد الفطر"
-  },
-  {
-   "date": "2025-04-02",
-   "name": "Eid al-Fitr",
-   "local_name": "عيد الفطر"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "Labor Day",
-   "local_name": "عيد العمال"
-  },
-  {
-   "date": "2025-06-05",
-   "name": "Day of Arafah",
-   "local_name": "يوم عرفة"
-  },
-  {
-   "date": "2025-06-06",
-   "name": "Eid al-Adha",
-   "local_name": "عيد الأضحى"
-  },
-  {
-   "date": "2025-06-07",
-   "name": "Eid al-Adha",
-   "local_name": "عيد الأضحى"
-  },
-  {
-   "date": "2025-06-08",
-   "name": "Eid al-Adha",
-   "local_name": "عيد الأضحى"
-  },
-  {
-   "date": "2025-06-26",
-   "name": "Islamic New Year Day",
-   "local_name": "عيد رأس السنة الهجرية"
-  },
-  {
-   "date": "2025-08-14",
-   "name": "National Environmental Sanitation Day",
-   "local_name": "يوم وطني للإصحاح البيئي"
-  },
-  {
-   "date": "2025-09-04",
-   "name": "Prophet's Birthday (estimated)",
-   "local_name": "ذكرى المولد النبوي الشريف (تقديري)"
-  },
-  {
-   "date": "2025-09-16",
-   "name": "Martyrs' Day",
-   "local_name": "يوم الشهيد"
-  },
-  {
-   "date": "2025-10-23",
-   "name": "Liberation Day",
-   "local_name": "يوم التحرير"
-  },
-  {
-   "date": "2025-12-24",
-   "name": "Independence Day",
-   "local_name": "عيد الاستقلال"
-  },
   {
    "date": "2026-02-17",
    "name": "Anniversary of the February 17 Revolution",
@@ -230,6 +155,81 @@
   },
   {
    "date": "2027-12-24",
+   "name": "Independence Day",
+   "local_name": "عيد الاستقلال"
+  },
+  {
+   "date": "2028-02-17",
+   "name": "Anniversary of the February 17 Revolution",
+   "local_name": "ثورة 17 فبراير"
+  },
+  {
+   "date": "2028-02-26",
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "عيد الفطر (تقديري)"
+  },
+  {
+   "date": "2028-02-27",
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "عيد الفطر (تقديري)"
+  },
+  {
+   "date": "2028-02-28",
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "عيد الفطر (تقديري)"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "Labor Day",
+   "local_name": "عيد العمال"
+  },
+  {
+   "date": "2028-05-04",
+   "name": "Day of Arafah (estimated)",
+   "local_name": "يوم عرفة (تقديري)"
+  },
+  {
+   "date": "2028-05-05",
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "عيد الأضحى (تقديري)"
+  },
+  {
+   "date": "2028-05-06",
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "عيد الأضحى (تقديري)"
+  },
+  {
+   "date": "2028-05-07",
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "عيد الأضحى (تقديري)"
+  },
+  {
+   "date": "2028-05-25",
+   "name": "Islamic New Year Day (estimated)",
+   "local_name": "عيد رأس السنة الهجرية (تقديري)"
+  },
+  {
+   "date": "2028-08-03",
+   "name": "Prophet's Birthday (estimated)",
+   "local_name": "ذكرى المولد النبوي الشريف (تقديري)"
+  },
+  {
+   "date": "2028-08-14",
+   "name": "National Environmental Sanitation Day",
+   "local_name": "يوم وطني للإصحاح البيئي"
+  },
+  {
+   "date": "2028-09-16",
+   "name": "Martyrs' Day",
+   "local_name": "يوم الشهيد"
+  },
+  {
+   "date": "2028-10-23",
+   "name": "Liberation Day",
+   "local_name": "يوم التحرير"
+  },
+  {
+   "date": "2028-12-24",
    "name": "Independence Day",
    "local_name": "عيد الاستقلال"
   }

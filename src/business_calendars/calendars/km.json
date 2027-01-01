@@ -6,83 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Jour de l'an"
-  },
-  {
-   "date": "2025-01-27",
-   "name": "Isra' and Mi'raj (estimated)",
-   "local_name": "Miradj (estimé)"
-  },
-  {
-   "date": "2025-01-30",
-   "name": "Election Partial Day Holiday",
-   "local_name": "Journée chômée partielle d'élection"
-  },
-  {
-   "date": "2025-03-18",
-   "name": "Cheikh al Maarouf Day",
-   "local_name": "Journée Cheikh Al Maarouf"
-  },
-  {
-   "date": "2025-03-30",
-   "name": "Eid al-Fitr (estimated)",
-   "local_name": "Id-El-Fitr (estimé)"
-  },
-  {
-   "date": "2025-03-31",
-   "name": "Eid al-Fitr (estimated)",
-   "local_name": "Id-El-Fitr (estimé)"
-  },
-  {
-   "date": "2025-04-01",
-   "name": "Eid al-Fitr (estimated)",
-   "local_name": "Id-El-Fitr (estimé)"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "International Labor Day",
-   "local_name": "Fête internationale du Travail"
-  },
-  {
-   "date": "2025-06-06",
-   "name": "Eid al-Adha (estimated)",
-   "local_name": "Id-El-Kabir (estimé)"
-  },
-  {
-   "date": "2025-06-07",
-   "name": "Eid al-Adha (estimated)",
-   "local_name": "Id-El-Kabir (estimé)"
-  },
-  {
-   "date": "2025-06-26",
-   "name": "Islamic New Year (estimated)",
-   "local_name": "Premier jour de l'an musulman (estimé)"
-  },
-  {
-   "date": "2025-07-06",
-   "name": "Independence Day",
-   "local_name": "Fête de l'Indépendance"
-  },
-  {
-   "date": "2025-09-04",
-   "name": "Prophet's Birthday (estimated)",
-   "local_name": "Jour de la Naissance du Prophète Muhammad (estimé)"
-  },
-  {
-   "date": "2025-11-12",
-   "name": "Maore Day",
-   "local_name": "Journée Maoré"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -210,6 +140,71 @@
   },
   {
    "date": "2027-11-12",
+   "name": "Day of the Admission of the Comoros to the United Nations",
+   "local_name": "Jour de l'Admission des Comores aux Nations Unies"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Jour de l'an"
+  },
+  {
+   "date": "2028-02-17",
+   "name": "National Reconciliation Day",
+   "local_name": "Jour de la Réconciliation nationale"
+  },
+  {
+   "date": "2028-02-26",
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "Id-El-Fitr (estimé)"
+  },
+  {
+   "date": "2028-02-27",
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "Id-El-Fitr (estimé)"
+  },
+  {
+   "date": "2028-02-28",
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "Id-El-Fitr (estimé)"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "International Labor Day",
+   "local_name": "Fête internationale du Travail"
+  },
+  {
+   "date": "2028-05-05",
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "Id-El-Kabir (estimé)"
+  },
+  {
+   "date": "2028-05-06",
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "Id-El-Kabir (estimé)"
+  },
+  {
+   "date": "2028-05-25",
+   "name": "Islamic New Year (estimated)",
+   "local_name": "Premier jour de l'an musulman (estimé)"
+  },
+  {
+   "date": "2028-07-06",
+   "name": "Independence Day",
+   "local_name": "Fête de l'Indépendance"
+  },
+  {
+   "date": "2028-07-07",
+   "name": "Day after Independence Day",
+   "local_name": "Lendemain de la Fête d'Indépendance"
+  },
+  {
+   "date": "2028-08-03",
+   "name": "Prophet's Birthday (estimated)",
+   "local_name": "Jour de la Naissance du Prophète Muhammad (estimé)"
+  },
+  {
+   "date": "2028-11-12",
    "name": "Day of the Admission of the Comoros to the United Nations",
    "local_name": "Jour de l'Admission des Comores aux Nations Unies"
   }

@@ -6,98 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "رأس السنة الميلادية"
-  },
-  {
-   "date": "2025-03-20",
-   "name": "Independence Day",
-   "local_name": "عيد الاستقلال"
-  },
-  {
-   "date": "2025-03-30",
-   "name": "Eid al-Fitr (estimated)",
-   "local_name": "عيد الفطر (تقديري)"
-  },
-  {
-   "date": "2025-03-31",
-   "name": "Eid al-Fitr Holiday (estimated)",
-   "local_name": "عطلة عيد الفطر (تقديري)"
-  },
-  {
-   "date": "2025-04-01",
-   "name": "Eid al-Fitr Holiday (estimated)",
-   "local_name": "عطلة عيد الفطر (تقديري)"
-  },
-  {
-   "date": "2025-04-09",
-   "name": "Martyrs' Day",
-   "local_name": "عيد الشهداء"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "Labor Day",
-   "local_name": "عيد العمال"
-  },
-  {
-   "date": "2025-06-05",
-   "name": "Day of Arafah (estimated)",
-   "local_name": "يوم عرفة (تقديري)"
-  },
-  {
-   "date": "2025-06-06",
-   "name": "Eid al-Adha (estimated)",
-   "local_name": "عيد الأضحى (تقديري)"
-  },
-  {
-   "date": "2025-06-07",
-   "name": "Eid al-Adha Holiday (estimated)",
-   "local_name": "عطلة عيد الأضحى (تقديري)"
-  },
-  {
-   "date": "2025-06-08",
-   "name": "Eid al-Adha Holiday (estimated)",
-   "local_name": "عطلة عيد الأضحى (تقديري)"
-  },
-  {
-   "date": "2025-06-26",
-   "name": "Islamic New Year (estimated)",
-   "local_name": "رأس السنة الهجرية (تقديري)"
-  },
-  {
-   "date": "2025-07-25",
-   "name": "Republic Day",
-   "local_name": "عيد الجمهورية"
-  },
-  {
-   "date": "2025-08-13",
-   "name": "Women's Day",
-   "local_name": "عيد المرأة"
-  },
-  {
-   "date": "2025-09-04",
-   "name": "Prophet's Birthday (estimated)",
-   "local_name": "عيد المولد النبوي (تقديري)"
-  },
-  {
-   "date": "2025-10-15",
-   "name": "Evacuation Day",
-   "local_name": "عيد الجلاء"
-  },
-  {
-   "date": "2025-12-17",
-   "name": "Revolution Day",
-   "local_name": "عيد الثورة"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -260,6 +175,91 @@
   },
   {
    "date": "2027-12-17",
+   "name": "Revolution Day",
+   "local_name": "عيد الثورة"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "رأس السنة الميلادية"
+  },
+  {
+   "date": "2028-02-26",
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "عيد الفطر (تقديري)"
+  },
+  {
+   "date": "2028-02-27",
+   "name": "Eid al-Fitr Holiday (estimated)",
+   "local_name": "عطلة عيد الفطر (تقديري)"
+  },
+  {
+   "date": "2028-02-28",
+   "name": "Eid al-Fitr Holiday (estimated)",
+   "local_name": "عطلة عيد الفطر (تقديري)"
+  },
+  {
+   "date": "2028-03-20",
+   "name": "Independence Day",
+   "local_name": "عيد الاستقلال"
+  },
+  {
+   "date": "2028-04-09",
+   "name": "Martyrs' Day",
+   "local_name": "عيد الشهداء"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "Labor Day",
+   "local_name": "عيد العمال"
+  },
+  {
+   "date": "2028-05-04",
+   "name": "Day of Arafah (estimated)",
+   "local_name": "يوم عرفة (تقديري)"
+  },
+  {
+   "date": "2028-05-05",
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "عيد الأضحى (تقديري)"
+  },
+  {
+   "date": "2028-05-06",
+   "name": "Eid al-Adha Holiday (estimated)",
+   "local_name": "عطلة عيد الأضحى (تقديري)"
+  },
+  {
+   "date": "2028-05-07",
+   "name": "Eid al-Adha Holiday (estimated)",
+   "local_name": "عطلة عيد الأضحى (تقديري)"
+  },
+  {
+   "date": "2028-05-25",
+   "name": "Islamic New Year (estimated)",
+   "local_name": "رأس السنة الهجرية (تقديري)"
+  },
+  {
+   "date": "2028-07-25",
+   "name": "Republic Day",
+   "local_name": "عيد الجمهورية"
+  },
+  {
+   "date": "2028-08-03",
+   "name": "Prophet's Birthday (estimated)",
+   "local_name": "عيد المولد النبوي (تقديري)"
+  },
+  {
+   "date": "2028-08-13",
+   "name": "Women's Day",
+   "local_name": "عيد المرأة"
+  },
+  {
+   "date": "2028-10-15",
+   "name": "Evacuation Day",
+   "local_name": "عيد الجلاء"
+  },
+  {
+   "date": "2028-12-17",
    "name": "Revolution Day",
    "local_name": "عيد الثورة"
   }

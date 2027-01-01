@@ -6,33 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Neujahrstag"
-  },
-  {
-   "date": "2025-05-29",
-   "name": "Ascension Day",
-   "local_name": "Auffahrt"
-  },
-  {
-   "date": "2025-08-01",
-   "name": "National Day",
-   "local_name": "Nationalfeiertag"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Christmas Day",
-   "local_name": "Weihnachten"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -70,6 +50,26 @@
   },
   {
    "date": "2027-12-25",
+   "name": "Christmas Day",
+   "local_name": "Weihnachten"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Neujahrstag"
+  },
+  {
+   "date": "2028-05-25",
+   "name": "Ascension Day",
+   "local_name": "Auffahrt"
+  },
+  {
+   "date": "2028-08-01",
+   "name": "National Day",
+   "local_name": "Nationalfeiertag"
+  },
+  {
+   "date": "2028-12-25",
    "name": "Christmas Day",
    "local_name": "Weihnachten"
   }

@@ -6,93 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Año Nuevo"
-  },
-  {
-   "date": "2025-04-18",
-   "name": "Good Friday",
-   "local_name": "Viernes Santo"
-  },
-  {
-   "date": "2025-04-19",
-   "name": "Holy Saturday",
-   "local_name": "Sábado Santo"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "Labor Day",
-   "local_name": "Día Nacional del Trabajo"
-  },
-  {
-   "date": "2025-05-21",
-   "name": "Navy Day",
-   "local_name": "Día de las Glorias Navales"
-  },
-  {
-   "date": "2025-06-20",
-   "name": "National Indigenous Peoples Day",
-   "local_name": "Día Nacional de los Pueblos Indígenas"
-  },
-  {
-   "date": "2025-06-29",
-   "name": "Saint Peter and Saint Paul's Day",
-   "local_name": "San Pedro y San Pablo"
-  },
-  {
-   "date": "2025-07-16",
-   "name": "Our Lady of Mount Carmel",
-   "local_name": "Virgen del Carmen"
-  },
-  {
-   "date": "2025-08-15",
-   "name": "Assumption Day",
-   "local_name": "Asunción de la Virgen"
-  },
-  {
-   "date": "2025-09-18",
-   "name": "Independence Day",
-   "local_name": "Día de la Independencia"
-  },
-  {
-   "date": "2025-09-19",
-   "name": "Army Day",
-   "local_name": "Día de las Glorias del Ejército"
-  },
-  {
-   "date": "2025-10-12",
-   "name": "Meeting of Two Worlds' Day",
-   "local_name": "Día del Encuentro de dos Mundos"
-  },
-  {
-   "date": "2025-10-31",
-   "name": "Reformation Day",
-   "local_name": "Día Nacional de las Iglesias Evangélicas y Protestantes"
-  },
-  {
-   "date": "2025-11-01",
-   "name": "All Saints' Day",
-   "local_name": "Día de Todos los Santos"
-  },
-  {
-   "date": "2025-12-08",
-   "name": "Immaculate Conception",
-   "local_name": "La Inmaculada Concepción"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Christmas Day",
-   "local_name": "Navidad"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -255,6 +175,86 @@
   },
   {
    "date": "2027-12-25",
+   "name": "Christmas Day",
+   "local_name": "Navidad"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Año Nuevo"
+  },
+  {
+   "date": "2028-04-14",
+   "name": "Good Friday",
+   "local_name": "Viernes Santo"
+  },
+  {
+   "date": "2028-04-15",
+   "name": "Holy Saturday",
+   "local_name": "Sábado Santo"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "Labor Day",
+   "local_name": "Día Nacional del Trabajo"
+  },
+  {
+   "date": "2028-05-21",
+   "name": "Navy Day",
+   "local_name": "Día de las Glorias Navales"
+  },
+  {
+   "date": "2028-06-20",
+   "name": "National Indigenous Peoples Day",
+   "local_name": "Día Nacional de los Pueblos Indígenas"
+  },
+  {
+   "date": "2028-06-26",
+   "name": "Saint Peter and Saint Paul's Day",
+   "local_name": "San Pedro y San Pablo"
+  },
+  {
+   "date": "2028-07-16",
+   "name": "Our Lady of Mount Carmel",
+   "local_name": "Virgen del Carmen"
+  },
+  {
+   "date": "2028-08-15",
+   "name": "Assumption Day",
+   "local_name": "Asunción de la Virgen"
+  },
+  {
+   "date": "2028-09-18",
+   "name": "Independence Day",
+   "local_name": "Día de la Independencia"
+  },
+  {
+   "date": "2028-09-19",
+   "name": "Army Day",
+   "local_name": "Día de las Glorias del Ejército"
+  },
+  {
+   "date": "2028-10-09",
+   "name": "Meeting of Two Worlds' Day",
+   "local_name": "Día del Encuentro de dos Mundos"
+  },
+  {
+   "date": "2028-10-27",
+   "name": "Reformation Day",
+   "local_name": "Día Nacional de las Iglesias Evangélicas y Protestantes"
+  },
+  {
+   "date": "2028-11-01",
+   "name": "All Saints' Day",
+   "local_name": "Día de Todos los Santos"
+  },
+  {
+   "date": "2028-12-08",
+   "name": "Immaculate Conception",
+   "local_name": "La Inmaculada Concepción"
+  },
+  {
+   "date": "2028-12-25",
    "name": "Christmas Day",
    "local_name": "Navidad"
   }

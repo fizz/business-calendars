@@ -6,58 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-04-13",
-   "name": "Pesach",
-   "local_name": "פסח"
-  },
-  {
-   "date": "2025-04-19",
-   "name": "Seventh day of Pesach",
-   "local_name": "שביעי של פסח"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "Independence Day (observed)",
-   "local_name": "יום העצמאות (נצפה)"
-  },
-  {
-   "date": "2025-06-02",
-   "name": "Shavuot",
-   "local_name": "שבועות"
-  },
-  {
-   "date": "2025-09-23",
-   "name": "Rosh Hashanah",
-   "local_name": "ראש השנה"
-  },
-  {
-   "date": "2025-09-24",
-   "name": "Rosh Hashanah",
-   "local_name": "ראש השנה"
-  },
-  {
-   "date": "2025-10-02",
-   "name": "Yom Kippur",
-   "local_name": "יום כיפור"
-  },
-  {
-   "date": "2025-10-07",
-   "name": "Sukkot",
-   "local_name": "סוכות"
-  },
-  {
-   "date": "2025-10-14",
-   "name": "Simchat Torah / Shemini Atzeret",
-   "local_name": "שמחת תורה/שמיני עצרת"
-  },
   {
    "date": "2026-04-02",
    "name": "Pesach",
@@ -145,6 +100,51 @@
   },
   {
    "date": "2027-10-23",
+   "name": "Simchat Torah / Shemini Atzeret",
+   "local_name": "שמחת תורה/שמיני עצרת"
+  },
+  {
+   "date": "2028-04-11",
+   "name": "Pesach",
+   "local_name": "פסח"
+  },
+  {
+   "date": "2028-04-17",
+   "name": "Seventh day of Pesach",
+   "local_name": "שביעי של פסח"
+  },
+  {
+   "date": "2028-05-02",
+   "name": "Independence Day (observed)",
+   "local_name": "יום העצמאות (נצפה)"
+  },
+  {
+   "date": "2028-05-31",
+   "name": "Shavuot",
+   "local_name": "שבועות"
+  },
+  {
+   "date": "2028-09-21",
+   "name": "Rosh Hashanah",
+   "local_name": "ראש השנה"
+  },
+  {
+   "date": "2028-09-22",
+   "name": "Rosh Hashanah",
+   "local_name": "ראש השנה"
+  },
+  {
+   "date": "2028-09-30",
+   "name": "Yom Kippur",
+   "local_name": "יום כיפור"
+  },
+  {
+   "date": "2028-10-05",
+   "name": "Sukkot",
+   "local_name": "סוכות"
+  },
+  {
+   "date": "2028-10-12",
    "name": "Simchat Torah / Shemini Atzeret",
    "local_name": "שמחת תורה/שמיני עצרת"
   }

@@ -6,63 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Nova godina"
-  },
-  {
-   "date": "2025-01-02",
-   "name": "New Year's Day",
-   "local_name": "Nova godina"
-  },
-  {
-   "date": "2025-01-07",
-   "name": "Orthodox Christmas Day",
-   "local_name": "Božić (Pravoslavni)"
-  },
-  {
-   "date": "2025-03-30",
-   "name": "Eid al-Fitr (estimated)",
-   "local_name": "Ramazanski Bajram (procijenjeno)"
-  },
-  {
-   "date": "2025-04-18",
-   "name": "Orthodox Good Friday",
-   "local_name": "Veliki petak (Pravoslavni)"
-  },
-  {
-   "date": "2025-04-21",
-   "name": "Catholic Easter Monday",
-   "local_name": "Uskrsni ponedjeljak (Katolički)"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "International Labor Day",
-   "local_name": "Međunarodni praznik rada"
-  },
-  {
-   "date": "2025-05-02",
-   "name": "International Labor Day",
-   "local_name": "Međunarodni praznik rada"
-  },
-  {
-   "date": "2025-06-06",
-   "name": "Eid al-Adha (estimated)",
-   "local_name": "Kurban Bajram (procijenjeno)"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Catholic Christmas Day",
-   "local_name": "Božić (Katolički)"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -160,6 +110,56 @@
   },
   {
    "date": "2027-12-25",
+   "name": "Catholic Christmas Day",
+   "local_name": "Božić (Katolički)"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Nova godina"
+  },
+  {
+   "date": "2028-01-02",
+   "name": "New Year's Day",
+   "local_name": "Nova godina"
+  },
+  {
+   "date": "2028-01-07",
+   "name": "Orthodox Christmas Day",
+   "local_name": "Božić (Pravoslavni)"
+  },
+  {
+   "date": "2028-02-26",
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "Ramazanski Bajram (procijenjeno)"
+  },
+  {
+   "date": "2028-04-14",
+   "name": "Orthodox Good Friday",
+   "local_name": "Veliki petak (Pravoslavni)"
+  },
+  {
+   "date": "2028-04-17",
+   "name": "Catholic Easter Monday",
+   "local_name": "Uskrsni ponedjeljak (Katolički)"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "International Labor Day",
+   "local_name": "Međunarodni praznik rada"
+  },
+  {
+   "date": "2028-05-02",
+   "name": "International Labor Day",
+   "local_name": "Međunarodni praznik rada"
+  },
+  {
+   "date": "2028-05-05",
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "Kurban Bajram (procijenjeno)"
+  },
+  {
+   "date": "2028-12-25",
    "name": "Catholic Christmas Day",
    "local_name": "Božić (Katolički)"
   }

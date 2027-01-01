@@ -6,89 +6,21 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [
-  2027
+  2027,
+  2028
  ],
  "workdays": [
-  {
-   "date": "2025-01-04",
-   "name": "make-up workday"
-  },
   {
    "date": "2026-12-12",
    "name": "make-up workday"
   }
  ],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Yangi yil"
-  },
-  {
-   "date": "2025-01-02",
-   "name": "Day off (substituted from 01/04/2025)",
-   "local_name": "Dam olish kuni (04/01 2025 dan koʻchirilgan)"
-  },
-  {
-   "date": "2025-03-08",
-   "name": "Women's Day",
-   "local_name": "Xotin-qizlar kuni"
-  },
-  {
-   "date": "2025-03-10",
-   "name": "Women's Day (observed)",
-   "local_name": "Xotin-qizlar kuni (koʻchirilgan)"
-  },
-  {
-   "date": "2025-03-21",
-   "name": "Nowruz",
-   "local_name": "Navroʻz bayrami"
-  },
-  {
-   "date": "2025-03-30",
-   "name": "Eid al-Fitr",
-   "local_name": "Roʻza hayit"
-  },
-  {
-   "date": "2025-03-31",
-   "name": "Eid al-Fitr (observed)",
-   "local_name": "Roʻza hayit (koʻchirilgan)"
-  },
-  {
-   "date": "2025-05-09",
-   "name": "Day of Memory and Honor",
-   "local_name": "Xotira va qadrlash kuni"
-  },
-  {
-   "date": "2025-06-06",
-   "name": "Eid al-Adha",
-   "local_name": "Qurbon hayit"
-  },
-  {
-   "date": "2025-09-01",
-   "name": "Independence Day",
-   "local_name": "Mustaqillik kuni"
-  },
-  {
-   "date": "2025-10-01",
-   "name": "Teachers and Instructors Day",
-   "local_name": "Oʻqituvchi va murabbiylar kuni"
-  },
-  {
-   "date": "2025-12-08",
-   "name": "Constitution Day",
-   "local_name": "Oʻzbekiston Respublikasi Konstitutsiyasi kuni"
-  },
-  {
-   "date": "2025-12-31",
-   "name": "Additional day off by Presidential decree",
-   "local_name": "Prezidentining farmoni bilan qoʻshimcha dam olish kuni"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -231,6 +163,66 @@
   },
   {
    "date": "2027-12-08",
+   "name": "Constitution Day",
+   "local_name": "Oʻzbekiston Respublikasi Konstitutsiyasi kuni"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Yangi yil"
+  },
+  {
+   "date": "2028-01-03",
+   "name": "New Year's Day (observed)",
+   "local_name": "Yangi yil (koʻchirilgan)"
+  },
+  {
+   "date": "2028-02-26",
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "Roʻza hayit (taxminiy)"
+  },
+  {
+   "date": "2028-02-28",
+   "name": "Eid al-Fitr (observed, estimated)",
+   "local_name": "Roʻza hayit (koʻchirilgan, taxminiy)"
+  },
+  {
+   "date": "2028-03-08",
+   "name": "Women's Day",
+   "local_name": "Xotin-qizlar kuni"
+  },
+  {
+   "date": "2028-03-21",
+   "name": "Nowruz",
+   "local_name": "Navroʻz bayrami"
+  },
+  {
+   "date": "2028-05-05",
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "Qurbon hayit (taxminiy)"
+  },
+  {
+   "date": "2028-05-09",
+   "name": "Day of Memory and Honor",
+   "local_name": "Xotira va qadrlash kuni"
+  },
+  {
+   "date": "2028-09-01",
+   "name": "Independence Day",
+   "local_name": "Mustaqillik kuni"
+  },
+  {
+   "date": "2028-10-01",
+   "name": "Teachers and Instructors Day",
+   "local_name": "Oʻqituvchi va murabbiylar kuni"
+  },
+  {
+   "date": "2028-10-02",
+   "name": "Teachers and Instructors Day (observed)",
+   "local_name": "Oʻqituvchi va murabbiylar kuni (koʻchirilgan)"
+  },
+  {
+   "date": "2028-12-08",
    "name": "Constitution Day",
    "local_name": "Oʻzbekiston Respublikasi Konstitutsiyasi kuni"
   }

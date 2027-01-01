@@ -6,28 +6,14 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
- "unconfirmed": [],
+ "unconfirmed": [
+  2028
+ ],
  "workdays": [
-  {
-   "date": "2025-01-11",
-   "name": "make-up workday"
-  },
-  {
-   "date": "2025-04-26",
-   "name": "make-up workday"
-  },
-  {
-   "date": "2025-07-12",
-   "name": "make-up workday"
-  },
-  {
-   "date": "2025-12-20",
-   "name": "make-up workday"
-  },
   {
    "date": "2026-04-25",
    "name": "make-up workday"
@@ -38,81 +24,6 @@
   }
  ],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Новы год"
-  },
-  {
-   "date": "2025-01-02",
-   "name": "New Year's Day",
-   "local_name": "Новы год"
-  },
-  {
-   "date": "2025-01-06",
-   "name": "Day off (substituted from 01/11/2025)",
-   "local_name": "Выходны (перанесены з 11.01.2025)"
-  },
-  {
-   "date": "2025-01-07",
-   "name": "Orthodox Christmas Day",
-   "local_name": "Нараджэнне Хрыстова (праваслаўнае Раство)"
-  },
-  {
-   "date": "2025-03-08",
-   "name": "Women's Day",
-   "local_name": "Дзень жанчын"
-  },
-  {
-   "date": "2025-04-20",
-   "name": "Catholic Easter; Orthodox Easter",
-   "local_name": "Каталіцкі Вялікдзень; Праваслаўны Вялікдзень"
-  },
-  {
-   "date": "2025-04-28",
-   "name": "Day off (substituted from 04/26/2025)",
-   "local_name": "Выходны (перанесены з 26.04.2025)"
-  },
-  {
-   "date": "2025-04-29",
-   "name": "Radunitsa (Day of Rejoicing)",
-   "local_name": "Радаўніца"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "Labor Day",
-   "local_name": "Свята працы"
-  },
-  {
-   "date": "2025-05-09",
-   "name": "Victory Day",
-   "local_name": "Дзень Перамогі"
-  },
-  {
-   "date": "2025-07-03",
-   "name": "Independence Day of the Republic of Belarus (Day of the Republic)",
-   "local_name": "Дзень Незалежнасці Рэспублікі Беларусь (Дзень Рэспублікі)"
-  },
-  {
-   "date": "2025-07-04",
-   "name": "Day off (substituted from 07/12/2025)",
-   "local_name": "Выходны (перанесены з 12.07.2025)"
-  },
-  {
-   "date": "2025-11-07",
-   "name": "October Revolution Day",
-   "local_name": "Дзень Кастрычніцкай рэвалюцыі"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Catholic Christmas Day",
-   "local_name": "Нараджэнне Хрыстова (каталіцкае Раство)"
-  },
-  {
-   "date": "2025-12-26",
-   "name": "Day off (substituted from 12/20/2025)",
-   "local_name": "Выходны (перанесены з 20.12.2025)"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -240,6 +151,61 @@
   },
   {
    "date": "2027-12-25",
+   "name": "Catholic Christmas Day",
+   "local_name": "Нараджэнне Хрыстова (каталіцкае Раство)"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Новы год"
+  },
+  {
+   "date": "2028-01-02",
+   "name": "New Year's Day",
+   "local_name": "Новы год"
+  },
+  {
+   "date": "2028-01-07",
+   "name": "Orthodox Christmas Day",
+   "local_name": "Нараджэнне Хрыстова (праваслаўнае Раство)"
+  },
+  {
+   "date": "2028-03-08",
+   "name": "Women's Day",
+   "local_name": "Дзень жанчын"
+  },
+  {
+   "date": "2028-04-16",
+   "name": "Catholic Easter; Orthodox Easter",
+   "local_name": "Каталіцкі Вялікдзень; Праваслаўны Вялікдзень"
+  },
+  {
+   "date": "2028-04-25",
+   "name": "Radunitsa (Day of Rejoicing)",
+   "local_name": "Радаўніца"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "Labor Day",
+   "local_name": "Свята працы"
+  },
+  {
+   "date": "2028-05-09",
+   "name": "Victory Day",
+   "local_name": "Дзень Перамогі"
+  },
+  {
+   "date": "2028-07-03",
+   "name": "Independence Day of the Republic of Belarus (Day of the Republic)",
+   "local_name": "Дзень Незалежнасці Рэспублікі Беларусь (Дзень Рэспублікі)"
+  },
+  {
+   "date": "2028-11-07",
+   "name": "October Revolution Day",
+   "local_name": "Дзень Кастрычніцкай рэвалюцыі"
+  },
+  {
+   "date": "2028-12-25",
    "name": "Catholic Christmas Day",
    "local_name": "Нараджэнне Хрыстова (каталіцкае Раство)"
   }
