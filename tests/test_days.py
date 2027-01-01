@@ -331,7 +331,7 @@ class CommandTest(unittest.TestCase):
                 self.assertIn("times are not supported yet", said)
 
     def test_no_country_is_assumed(self):
-        for words in (["2026-11-02"], ["2026-11-02", "any"], ["count", "2026-11"]):
+        for words in (["2026-11-02"], ["count", "2026-11"]):
             with self.subTest(words):
                 code, said = run(*words)
                 self.assertEqual(code, 2)
@@ -342,6 +342,22 @@ class CommandTest(unittest.TestCase):
         self.assertEqual(run("2026-11-26", "all", "us", "in"), (1, "2026-11-26 us (United States): Thanksgiving Day"))
         self.assertEqual(run("count", "2026-11", "any", "us", "in"), (0, "21"))
         self.assertEqual(run("2026-11-26", "any", "in")[0], 0)
+
+    def test_any_alone_asks_every_country(self):
+        code, said = run("2026-12-25", "any")
+        self.assertEqual(code, 0)
+        self.assertIn("2026-12-25 jp (Japan): business day", said.splitlines())
+        self.assertNotIn("(United States)", said)
+        self.assertEqual((code, said), run("2026-12-25", "any", *countries()))
+
+    def test_all_alone_asks_every_country(self):
+        code, said = run("2026-12-25", "all")
+        self.assertEqual(code, 1)
+        self.assertIn("2026-12-25 us (United States): Christmas Day", said.splitlines())
+        self.assertNotIn("(Japan)", said)
+
+    def test_counting_takes_any_alone_too(self):
+        self.assertEqual(run("count", "2026-11", "any"), run("count", "2026-11", "any", *countries()))
 
     def test_any_and_all_come_before_the_countries(self):
         for words in (["2026-11-26", "us", "any", "in"], ["2026-11-26", "us", "in", "all"], ["2026-11-26", "any", "all", "us"]):
