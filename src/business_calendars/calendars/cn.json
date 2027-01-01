@@ -6,32 +6,14 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
- "unconfirmed": [],
+ "unconfirmed": [
+  2028
+ ],
  "workdays": [
-  {
-   "date": "2025-01-26",
-   "name": "make-up workday"
-  },
-  {
-   "date": "2025-02-08",
-   "name": "make-up workday"
-  },
-  {
-   "date": "2025-04-27",
-   "name": "make-up workday"
-  },
-  {
-   "date": "2025-09-28",
-   "name": "make-up workday"
-  },
-  {
-   "date": "2025-10-11",
-   "name": "make-up workday"
-  },
   {
    "date": "2026-01-04",
    "name": "make-up workday"
@@ -78,101 +60,6 @@
   }
  ],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "元旦"
-  },
-  {
-   "date": "2025-01-28",
-   "name": "Chinese New Year's Eve",
-   "local_name": "农历除夕"
-  },
-  {
-   "date": "2025-01-29",
-   "name": "Chinese New Year (Spring Festival)",
-   "local_name": "春节"
-  },
-  {
-   "date": "2025-01-30",
-   "name": "Chinese New Year (Spring Festival)",
-   "local_name": "春节"
-  },
-  {
-   "date": "2025-01-31",
-   "name": "Chinese New Year (Spring Festival)",
-   "local_name": "春节"
-  },
-  {
-   "date": "2025-02-03",
-   "name": "Day off (substituted from 01/26/2025)",
-   "local_name": "休息日（由 2025-01-26 调休）"
-  },
-  {
-   "date": "2025-02-04",
-   "name": "Day off (substituted from 02/08/2025)",
-   "local_name": "休息日（由 2025-02-08 调休）"
-  },
-  {
-   "date": "2025-04-04",
-   "name": "Tomb-Sweeping Day",
-   "local_name": "清明节"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "Labor Day",
-   "local_name": "劳动节"
-  },
-  {
-   "date": "2025-05-02",
-   "name": "Labor Day",
-   "local_name": "劳动节"
-  },
-  {
-   "date": "2025-05-05",
-   "name": "Day off (substituted from 04/27/2025)",
-   "local_name": "休息日（由 2025-04-27 调休）"
-  },
-  {
-   "date": "2025-05-31",
-   "name": "Dragon Boat Festival",
-   "local_name": "端午节"
-  },
-  {
-   "date": "2025-06-02",
-   "name": "Dragon Boat Festival (observed)",
-   "local_name": "端午节（补假）"
-  },
-  {
-   "date": "2025-10-01",
-   "name": "National Day",
-   "local_name": "国庆节"
-  },
-  {
-   "date": "2025-10-02",
-   "name": "National Day",
-   "local_name": "国庆节"
-  },
-  {
-   "date": "2025-10-03",
-   "name": "National Day",
-   "local_name": "国庆节"
-  },
-  {
-   "date": "2025-10-06",
-   "name": "Mid-Autumn Festival",
-   "local_name": "中秋节"
-  },
-  {
-   "date": "2025-10-07",
-   "name": "Day off (substituted from 09/28/2025)",
-   "local_name": "休息日（由 2025-09-28 调休）"
-  },
-  {
-   "date": "2025-10-08",
-   "name": "Day off (substituted from 10/11/2025)",
-   "local_name": "休息日（由 2025-10-11 调休）"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -402,6 +289,81 @@
    "date": "2027-10-07",
    "name": "Day off (substituted from 10/09/2027)",
    "local_name": "休息日（由 2027-10-09 调休）"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "元旦"
+  },
+  {
+   "date": "2028-01-03",
+   "name": "New Year's Day (observed)",
+   "local_name": "元旦（补假）"
+  },
+  {
+   "date": "2028-01-25",
+   "name": "Chinese New Year's Eve",
+   "local_name": "农历除夕"
+  },
+  {
+   "date": "2028-01-26",
+   "name": "Chinese New Year (Spring Festival)",
+   "local_name": "春节"
+  },
+  {
+   "date": "2028-01-27",
+   "name": "Chinese New Year (Spring Festival)",
+   "local_name": "春节"
+  },
+  {
+   "date": "2028-01-28",
+   "name": "Chinese New Year (Spring Festival)",
+   "local_name": "春节"
+  },
+  {
+   "date": "2028-04-04",
+   "name": "Tomb-Sweeping Day",
+   "local_name": "清明节"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "Labor Day",
+   "local_name": "劳动节"
+  },
+  {
+   "date": "2028-05-02",
+   "name": "Labor Day",
+   "local_name": "劳动节"
+  },
+  {
+   "date": "2028-05-28",
+   "name": "Dragon Boat Festival",
+   "local_name": "端午节"
+  },
+  {
+   "date": "2028-05-29",
+   "name": "Dragon Boat Festival (observed)",
+   "local_name": "端午节（补假）"
+  },
+  {
+   "date": "2028-10-01",
+   "name": "National Day",
+   "local_name": "国庆节"
+  },
+  {
+   "date": "2028-10-02",
+   "name": "National Day",
+   "local_name": "国庆节"
+  },
+  {
+   "date": "2028-10-03",
+   "name": "Mid-Autumn Festival; National Day",
+   "local_name": "中秋节; 国庆节"
+  },
+  {
+   "date": "2028-10-04",
+   "name": "National Day (observed)",
+   "local_name": "国庆节（补假）"
   }
  ]
 }

@@ -6,61 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day"
-  },
-  {
-   "date": "2025-01-29",
-   "name": "Chinese New Year"
-  },
-  {
-   "date": "2025-01-30",
-   "name": "Chinese New Year"
-  },
-  {
-   "date": "2025-03-31",
-   "name": "Hari Raya Puasa"
-  },
-  {
-   "date": "2025-04-18",
-   "name": "Good Friday"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "Labour Day"
-  },
-  {
-   "date": "2025-05-03",
-   "name": "Polling Day"
-  },
-  {
-   "date": "2025-05-12",
-   "name": "Vesak Day"
-  },
-  {
-   "date": "2025-06-07",
-   "name": "Hari Raya Haji"
-  },
-  {
-   "date": "2025-08-09",
-   "name": "National Day"
-  },
-  {
-   "date": "2025-10-20",
-   "name": "Deepavali"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Christmas Day"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day"
@@ -163,6 +115,54 @@
   },
   {
    "date": "2027-12-25",
+   "name": "Christmas Day"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day"
+  },
+  {
+   "date": "2028-01-26",
+   "name": "Chinese New Year (estimated)"
+  },
+  {
+   "date": "2028-01-27",
+   "name": "Chinese New Year (estimated)"
+  },
+  {
+   "date": "2028-02-27",
+   "name": "Hari Raya Puasa (estimated)"
+  },
+  {
+   "date": "2028-02-28",
+   "name": "Hari Raya Puasa (observed, estimated)"
+  },
+  {
+   "date": "2028-04-14",
+   "name": "Good Friday"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "Labour Day"
+  },
+  {
+   "date": "2028-05-05",
+   "name": "Hari Raya Haji (estimated)"
+  },
+  {
+   "date": "2028-05-09",
+   "name": "Vesak Day (estimated)"
+  },
+  {
+   "date": "2028-08-09",
+   "name": "National Day"
+  },
+  {
+   "date": "2028-11-15",
+   "name": "Deepavali"
+  },
+  {
+   "date": "2028-12-25",
    "name": "Christmas Day"
   }
  ]

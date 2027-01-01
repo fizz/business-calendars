@@ -6,68 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-02-27",
-   "name": "Proclamation of the SADR",
-   "local_name": "إعلان الجمهورية العربية الصحراوية الديمقراطية"
-  },
-  {
-   "date": "2025-03-08",
-   "name": "First Martyr",
-   "local_name": "يوم الشهيد الأول"
-  },
-  {
-   "date": "2025-03-30",
-   "name": "Eid al-Fitr (estimated)",
-   "local_name": "عيد الفطر المبارك (تقديري)"
-  },
-  {
-   "date": "2025-05-10",
-   "name": "Creation of the Polisario Front",
-   "local_name": "تأسيس الجبهة الشعبية لتحرير الساقية الحمراء ووادي الذهب"
-  },
-  {
-   "date": "2025-05-20",
-   "name": "Commencement of the Armed Struggle",
-   "local_name": "اندلاع الكفاح المسلح"
-  },
-  {
-   "date": "2025-06-06",
-   "name": "Eid al-Adha (estimated)",
-   "local_name": "عيد الأضحى المبارك (تقديري)"
-  },
-  {
-   "date": "2025-06-09",
-   "name": "Martyrs' Day",
-   "local_name": "يوم الشهداء"
-  },
-  {
-   "date": "2025-06-17",
-   "name": "Uprising Day",
-   "local_name": "يوم الانتفاضة"
-  },
-  {
-   "date": "2025-06-26",
-   "name": "Islamic New Year (estimated)",
-   "local_name": "رأس السنة الهجرية (تقديري)"
-  },
-  {
-   "date": "2025-09-04",
-   "name": "Prophet's Birthday (estimated)",
-   "local_name": "المولد النبوي الشريف (تقديري)"
-  },
-  {
-   "date": "2025-10-12",
-   "name": "National Unity Day",
-   "local_name": "عيد الوحدة الوطنية"
-  },
   {
    "date": "2026-02-27",
    "name": "Proclamation of the SADR",
@@ -175,6 +120,61 @@
   },
   {
    "date": "2027-10-12",
+   "name": "National Unity Day",
+   "local_name": "عيد الوحدة الوطنية"
+  },
+  {
+   "date": "2028-02-26",
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "عيد الفطر المبارك (تقديري)"
+  },
+  {
+   "date": "2028-02-27",
+   "name": "Proclamation of the SADR",
+   "local_name": "إعلان الجمهورية العربية الصحراوية الديمقراطية"
+  },
+  {
+   "date": "2028-03-08",
+   "name": "First Martyr",
+   "local_name": "يوم الشهيد الأول"
+  },
+  {
+   "date": "2028-05-05",
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "عيد الأضحى المبارك (تقديري)"
+  },
+  {
+   "date": "2028-05-10",
+   "name": "Creation of the Polisario Front",
+   "local_name": "تأسيس الجبهة الشعبية لتحرير الساقية الحمراء ووادي الذهب"
+  },
+  {
+   "date": "2028-05-20",
+   "name": "Commencement of the Armed Struggle",
+   "local_name": "اندلاع الكفاح المسلح"
+  },
+  {
+   "date": "2028-05-25",
+   "name": "Islamic New Year (estimated)",
+   "local_name": "رأس السنة الهجرية (تقديري)"
+  },
+  {
+   "date": "2028-06-09",
+   "name": "Martyrs' Day",
+   "local_name": "يوم الشهداء"
+  },
+  {
+   "date": "2028-06-17",
+   "name": "Uprising Day",
+   "local_name": "يوم الانتفاضة"
+  },
+  {
+   "date": "2028-08-03",
+   "name": "Prophet's Birthday (estimated)",
+   "local_name": "المولد النبوي الشريف (تقديري)"
+  },
+  {
+   "date": "2028-10-12",
    "name": "National Unity Day",
    "local_name": "عيد الوحدة الوطنية"
   }

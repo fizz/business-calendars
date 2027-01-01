@@ -6,63 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "رأس السنة الميلادية"
-  },
-  {
-   "date": "2025-03-30",
-   "name": "Eid al-Fitr (estimated)",
-   "local_name": "عيد الفطر (تقديري)"
-  },
-  {
-   "date": "2025-03-31",
-   "name": "Eid al-Fitr (estimated)",
-   "local_name": "عيد الفطر (تقديري)"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "Labor Day",
-   "local_name": "عيد العمال"
-  },
-  {
-   "date": "2025-05-25",
-   "name": "Africa Day",
-   "local_name": "يوم أفريقيا"
-  },
-  {
-   "date": "2025-06-06",
-   "name": "Eid al-Adha (estimated)",
-   "local_name": "عيد الأضحى (تقديري)"
-  },
-  {
-   "date": "2025-06-07",
-   "name": "Eid al-Adha (estimated)",
-   "local_name": "عيد الأضحى (تقديري)"
-  },
-  {
-   "date": "2025-06-26",
-   "name": "Islamic New Year (estimated)",
-   "local_name": "رأس السنة الهجرية (تقديري)"
-  },
-  {
-   "date": "2025-09-04",
-   "name": "Prophet's Birthday (estimated)",
-   "local_name": "المولد النبوي الشريف (تقديري)"
-  },
-  {
-   "date": "2025-11-28",
-   "name": "Independence Day",
-   "local_name": "عيد الاستقلال"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -160,6 +110,51 @@
   },
   {
    "date": "2027-11-28",
+   "name": "Independence Day",
+   "local_name": "عيد الاستقلال"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "رأس السنة الميلادية"
+  },
+  {
+   "date": "2028-02-26",
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "عيد الفطر (تقديري)"
+  },
+  {
+   "date": "2028-02-27",
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "عيد الفطر (تقديري)"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "Labor Day",
+   "local_name": "عيد العمال"
+  },
+  {
+   "date": "2028-05-05",
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "عيد الأضحى (تقديري)"
+  },
+  {
+   "date": "2028-05-06",
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "عيد الأضحى (تقديري)"
+  },
+  {
+   "date": "2028-05-25",
+   "name": "Africa Day; Islamic New Year (estimated)",
+   "local_name": "رأس السنة الهجرية (تقديري); يوم أفريقيا"
+  },
+  {
+   "date": "2028-08-03",
+   "name": "Prophet's Birthday (estimated)",
+   "local_name": "المولد النبوي الشريف (تقديري)"
+  },
+  {
+   "date": "2028-11-28",
    "name": "Independence Day",
    "local_name": "عيد الاستقلال"
   }

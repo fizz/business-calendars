@@ -6,117 +6,20 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
- "unconfirmed": [],
+ "unconfirmed": [
+  2028
+ ],
  "workdays": [
-  {
-   "date": "2025-11-01",
-   "name": "make-up workday"
-  },
   {
    "date": "2027-02-20",
    "name": "make-up workday"
   }
  ],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year Holidays",
-   "local_name": "Новогодние каникулы"
-  },
-  {
-   "date": "2025-01-02",
-   "name": "New Year Holidays",
-   "local_name": "Новогодние каникулы"
-  },
-  {
-   "date": "2025-01-03",
-   "name": "New Year Holidays",
-   "local_name": "Новогодние каникулы"
-  },
-  {
-   "date": "2025-01-04",
-   "name": "New Year Holidays",
-   "local_name": "Новогодние каникулы"
-  },
-  {
-   "date": "2025-01-05",
-   "name": "New Year Holidays",
-   "local_name": "Новогодние каникулы"
-  },
-  {
-   "date": "2025-01-06",
-   "name": "New Year Holidays",
-   "local_name": "Новогодние каникулы"
-  },
-  {
-   "date": "2025-01-07",
-   "name": "Christmas Day",
-   "local_name": "Рождество Христово"
-  },
-  {
-   "date": "2025-01-08",
-   "name": "New Year Holidays",
-   "local_name": "Новогодние каникулы"
-  },
-  {
-   "date": "2025-02-23",
-   "name": "Defender of the Fatherland Day",
-   "local_name": "День защитника Отечества"
-  },
-  {
-   "date": "2025-03-08",
-   "name": "International Women's Day",
-   "local_name": "Международный женский день"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "Holiday of Spring and Labor",
-   "local_name": "Праздник Весны и Труда"
-  },
-  {
-   "date": "2025-05-02",
-   "name": "Day off (substituted from 01/04/2025)",
-   "local_name": "Выходной (перенесено с 04.01.2025)"
-  },
-  {
-   "date": "2025-05-08",
-   "name": "Day off (substituted from 02/23/2025)",
-   "local_name": "Выходной (перенесено с 23.02.2025)"
-  },
-  {
-   "date": "2025-05-09",
-   "name": "Victory Day",
-   "local_name": "День Победы"
-  },
-  {
-   "date": "2025-06-12",
-   "name": "Russia Day",
-   "local_name": "День России"
-  },
-  {
-   "date": "2025-06-13",
-   "name": "Day off (substituted from 03/08/2025)",
-   "local_name": "Выходной (перенесено с 08.03.2025)"
-  },
-  {
-   "date": "2025-11-03",
-   "name": "Day off (substituted from 11/01/2025)",
-   "local_name": "Выходной (перенесено с 01.11.2025)"
-  },
-  {
-   "date": "2025-11-04",
-   "name": "Unity Day",
-   "local_name": "День народного единства"
-  },
-  {
-   "date": "2025-12-31",
-   "name": "Day off (substituted from 01/05/2025)",
-   "local_name": "Выходной (перенесено с 05.01.2025)"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year Holidays",
@@ -306,6 +209,76 @@
    "date": "2027-12-31",
    "name": "Day off (substituted from 01/03/2027)",
    "local_name": "Выходной (перенесено с 03.01.2027)"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year Holidays",
+   "local_name": "Новогодние каникулы"
+  },
+  {
+   "date": "2028-01-02",
+   "name": "New Year Holidays",
+   "local_name": "Новогодние каникулы"
+  },
+  {
+   "date": "2028-01-03",
+   "name": "New Year Holidays",
+   "local_name": "Новогодние каникулы"
+  },
+  {
+   "date": "2028-01-04",
+   "name": "New Year Holidays",
+   "local_name": "Новогодние каникулы"
+  },
+  {
+   "date": "2028-01-05",
+   "name": "New Year Holidays",
+   "local_name": "Новогодние каникулы"
+  },
+  {
+   "date": "2028-01-06",
+   "name": "New Year Holidays",
+   "local_name": "Новогодние каникулы"
+  },
+  {
+   "date": "2028-01-07",
+   "name": "Christmas Day",
+   "local_name": "Рождество Христово"
+  },
+  {
+   "date": "2028-01-08",
+   "name": "New Year Holidays",
+   "local_name": "Новогодние каникулы"
+  },
+  {
+   "date": "2028-02-23",
+   "name": "Defender of the Fatherland Day",
+   "local_name": "День защитника Отечества"
+  },
+  {
+   "date": "2028-03-08",
+   "name": "International Women's Day",
+   "local_name": "Международный женский день"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "Holiday of Spring and Labor",
+   "local_name": "Праздник Весны и Труда"
+  },
+  {
+   "date": "2028-05-09",
+   "name": "Victory Day",
+   "local_name": "День Победы"
+  },
+  {
+   "date": "2028-06-12",
+   "name": "Russia Day",
+   "local_name": "День России"
+  },
+  {
+   "date": "2028-11-04",
+   "name": "Unity Day",
+   "local_name": "День народного единства"
   }
  ]
 }

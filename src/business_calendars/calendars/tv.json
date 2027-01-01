@@ -6,68 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Tausaga Fou"
-  },
-  {
-   "date": "2025-04-18",
-   "name": "Good Friday",
-   "local_name": "Aso toe tu"
-  },
-  {
-   "date": "2025-04-21",
-   "name": "Easter Monday",
-   "local_name": "Toe Tu aso gafua"
-  },
-  {
-   "date": "2025-05-12",
-   "name": "Gospel Day",
-   "local_name": "Te Aso o te Tala Lei"
-  },
-  {
-   "date": "2025-06-14",
-   "name": "King's Birthday",
-   "local_name": "Asofanau Tupu"
-  },
-  {
-   "date": "2025-08-04",
-   "name": "National Youth Day",
-   "local_name": "Aso tupulaga"
-  },
-  {
-   "date": "2025-10-01",
-   "name": "Tuvalu Day",
-   "local_name": "Tutokotasi"
-  },
-  {
-   "date": "2025-10-02",
-   "name": "Tuvalu Day",
-   "local_name": "Tutokotasi"
-  },
-  {
-   "date": "2025-10-13",
-   "name": "National Children's Day",
-   "local_name": "Aso Tamaliki"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Christmas Day",
-   "local_name": "Kilisimasi"
-  },
-  {
-   "date": "2025-12-26",
-   "name": "Boxing Day",
-   "local_name": "Aso Faipele"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -197,6 +142,71 @@
    "date": "2027-12-28",
    "name": "Boxing Day (observed)",
    "local_name": "Aso Faipele (fakamatakuga)"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Tausaga Fou"
+  },
+  {
+   "date": "2028-01-03",
+   "name": "New Year's Day (observed)",
+   "local_name": "Tausaga Fou (fakamatakuga)"
+  },
+  {
+   "date": "2028-04-14",
+   "name": "Good Friday",
+   "local_name": "Aso toe tu"
+  },
+  {
+   "date": "2028-04-17",
+   "name": "Easter Monday",
+   "local_name": "Toe Tu aso gafua"
+  },
+  {
+   "date": "2028-05-15",
+   "name": "Gospel Day",
+   "local_name": "Te Aso o te Tala Lei"
+  },
+  {
+   "date": "2028-06-10",
+   "name": "King's Birthday",
+   "local_name": "Asofanau Tupu"
+  },
+  {
+   "date": "2028-08-07",
+   "name": "National Youth Day",
+   "local_name": "Aso tupulaga"
+  },
+  {
+   "date": "2028-10-01",
+   "name": "Tuvalu Day",
+   "local_name": "Tutokotasi"
+  },
+  {
+   "date": "2028-10-02",
+   "name": "Tuvalu Day",
+   "local_name": "Tutokotasi"
+  },
+  {
+   "date": "2028-10-03",
+   "name": "Tuvalu Day (observed)",
+   "local_name": "Tutokotasi (fakamatakuga)"
+  },
+  {
+   "date": "2028-10-09",
+   "name": "National Children's Day",
+   "local_name": "Aso Tamaliki"
+  },
+  {
+   "date": "2028-12-25",
+   "name": "Christmas Day",
+   "local_name": "Kilisimasi"
+  },
+  {
+   "date": "2028-12-26",
+   "name": "Boxing Day",
+   "local_name": "Aso Faipele"
   }
  ]
 }

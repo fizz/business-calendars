@@ -6,68 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Año Nuevo"
-  },
-  {
-   "date": "2025-04-17",
-   "name": "Maundy Thursday",
-   "local_name": "Jueves Santo"
-  },
-  {
-   "date": "2025-04-18",
-   "name": "Good Friday",
-   "local_name": "Viernes Santo"
-  },
-  {
-   "date": "2025-04-19",
-   "name": "Holy Saturday",
-   "local_name": "Sábado Santo"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "Labor Day",
-   "local_name": "Día del Trabajo"
-  },
-  {
-   "date": "2025-05-10",
-   "name": "Mother's Day",
-   "local_name": "Día de la Madre"
-  },
-  {
-   "date": "2025-06-17",
-   "name": "Father's Day",
-   "local_name": "Día del Padre"
-  },
-  {
-   "date": "2025-08-06",
-   "name": "Celebrations of San Salvador",
-   "local_name": "Celebración del Divino Salvador del Mundo"
-  },
-  {
-   "date": "2025-09-15",
-   "name": "Independence Day",
-   "local_name": "Día de la Independencia"
-  },
-  {
-   "date": "2025-11-02",
-   "name": "All Souls' Day",
-   "local_name": "Día de los Difuntos"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Christmas Day",
-   "local_name": "Navidad"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -175,6 +120,61 @@
   },
   {
    "date": "2027-12-25",
+   "name": "Christmas Day",
+   "local_name": "Navidad"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Año Nuevo"
+  },
+  {
+   "date": "2028-04-13",
+   "name": "Maundy Thursday",
+   "local_name": "Jueves Santo"
+  },
+  {
+   "date": "2028-04-14",
+   "name": "Good Friday",
+   "local_name": "Viernes Santo"
+  },
+  {
+   "date": "2028-04-15",
+   "name": "Holy Saturday",
+   "local_name": "Sábado Santo"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "Labor Day",
+   "local_name": "Día del Trabajo"
+  },
+  {
+   "date": "2028-05-10",
+   "name": "Mother's Day",
+   "local_name": "Día de la Madre"
+  },
+  {
+   "date": "2028-06-17",
+   "name": "Father's Day",
+   "local_name": "Día del Padre"
+  },
+  {
+   "date": "2028-08-06",
+   "name": "Celebrations of San Salvador",
+   "local_name": "Celebración del Divino Salvador del Mundo"
+  },
+  {
+   "date": "2028-09-15",
+   "name": "Independence Day",
+   "local_name": "Día de la Independencia"
+  },
+  {
+   "date": "2028-11-02",
+   "name": "All Souls' Day",
+   "local_name": "Día de los Difuntos"
+  },
+  {
+   "date": "2028-12-25",
    "name": "Christmas Day",
    "local_name": "Navidad"
   }

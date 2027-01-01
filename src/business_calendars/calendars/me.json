@@ -6,63 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Nova godina"
-  },
-  {
-   "date": "2025-01-02",
-   "name": "New Year's Day",
-   "local_name": "Nova godina"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "Labor Day",
-   "local_name": "Praznik rada"
-  },
-  {
-   "date": "2025-05-02",
-   "name": "Labor Day",
-   "local_name": "Praznik rada"
-  },
-  {
-   "date": "2025-05-21",
-   "name": "Independence Day",
-   "local_name": "Dan nezavisnosti"
-  },
-  {
-   "date": "2025-05-22",
-   "name": "Independence Day",
-   "local_name": "Dan nezavisnosti"
-  },
-  {
-   "date": "2025-07-13",
-   "name": "Statehood Day",
-   "local_name": "Dan državnosti"
-  },
-  {
-   "date": "2025-07-14",
-   "name": "Statehood Day",
-   "local_name": "Dan državnosti"
-  },
-  {
-   "date": "2025-07-15",
-   "name": "Statehood Day (observed)",
-   "local_name": "Dan državnosti (neradni dan)"
-  },
-  {
-   "date": "2025-11-13",
-   "name": "Njegos Day",
-   "local_name": "Njegošev dan"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -155,6 +105,61 @@
   },
   {
    "date": "2027-11-13",
+   "name": "Njegos Day",
+   "local_name": "Njegošev dan"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Nova godina"
+  },
+  {
+   "date": "2028-01-02",
+   "name": "New Year's Day",
+   "local_name": "Nova godina"
+  },
+  {
+   "date": "2028-01-03",
+   "name": "New Year's Day (observed)",
+   "local_name": "Nova godina (neradni dan)"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "Labor Day",
+   "local_name": "Praznik rada"
+  },
+  {
+   "date": "2028-05-02",
+   "name": "Labor Day",
+   "local_name": "Praznik rada"
+  },
+  {
+   "date": "2028-05-21",
+   "name": "Independence Day",
+   "local_name": "Dan nezavisnosti"
+  },
+  {
+   "date": "2028-05-22",
+   "name": "Independence Day",
+   "local_name": "Dan nezavisnosti"
+  },
+  {
+   "date": "2028-05-23",
+   "name": "Independence Day (observed)",
+   "local_name": "Dan nezavisnosti (neradni dan)"
+  },
+  {
+   "date": "2028-07-13",
+   "name": "Statehood Day",
+   "local_name": "Dan državnosti"
+  },
+  {
+   "date": "2028-07-14",
+   "name": "Statehood Day",
+   "local_name": "Dan državnosti"
+  },
+  {
+   "date": "2028-11-13",
    "name": "Njegos Day",
    "local_name": "Njegošev dan"
   }

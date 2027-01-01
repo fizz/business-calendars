@@ -6,78 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Нова година"
-  },
-  {
-   "date": "2025-01-02",
-   "name": "New Year's Day",
-   "local_name": "Нова година"
-  },
-  {
-   "date": "2025-01-07",
-   "name": "Orthodox Christmas Day",
-   "local_name": "Божић"
-  },
-  {
-   "date": "2025-02-15",
-   "name": "Statehood Day",
-   "local_name": "Дан државности Србије"
-  },
-  {
-   "date": "2025-02-16",
-   "name": "Statehood Day",
-   "local_name": "Дан државности Србије"
-  },
-  {
-   "date": "2025-02-17",
-   "name": "Statehood Day (observed)",
-   "local_name": "Дан државности Србије (слободан дан)"
-  },
-  {
-   "date": "2025-04-18",
-   "name": "Good Friday",
-   "local_name": "Велики петак"
-  },
-  {
-   "date": "2025-04-19",
-   "name": "Holy Saturday",
-   "local_name": "Велика субота"
-  },
-  {
-   "date": "2025-04-20",
-   "name": "Easter Sunday",
-   "local_name": "Васкрс"
-  },
-  {
-   "date": "2025-04-21",
-   "name": "Easter Monday",
-   "local_name": "Други дан Васкрса"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "Labor Day",
-   "local_name": "Празник рада"
-  },
-  {
-   "date": "2025-05-02",
-   "name": "Labor Day",
-   "local_name": "Празник рада"
-  },
-  {
-   "date": "2025-11-11",
-   "name": "Armistice Day",
-   "local_name": "Дан примирја у Првом светском рату"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -195,6 +130,71 @@
   },
   {
    "date": "2027-11-11",
+   "name": "Armistice Day",
+   "local_name": "Дан примирја у Првом светском рату"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Нова година"
+  },
+  {
+   "date": "2028-01-02",
+   "name": "New Year's Day",
+   "local_name": "Нова година"
+  },
+  {
+   "date": "2028-01-03",
+   "name": "New Year's Day (observed)",
+   "local_name": "Нова година (слободан дан)"
+  },
+  {
+   "date": "2028-01-07",
+   "name": "Orthodox Christmas Day",
+   "local_name": "Божић"
+  },
+  {
+   "date": "2028-02-15",
+   "name": "Statehood Day",
+   "local_name": "Дан државности Србије"
+  },
+  {
+   "date": "2028-02-16",
+   "name": "Statehood Day",
+   "local_name": "Дан државности Србије"
+  },
+  {
+   "date": "2028-04-14",
+   "name": "Good Friday",
+   "local_name": "Велики петак"
+  },
+  {
+   "date": "2028-04-15",
+   "name": "Holy Saturday",
+   "local_name": "Велика субота"
+  },
+  {
+   "date": "2028-04-16",
+   "name": "Easter Sunday",
+   "local_name": "Васкрс"
+  },
+  {
+   "date": "2028-04-17",
+   "name": "Easter Monday",
+   "local_name": "Други дан Васкрса"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "Labor Day",
+   "local_name": "Празник рада"
+  },
+  {
+   "date": "2028-05-02",
+   "name": "Labor Day",
+   "local_name": "Празник рада"
+  },
+  {
+   "date": "2028-11-11",
    "name": "Armistice Day",
    "local_name": "Дан примирја у Првом светском рату"
   }

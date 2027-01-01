@@ -6,83 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Cap d'Any"
-  },
-  {
-   "date": "2025-01-06",
-   "name": "Epiphany",
-   "local_name": "Reis"
-  },
-  {
-   "date": "2025-03-03",
-   "name": "Carnival",
-   "local_name": "Carnaval"
-  },
-  {
-   "date": "2025-03-14",
-   "name": "Constitution Day",
-   "local_name": "Dia de la Constitució"
-  },
-  {
-   "date": "2025-04-18",
-   "name": "Good Friday",
-   "local_name": "Divendres Sant"
-  },
-  {
-   "date": "2025-04-21",
-   "name": "Easter Monday",
-   "local_name": "Dilluns de Pasqua"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "Labor Day",
-   "local_name": "Festa del treball"
-  },
-  {
-   "date": "2025-06-09",
-   "name": "Pentecost Monday",
-   "local_name": "Dilluns de Pentecosta"
-  },
-  {
-   "date": "2025-08-15",
-   "name": "Assumption Day",
-   "local_name": "Assumpció"
-  },
-  {
-   "date": "2025-09-08",
-   "name": "Our Lady of Meritxell",
-   "local_name": "Nostra Senyora de Meritxell"
-  },
-  {
-   "date": "2025-11-01",
-   "name": "All Saints' Day",
-   "local_name": "Tots Sants"
-  },
-  {
-   "date": "2025-12-08",
-   "name": "Immaculate Conception",
-   "local_name": "Immaculada Concepció"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Christmas Day",
-   "local_name": "Nadal"
-  },
-  {
-   "date": "2025-12-26",
-   "name": "Saint Stephen's Day",
-   "local_name": "Sant Esteve"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -220,6 +150,76 @@
   },
   {
    "date": "2027-12-26",
+   "name": "Saint Stephen's Day",
+   "local_name": "Sant Esteve"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Cap d'Any"
+  },
+  {
+   "date": "2028-01-06",
+   "name": "Epiphany",
+   "local_name": "Reis"
+  },
+  {
+   "date": "2028-02-28",
+   "name": "Carnival",
+   "local_name": "Carnaval"
+  },
+  {
+   "date": "2028-03-14",
+   "name": "Constitution Day",
+   "local_name": "Dia de la Constitució"
+  },
+  {
+   "date": "2028-04-14",
+   "name": "Good Friday",
+   "local_name": "Divendres Sant"
+  },
+  {
+   "date": "2028-04-17",
+   "name": "Easter Monday",
+   "local_name": "Dilluns de Pasqua"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "Labor Day",
+   "local_name": "Festa del treball"
+  },
+  {
+   "date": "2028-06-05",
+   "name": "Pentecost Monday",
+   "local_name": "Dilluns de Pentecosta"
+  },
+  {
+   "date": "2028-08-15",
+   "name": "Assumption Day",
+   "local_name": "Assumpció"
+  },
+  {
+   "date": "2028-09-08",
+   "name": "Our Lady of Meritxell",
+   "local_name": "Nostra Senyora de Meritxell"
+  },
+  {
+   "date": "2028-11-01",
+   "name": "All Saints' Day",
+   "local_name": "Tots Sants"
+  },
+  {
+   "date": "2028-12-08",
+   "name": "Immaculate Conception",
+   "local_name": "Immaculada Concepció"
+  },
+  {
+   "date": "2028-12-25",
+   "name": "Christmas Day",
+   "local_name": "Nadal"
+  },
+  {
+   "date": "2028-12-26",
    "name": "Saint Stephen's Day",
    "local_name": "Sant Esteve"
   }

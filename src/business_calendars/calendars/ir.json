@@ -5,143 +5,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-14",
-   "name": "Birthday of Imam Ali",
-   "local_name": "ولادت امام علی علیه السلام و روز پدر"
-  },
-  {
-   "date": "2025-01-28",
-   "name": "Isra' and Mi'raj",
-   "local_name": "مبعث رسول اکرم (ص)"
-  },
-  {
-   "date": "2025-02-10",
-   "name": "Islamic Revolution Day",
-   "local_name": "پیروزی انقلاب اسلامی"
-  },
-  {
-   "date": "2025-02-14",
-   "name": "Birthday of Mahdi",
-   "local_name": "ولادت حضرت قائم عجل الله تعالی فرجه و جشن نیمه شعبان"
-  },
-  {
-   "date": "2025-03-19",
-   "name": "Iranian Oil Industry Nationalization Day",
-   "local_name": "روز ملی شدن صنعت نفت ایران"
-  },
-  {
-   "date": "2025-03-20",
-   "name": "Last Day of Year",
-   "local_name": "آخرین روز سال"
-  },
-  {
-   "date": "2025-03-21",
-   "name": "Nowruz",
-   "local_name": "جشن نوروز"
-  },
-  {
-   "date": "2025-03-22",
-   "name": "Martyrdom of Imam Ali; Nowruz Holiday",
-   "local_name": "شهادت حضرت علی علیه السلام; عیدنوروز"
-  },
-  {
-   "date": "2025-03-23",
-   "name": "Nowruz Holiday",
-   "local_name": "عیدنوروز"
-  },
-  {
-   "date": "2025-03-24",
-   "name": "Nowruz Holiday",
-   "local_name": "عیدنوروز"
-  },
-  {
-   "date": "2025-03-31",
-   "name": "Eid al-Fitr",
-   "local_name": "عید سعید فطر"
-  },
-  {
-   "date": "2025-04-01",
-   "name": "Eid al-Fitr Holiday; Islamic Republic Day",
-   "local_name": "تعطیل به مناسبت عید سعید فطر; روز جمهوری اسلامی"
-  },
-  {
-   "date": "2025-04-02",
-   "name": "Nature's Day",
-   "local_name": "روز طبیعت"
-  },
-  {
-   "date": "2025-04-24",
-   "name": "Martyrdom of Imam Ja'far al-Sadiq",
-   "local_name": "شهادت امام جعفر صادق علیه السلام"
-  },
-  {
-   "date": "2025-06-04",
-   "name": "Death of Imam Khomeini",
-   "local_name": "رحلت حضرت امام خمینی"
-  },
-  {
-   "date": "2025-06-05",
-   "name": "15 Khordad Uprising",
-   "local_name": "قیام 15 خرداد"
-  },
-  {
-   "date": "2025-06-06",
-   "name": "Eid al-Adha",
-   "local_name": "عید سعید قربان"
-  },
-  {
-   "date": "2025-06-14",
-   "name": "Eid al-Ghadir",
-   "local_name": "عید سعید غدیر خم"
-  },
-  {
-   "date": "2025-07-05",
-   "name": "Tasua",
-   "local_name": "تاسوعای حسینی"
-  },
-  {
-   "date": "2025-07-06",
-   "name": "Ashura",
-   "local_name": "عاشورای حسینی"
-  },
-  {
-   "date": "2025-08-14",
-   "name": "Arbaeen",
-   "local_name": "اربعین حسینی"
-  },
-  {
-   "date": "2025-08-22",
-   "name": "Death of Prophet Muhammad and Martyrdom of Hasan ibn Ali",
-   "local_name": "رحلت رسول اکرم؛شهادت امام حسن مجتبی علیه السلام"
-  },
-  {
-   "date": "2025-08-24",
-   "name": "Martyrdom of Ali al-Rida",
-   "local_name": "شهادت امام رضا علیه السلام"
-  },
-  {
-   "date": "2025-09-01",
-   "name": "Martyrdom of Hasan al-Askari",
-   "local_name": "شهادت امام حسن عسکری علیه السلام"
-  },
-  {
-   "date": "2025-09-10",
-   "name": "Birthday of Muhammad and Imam Ja'far al-Sadiq",
-   "local_name": "میلاد رسول اکرم و امام جعفر صادق علیه السلام"
-  },
-  {
-   "date": "2025-11-24",
-   "name": "Martyrdom of Fatima",
-   "local_name": "شهادت حضرت فاطمه زهرا سلام الله علیها"
-  },
   {
    "date": "2026-01-03",
    "name": "Birthday of Imam Ali",
@@ -439,6 +309,126 @@
   },
   {
    "date": "2027-12-26",
+   "name": "Isra' and Mi'raj (estimated)",
+   "local_name": "مبعث رسول اکرم (ص) (تخمینی)"
+  },
+  {
+   "date": "2028-01-13",
+   "name": "Birthday of Mahdi (estimated)",
+   "local_name": "ولادت حضرت قائم عجل الله تعالی فرجه و جشن نیمه شعبان (تخمینی)"
+  },
+  {
+   "date": "2028-02-11",
+   "name": "Islamic Revolution Day",
+   "local_name": "پیروزی انقلاب اسلامی"
+  },
+  {
+   "date": "2028-02-18",
+   "name": "Martyrdom of Imam Ali (estimated)",
+   "local_name": "شهادت حضرت علی علیه السلام (تخمینی)"
+  },
+  {
+   "date": "2028-02-27",
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "عید سعید فطر (تخمینی)"
+  },
+  {
+   "date": "2028-02-28",
+   "name": "Eid al-Fitr Holiday (estimated)",
+   "local_name": "تعطیل به مناسبت عید سعید فطر (تخمینی)"
+  },
+  {
+   "date": "2028-03-19",
+   "name": "Iranian Oil Industry Nationalization Day",
+   "local_name": "روز ملی شدن صنعت نفت ایران"
+  },
+  {
+   "date": "2028-03-20",
+   "name": "Nowruz",
+   "local_name": "جشن نوروز"
+  },
+  {
+   "date": "2028-03-21",
+   "name": "Nowruz Holiday",
+   "local_name": "عیدنوروز"
+  },
+  {
+   "date": "2028-03-22",
+   "name": "Martyrdom of Imam Ja'far al-Sadiq (estimated); Nowruz Holiday",
+   "local_name": "شهادت امام جعفر صادق علیه السلام (تخمینی); عیدنوروز"
+  },
+  {
+   "date": "2028-03-23",
+   "name": "Nowruz Holiday",
+   "local_name": "عیدنوروز"
+  },
+  {
+   "date": "2028-03-31",
+   "name": "Islamic Republic Day",
+   "local_name": "روز جمهوری اسلامی"
+  },
+  {
+   "date": "2028-04-01",
+   "name": "Nature's Day",
+   "local_name": "روز طبیعت"
+  },
+  {
+   "date": "2028-05-06",
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "عید سعید قربان (تخمینی)"
+  },
+  {
+   "date": "2028-05-14",
+   "name": "Eid al-Ghadir (estimated)",
+   "local_name": "عید سعید غدیر خم (تخمینی)"
+  },
+  {
+   "date": "2028-06-03",
+   "name": "Death of Imam Khomeini; Tasua (estimated)",
+   "local_name": "تاسوعای حسینی (تخمینی); رحلت حضرت امام خمینی"
+  },
+  {
+   "date": "2028-06-04",
+   "name": "15 Khordad Uprising; Ashura (estimated)",
+   "local_name": "عاشورای حسینی (تخمینی); قیام 15 خرداد"
+  },
+  {
+   "date": "2028-07-14",
+   "name": "Arbaeen (estimated)",
+   "local_name": "اربعین حسینی (تخمینی)"
+  },
+  {
+   "date": "2028-07-22",
+   "name": "Death of Prophet Muhammad and Martyrdom of Hasan ibn Ali (estimated)",
+   "local_name": "رحلت رسول اکرم؛شهادت امام حسن مجتبی علیه السلام (تخمینی)"
+  },
+  {
+   "date": "2028-07-23",
+   "name": "Martyrdom of Ali al-Rida (estimated)",
+   "local_name": "شهادت امام رضا علیه السلام (تخمینی)"
+  },
+  {
+   "date": "2028-07-31",
+   "name": "Martyrdom of Hasan al-Askari (estimated)",
+   "local_name": "شهادت امام حسن عسکری علیه السلام (تخمینی)"
+  },
+  {
+   "date": "2028-08-09",
+   "name": "Birthday of Muhammad and Imam Ja'far al-Sadiq (estimated)",
+   "local_name": "میلاد رسول اکرم و امام جعفر صادق علیه السلام (تخمینی)"
+  },
+  {
+   "date": "2028-10-22",
+   "name": "Martyrdom of Fatima (estimated)",
+   "local_name": "شهادت حضرت فاطمه زهرا سلام الله علیها (تخمینی)"
+  },
+  {
+   "date": "2028-12-01",
+   "name": "Birthday of Imam Ali (estimated)",
+   "local_name": "ولادت امام علی علیه السلام و روز پدر (تخمینی)"
+  },
+  {
+   "date": "2028-12-15",
    "name": "Isra' and Mi'raj (estimated)",
    "local_name": "مبعث رسول اکرم (ص) (تخمینی)"
   }

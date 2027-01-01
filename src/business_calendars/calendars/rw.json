@@ -6,92 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Ubunani"
-  },
-  {
-   "date": "2025-01-02",
-   "name": "Day after New Year's Day",
-   "local_name": "Umunsi ukurikira Ubunani"
-  },
-  {
-   "date": "2025-02-01",
-   "name": "National Heroes' Day",
-   "local_name": "Umunsi w'Intwari"
-  },
-  {
-   "date": "2025-02-03",
-   "name": "National Heroes' Day (observed)",
-   "local_name": "Umunsi w'Intwari (yizihijwe)"
-  },
-  {
-   "date": "2025-03-31",
-   "name": "Eid al-Fitr",
-   "local_name": "Eid El Fitr"
-  },
-  {
-   "date": "2025-04-07",
-   "name": "Memorial Day of Genocide perpetrated against the Tutsi in 1994",
-   "local_name": "Umunsi wo Kwibuka Jenoside yakorewe Abatutsi mu 1994"
-  },
-  {
-   "date": "2025-04-18",
-   "name": "Good Friday",
-   "local_name": "Umunsi wa Gatanu Mutagatifu"
-  },
-  {
-   "date": "2025-04-21",
-   "name": "Easter Monday",
-   "local_name": "Ku wa mbere wa Pasika"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "Labor Day",
-   "local_name": "Umunsi Mukuru w'Umurimo"
-  },
-  {
-   "date": "2025-06-06",
-   "name": "Eid al-Adha"
-  },
-  {
-   "date": "2025-07-01",
-   "name": "Independence Day",
-   "local_name": "Umunsi w'Ubwigenge"
-  },
-  {
-   "date": "2025-07-04",
-   "name": "Liberation Day",
-   "local_name": "Umunsi wo Kwibohora"
-  },
-  {
-   "date": "2025-08-01",
-   "name": "Umuganura Day",
-   "local_name": "Umunsi w'Umuganura"
-  },
-  {
-   "date": "2025-08-15",
-   "name": "Assumption Day",
-   "local_name": "Ijyanwa mu Ijuru rya Bikiramariya"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Christmas Day",
-   "local_name": "Noheli"
-  },
-  {
-   "date": "2025-12-26",
-   "name": "Boxing Day",
-   "local_name": "Umunsi ukurikira Noheli"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -291,6 +212,96 @@
    "date": "2027-12-27",
    "name": "Christmas Day (observed)",
    "local_name": "Noheli (yizihijwe)"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Ubunani"
+  },
+  {
+   "date": "2028-01-02",
+   "name": "Day after New Year's Day",
+   "local_name": "Umunsi ukurikira Ubunani"
+  },
+  {
+   "date": "2028-01-03",
+   "name": "New Year's Day (observed)",
+   "local_name": "Ubunani (yizihijwe)"
+  },
+  {
+   "date": "2028-02-01",
+   "name": "National Heroes' Day",
+   "local_name": "Umunsi w'Intwari"
+  },
+  {
+   "date": "2028-02-26",
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "Eid El Fitr (yagereranijwe)"
+  },
+  {
+   "date": "2028-02-28",
+   "name": "Eid al-Fitr (observed, estimated)",
+   "local_name": "Eid El Fitr (yizihijwe, yagereranijwe)"
+  },
+  {
+   "date": "2028-04-07",
+   "name": "Memorial Day of Genocide perpetrated against the Tutsi in 1994",
+   "local_name": "Umunsi wo Kwibuka Jenoside yakorewe Abatutsi mu 1994"
+  },
+  {
+   "date": "2028-04-14",
+   "name": "Good Friday",
+   "local_name": "Umunsi wa Gatanu Mutagatifu"
+  },
+  {
+   "date": "2028-04-17",
+   "name": "Easter Monday",
+   "local_name": "Ku wa mbere wa Pasika"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "Labor Day",
+   "local_name": "Umunsi Mukuru w'Umurimo"
+  },
+  {
+   "date": "2028-05-05",
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "Eid al-Adha (yagereranijwe)"
+  },
+  {
+   "date": "2028-07-01",
+   "name": "Independence Day",
+   "local_name": "Umunsi w'Ubwigenge"
+  },
+  {
+   "date": "2028-07-03",
+   "name": "Independence Day (observed)",
+   "local_name": "Umunsi w'Ubwigenge (yizihijwe)"
+  },
+  {
+   "date": "2028-07-04",
+   "name": "Liberation Day",
+   "local_name": "Umunsi wo Kwibohora"
+  },
+  {
+   "date": "2028-08-04",
+   "name": "Umuganura Day",
+   "local_name": "Umunsi w'Umuganura"
+  },
+  {
+   "date": "2028-08-15",
+   "name": "Assumption Day",
+   "local_name": "Ijyanwa mu Ijuru rya Bikiramariya"
+  },
+  {
+   "date": "2028-12-25",
+   "name": "Christmas Day",
+   "local_name": "Noheli"
+  },
+  {
+   "date": "2028-12-26",
+   "name": "Boxing Day",
+   "local_name": "Umunsi ukurikira Noheli"
   }
  ]
 }

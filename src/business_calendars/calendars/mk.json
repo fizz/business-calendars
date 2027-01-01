@@ -6,73 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Нова Година"
-  },
-  {
-   "date": "2025-01-07",
-   "name": "Christmas Day",
-   "local_name": "Божиќ"
-  },
-  {
-   "date": "2025-03-30",
-   "name": "Eid al-Fitr",
-   "local_name": "Рамазан Бајрам"
-  },
-  {
-   "date": "2025-03-31",
-   "name": "Eid al-Fitr (observed)",
-   "local_name": "Рамазан Бајрам (неработен ден)"
-  },
-  {
-   "date": "2025-04-21",
-   "name": "Easter Monday",
-   "local_name": "Велигден"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "Labor Day",
-   "local_name": "Ден на трудот"
-  },
-  {
-   "date": "2025-05-24",
-   "name": "Saints Cyril and Methodius Day",
-   "local_name": "Светите Кирил и Методиј - Ден на сесловенските просветители"
-  },
-  {
-   "date": "2025-08-02",
-   "name": "Republic Day",
-   "local_name": "Ден на Републиката"
-  },
-  {
-   "date": "2025-09-08",
-   "name": "Independence Day",
-   "local_name": "Ден на независноста"
-  },
-  {
-   "date": "2025-10-11",
-   "name": "National Uprising Day",
-   "local_name": "Ден на народното востание"
-  },
-  {
-   "date": "2025-10-23",
-   "name": "Macedonian Revolutionary Struggle Day",
-   "local_name": "Ден на македонската револуционерна борба"
-  },
-  {
-   "date": "2025-12-08",
-   "name": "Saint Clement of Ohrid Day",
-   "local_name": "Свети Климент Охридски"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -195,6 +135,61 @@
   },
   {
    "date": "2027-12-08",
+   "name": "Saint Clement of Ohrid Day",
+   "local_name": "Свети Климент Охридски"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Нова Година"
+  },
+  {
+   "date": "2028-01-07",
+   "name": "Christmas Day",
+   "local_name": "Божиќ"
+  },
+  {
+   "date": "2028-02-26",
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "Рамазан Бајрам (проценето)"
+  },
+  {
+   "date": "2028-04-17",
+   "name": "Easter Monday",
+   "local_name": "Велигден"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "Labor Day",
+   "local_name": "Ден на трудот"
+  },
+  {
+   "date": "2028-05-24",
+   "name": "Saints Cyril and Methodius Day",
+   "local_name": "Светите Кирил и Методиј - Ден на сесловенските просветители"
+  },
+  {
+   "date": "2028-08-02",
+   "name": "Republic Day",
+   "local_name": "Ден на Републиката"
+  },
+  {
+   "date": "2028-09-08",
+   "name": "Independence Day",
+   "local_name": "Ден на независноста"
+  },
+  {
+   "date": "2028-10-11",
+   "name": "National Uprising Day",
+   "local_name": "Ден на народното востание"
+  },
+  {
+   "date": "2028-10-23",
+   "name": "Macedonian Revolutionary Struggle Day",
+   "local_name": "Ден на македонската револуционерна борба"
+  },
+  {
+   "date": "2028-12-08",
    "name": "Saint Clement of Ohrid Day",
    "local_name": "Свети Климент Охридски"
   }

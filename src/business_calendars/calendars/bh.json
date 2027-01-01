@@ -6,83 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "رأس السنة الميلادية"
-  },
-  {
-   "date": "2025-03-30",
-   "name": "Eid al-Fitr",
-   "local_name": "عيد الفطر"
-  },
-  {
-   "date": "2025-03-31",
-   "name": "Eid al-Fitr",
-   "local_name": "عيد الفطر"
-  },
-  {
-   "date": "2025-04-01",
-   "name": "Eid al-Fitr",
-   "local_name": "عيد الفطر"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "Labor Day",
-   "local_name": "عيد العمال"
-  },
-  {
-   "date": "2025-06-06",
-   "name": "Eid al-Adha",
-   "local_name": "عيد الأضحى"
-  },
-  {
-   "date": "2025-06-07",
-   "name": "Eid al-Adha",
-   "local_name": "عيد الأضحى"
-  },
-  {
-   "date": "2025-06-08",
-   "name": "Eid al-Adha",
-   "local_name": "عيد الأضحى"
-  },
-  {
-   "date": "2025-06-26",
-   "name": "Islamic New Year",
-   "local_name": "رأس السنة الهجرية"
-  },
-  {
-   "date": "2025-07-05",
-   "name": "Ashura",
-   "local_name": "عاشوراء"
-  },
-  {
-   "date": "2025-07-06",
-   "name": "Ashura",
-   "local_name": "عاشوراء"
-  },
-  {
-   "date": "2025-09-04",
-   "name": "Prophet's Birthday",
-   "local_name": "المولد النبوي الشريف"
-  },
-  {
-   "date": "2025-12-16",
-   "name": "National Day",
-   "local_name": "العيد الوطني"
-  },
-  {
-   "date": "2025-12-17",
-   "name": "National Day",
-   "local_name": "العيد الوطني"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -220,6 +150,76 @@
   },
   {
    "date": "2027-12-17",
+   "name": "National Day",
+   "local_name": "العيد الوطني"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "رأس السنة الميلادية"
+  },
+  {
+   "date": "2028-02-26",
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "عيد الفطر (تقديري)"
+  },
+  {
+   "date": "2028-02-27",
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "عيد الفطر (تقديري)"
+  },
+  {
+   "date": "2028-02-28",
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "عيد الفطر (تقديري)"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "Labor Day",
+   "local_name": "عيد العمال"
+  },
+  {
+   "date": "2028-05-05",
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "عيد الأضحى (تقديري)"
+  },
+  {
+   "date": "2028-05-06",
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "عيد الأضحى (تقديري)"
+  },
+  {
+   "date": "2028-05-07",
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "عيد الأضحى (تقديري)"
+  },
+  {
+   "date": "2028-05-25",
+   "name": "Islamic New Year (estimated)",
+   "local_name": "رأس السنة الهجرية (تقديري)"
+  },
+  {
+   "date": "2028-06-02",
+   "name": "Ashura (estimated)",
+   "local_name": "عاشوراء (تقديري)"
+  },
+  {
+   "date": "2028-06-03",
+   "name": "Ashura (estimated)",
+   "local_name": "عاشوراء (تقديري)"
+  },
+  {
+   "date": "2028-08-03",
+   "name": "Prophet's Birthday (estimated)",
+   "local_name": "المولد النبوي الشريف (تقديري)"
+  },
+  {
+   "date": "2028-12-16",
+   "name": "National Day",
+   "local_name": "العيد الوطني"
+  },
+  {
+   "date": "2028-12-17",
    "name": "National Day",
    "local_name": "العيد الوطني"
   }

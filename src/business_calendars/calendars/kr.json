@@ -6,108 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "신정연휴"
-  },
-  {
-   "date": "2025-01-27",
-   "name": "Temporary Public Holiday",
-   "local_name": "임시공휴일"
-  },
-  {
-   "date": "2025-01-28",
-   "name": "The day preceding Korean New Year",
-   "local_name": "설날 전날"
-  },
-  {
-   "date": "2025-01-29",
-   "name": "Korean New Year",
-   "local_name": "설날"
-  },
-  {
-   "date": "2025-01-30",
-   "name": "The second day of Korean New Year",
-   "local_name": "설날 다음날"
-  },
-  {
-   "date": "2025-03-01",
-   "name": "Independence Movement Day",
-   "local_name": "삼일절"
-  },
-  {
-   "date": "2025-03-03",
-   "name": "Alternative holiday for Independence Movement Day",
-   "local_name": "삼일절 대체 휴일"
-  },
-  {
-   "date": "2025-05-05",
-   "name": "Buddha's Birthday; Children's Day",
-   "local_name": "부처님오신날; 어린이날"
-  },
-  {
-   "date": "2025-05-06",
-   "name": "Alternative holiday for Buddha's Birthday; Alternative holiday for Children's Day",
-   "local_name": "부처님오신날 대체 휴일; 어린이날 대체 휴일"
-  },
-  {
-   "date": "2025-06-03",
-   "name": "Presidential Election Day",
-   "local_name": "대통령 선거일"
-  },
-  {
-   "date": "2025-06-06",
-   "name": "Memorial Day",
-   "local_name": "현충일"
-  },
-  {
-   "date": "2025-08-15",
-   "name": "Liberation Day",
-   "local_name": "광복절"
-  },
-  {
-   "date": "2025-10-03",
-   "name": "National Foundation Day",
-   "local_name": "개천절"
-  },
-  {
-   "date": "2025-10-05",
-   "name": "The day preceding Chuseok",
-   "local_name": "추석 전날"
-  },
-  {
-   "date": "2025-10-06",
-   "name": "Chuseok",
-   "local_name": "추석"
-  },
-  {
-   "date": "2025-10-07",
-   "name": "The second day of Chuseok",
-   "local_name": "추석 다음날"
-  },
-  {
-   "date": "2025-10-08",
-   "name": "Alternative holiday for Chuseok",
-   "local_name": "추석 대체 휴일"
-  },
-  {
-   "date": "2025-10-09",
-   "name": "Hangul Day",
-   "local_name": "한글날"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Christmas Day",
-   "local_name": "기독탄신일"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -337,6 +242,96 @@
    "date": "2027-12-27",
    "name": "Alternative holiday for Christmas Day",
    "local_name": "기독탄신일 대체 휴일"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "신정연휴"
+  },
+  {
+   "date": "2028-01-26",
+   "name": "The day preceding Korean New Year",
+   "local_name": "설날 전날"
+  },
+  {
+   "date": "2028-01-27",
+   "name": "Korean New Year",
+   "local_name": "설날"
+  },
+  {
+   "date": "2028-01-28",
+   "name": "The second day of Korean New Year",
+   "local_name": "설날 다음날"
+  },
+  {
+   "date": "2028-03-01",
+   "name": "Independence Movement Day",
+   "local_name": "삼일절"
+  },
+  {
+   "date": "2028-04-12",
+   "name": "National Assembly Election Day",
+   "local_name": "국회의원 선거일"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "Labor Day",
+   "local_name": "노동절"
+  },
+  {
+   "date": "2028-05-02",
+   "name": "Buddha's Birthday",
+   "local_name": "부처님오신날"
+  },
+  {
+   "date": "2028-05-05",
+   "name": "Children's Day",
+   "local_name": "어린이날"
+  },
+  {
+   "date": "2028-06-06",
+   "name": "Memorial Day",
+   "local_name": "현충일"
+  },
+  {
+   "date": "2028-07-17",
+   "name": "Constitution Day",
+   "local_name": "제헌절"
+  },
+  {
+   "date": "2028-08-15",
+   "name": "Liberation Day",
+   "local_name": "광복절"
+  },
+  {
+   "date": "2028-10-02",
+   "name": "The day preceding Chuseok",
+   "local_name": "추석 전날"
+  },
+  {
+   "date": "2028-10-03",
+   "name": "Chuseok; National Foundation Day",
+   "local_name": "개천절; 추석"
+  },
+  {
+   "date": "2028-10-04",
+   "name": "The second day of Chuseok",
+   "local_name": "추석 다음날"
+  },
+  {
+   "date": "2028-10-05",
+   "name": "Alternative holiday for Chuseok",
+   "local_name": "추석 대체 휴일"
+  },
+  {
+   "date": "2028-10-09",
+   "name": "Hangul Day",
+   "local_name": "한글날"
+  },
+  {
+   "date": "2028-12-25",
+   "name": "Christmas Day",
+   "local_name": "기독탄신일"
   }
  ]
 }

@@ -6,108 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "元日"
-  },
-  {
-   "date": "2025-01-13",
-   "name": "Coming of Age Day",
-   "local_name": "成人の日"
-  },
-  {
-   "date": "2025-02-11",
-   "name": "Foundation Day",
-   "local_name": "建国記念の日"
-  },
-  {
-   "date": "2025-02-23",
-   "name": "Emperor's Birthday",
-   "local_name": "天皇誕生日"
-  },
-  {
-   "date": "2025-02-24",
-   "name": "Substitute Holiday",
-   "local_name": "振替休日"
-  },
-  {
-   "date": "2025-03-20",
-   "name": "Vernal Equinox Day",
-   "local_name": "春分の日"
-  },
-  {
-   "date": "2025-04-29",
-   "name": "Showa Day",
-   "local_name": "昭和の日"
-  },
-  {
-   "date": "2025-05-03",
-   "name": "Constitution Day",
-   "local_name": "憲法記念日"
-  },
-  {
-   "date": "2025-05-04",
-   "name": "Greenery Day",
-   "local_name": "みどりの日"
-  },
-  {
-   "date": "2025-05-05",
-   "name": "Children's Day",
-   "local_name": "こどもの日"
-  },
-  {
-   "date": "2025-05-06",
-   "name": "Substitute Holiday",
-   "local_name": "振替休日"
-  },
-  {
-   "date": "2025-07-21",
-   "name": "Marine Day",
-   "local_name": "海の日"
-  },
-  {
-   "date": "2025-08-11",
-   "name": "Mountain Day",
-   "local_name": "山の日"
-  },
-  {
-   "date": "2025-09-15",
-   "name": "Respect for the Aged Day",
-   "local_name": "敬老の日"
-  },
-  {
-   "date": "2025-09-23",
-   "name": "Autumnal Equinox Day",
-   "local_name": "秋分の日"
-  },
-  {
-   "date": "2025-10-13",
-   "name": "Sports Day",
-   "local_name": "スポーツの日"
-  },
-  {
-   "date": "2025-11-03",
-   "name": "Culture Day",
-   "local_name": "文化の日"
-  },
-  {
-   "date": "2025-11-23",
-   "name": "Labor Thanksgiving Day",
-   "local_name": "勤労感謝の日"
-  },
-  {
-   "date": "2025-11-24",
-   "name": "Substitute Holiday",
-   "local_name": "振替休日"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -280,6 +185,86 @@
   },
   {
    "date": "2027-11-23",
+   "name": "Labor Thanksgiving Day",
+   "local_name": "勤労感謝の日"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "元日"
+  },
+  {
+   "date": "2028-01-10",
+   "name": "Coming of Age Day",
+   "local_name": "成人の日"
+  },
+  {
+   "date": "2028-02-11",
+   "name": "Foundation Day",
+   "local_name": "建国記念の日"
+  },
+  {
+   "date": "2028-02-23",
+   "name": "Emperor's Birthday",
+   "local_name": "天皇誕生日"
+  },
+  {
+   "date": "2028-03-20",
+   "name": "Vernal Equinox Day",
+   "local_name": "春分の日"
+  },
+  {
+   "date": "2028-04-29",
+   "name": "Showa Day",
+   "local_name": "昭和の日"
+  },
+  {
+   "date": "2028-05-03",
+   "name": "Constitution Day",
+   "local_name": "憲法記念日"
+  },
+  {
+   "date": "2028-05-04",
+   "name": "Greenery Day",
+   "local_name": "みどりの日"
+  },
+  {
+   "date": "2028-05-05",
+   "name": "Children's Day",
+   "local_name": "こどもの日"
+  },
+  {
+   "date": "2028-07-17",
+   "name": "Marine Day",
+   "local_name": "海の日"
+  },
+  {
+   "date": "2028-08-11",
+   "name": "Mountain Day",
+   "local_name": "山の日"
+  },
+  {
+   "date": "2028-09-18",
+   "name": "Respect for the Aged Day",
+   "local_name": "敬老の日"
+  },
+  {
+   "date": "2028-09-22",
+   "name": "Autumnal Equinox Day",
+   "local_name": "秋分の日"
+  },
+  {
+   "date": "2028-10-09",
+   "name": "Sports Day",
+   "local_name": "スポーツの日"
+  },
+  {
+   "date": "2028-11-03",
+   "name": "Culture Day",
+   "local_name": "文化の日"
+  },
+  {
+   "date": "2028-11-23",
    "name": "Labor Thanksgiving Day",
    "local_name": "勤労感謝の日"
   }

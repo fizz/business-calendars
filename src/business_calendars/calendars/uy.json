@@ -6,38 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Año Nuevo"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "Workers' Day",
-   "local_name": "Día de los Trabajadores"
-  },
-  {
-   "date": "2025-07-18",
-   "name": "Constitution Day",
-   "local_name": "Jura de la Constitución"
-  },
-  {
-   "date": "2025-08-25",
-   "name": "Independence Declaration Day",
-   "local_name": "Declaratoria de la Independencia"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Family Day",
-   "local_name": "Día de la Familia"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -85,6 +60,31 @@
   },
   {
    "date": "2027-12-25",
+   "name": "Family Day",
+   "local_name": "Día de la Familia"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Año Nuevo"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "Workers' Day",
+   "local_name": "Día de los Trabajadores"
+  },
+  {
+   "date": "2028-07-18",
+   "name": "Constitution Day",
+   "local_name": "Jura de la Constitución"
+  },
+  {
+   "date": "2028-08-25",
+   "name": "Independence Declaration Day",
+   "local_name": "Declaratoria de la Independencia"
+  },
+  {
+   "date": "2028-12-25",
    "name": "Family Day",
    "local_name": "Día de la Familia"
   }

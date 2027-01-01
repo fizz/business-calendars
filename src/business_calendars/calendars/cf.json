@@ -6,83 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Jour de l'an"
-  },
-  {
-   "date": "2025-03-29",
-   "name": "Barthélemy Boganda Day",
-   "local_name": "Journée Barthélemy Boganda"
-  },
-  {
-   "date": "2025-03-30",
-   "name": "Eid al-Fitr",
-   "local_name": "Aïd al-Fitr"
-  },
-  {
-   "date": "2025-04-21",
-   "name": "Easter Monday",
-   "local_name": "Lundi de Pâques"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "Labor Day",
-   "local_name": "Fête du Travail"
-  },
-  {
-   "date": "2025-05-29",
-   "name": "Ascension Day",
-   "local_name": "Ascension"
-  },
-  {
-   "date": "2025-06-07",
-   "name": "Eid al-Adha",
-   "local_name": "Aïd al-Adha"
-  },
-  {
-   "date": "2025-06-09",
-   "name": "Pentecost Monday",
-   "local_name": "Lundi de Pentecôte"
-  },
-  {
-   "date": "2025-06-30",
-   "name": "General Prayer Day",
-   "local_name": "Journée de prière générale"
-  },
-  {
-   "date": "2025-08-13",
-   "name": "Independence Day",
-   "local_name": "Jour de l'indépendance"
-  },
-  {
-   "date": "2025-08-15",
-   "name": "Assumption Day",
-   "local_name": "Assomption"
-  },
-  {
-   "date": "2025-11-01",
-   "name": "All Saints' Day",
-   "local_name": "Toussaint"
-  },
-  {
-   "date": "2025-12-01",
-   "name": "National Day",
-   "local_name": "Fête nationale"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Christmas Day",
-   "local_name": "Jour de Noël"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -215,6 +145,76 @@
   },
   {
    "date": "2027-12-25",
+   "name": "Christmas Day",
+   "local_name": "Jour de Noël"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Jour de l'an"
+  },
+  {
+   "date": "2028-02-26",
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "Aïd al-Fitr (estimé)"
+  },
+  {
+   "date": "2028-03-29",
+   "name": "Barthélemy Boganda Day",
+   "local_name": "Journée Barthélemy Boganda"
+  },
+  {
+   "date": "2028-04-17",
+   "name": "Easter Monday",
+   "local_name": "Lundi de Pâques"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "Labor Day",
+   "local_name": "Fête du Travail"
+  },
+  {
+   "date": "2028-05-05",
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "Aïd al-Adha (estimé)"
+  },
+  {
+   "date": "2028-05-25",
+   "name": "Ascension Day",
+   "local_name": "Ascension"
+  },
+  {
+   "date": "2028-06-05",
+   "name": "Pentecost Monday",
+   "local_name": "Lundi de Pentecôte"
+  },
+  {
+   "date": "2028-06-30",
+   "name": "General Prayer Day",
+   "local_name": "Journée de prière générale"
+  },
+  {
+   "date": "2028-08-13",
+   "name": "Independence Day",
+   "local_name": "Jour de l'indépendance"
+  },
+  {
+   "date": "2028-08-15",
+   "name": "Assumption Day",
+   "local_name": "Assomption"
+  },
+  {
+   "date": "2028-11-01",
+   "name": "All Saints' Day",
+   "local_name": "Toussaint"
+  },
+  {
+   "date": "2028-12-01",
+   "name": "National Day",
+   "local_name": "Fête nationale"
+  },
+  {
+   "date": "2028-12-25",
    "name": "Christmas Day",
    "local_name": "Jour de Noël"
   }

@@ -6,63 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "Universal Fraternization Day",
-   "local_name": "Confraternização Universal"
-  },
-  {
-   "date": "2025-04-18",
-   "name": "Good Friday",
-   "local_name": "Sexta-feira Santa"
-  },
-  {
-   "date": "2025-04-21",
-   "name": "Tiradentes' Day",
-   "local_name": "Tiradentes"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "Worker's Day",
-   "local_name": "Dia do Trabalhador"
-  },
-  {
-   "date": "2025-09-07",
-   "name": "Independence Day",
-   "local_name": "Independência do Brasil"
-  },
-  {
-   "date": "2025-10-12",
-   "name": "Our Lady of Aparecida",
-   "local_name": "Nossa Senhora Aparecida"
-  },
-  {
-   "date": "2025-11-02",
-   "name": "All Souls' Day",
-   "local_name": "Finados"
-  },
-  {
-   "date": "2025-11-15",
-   "name": "Republic Proclamation Day",
-   "local_name": "Proclamação da República"
-  },
-  {
-   "date": "2025-11-20",
-   "name": "National Day of Zumbi and Black Awareness",
-   "local_name": "Dia Nacional de Zumbi e da Consciência Negra"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Christmas Day",
-   "local_name": "Natal"
-  },
   {
    "date": "2026-01-01",
    "name": "Universal Fraternization Day",
@@ -160,6 +110,56 @@
   },
   {
    "date": "2027-12-25",
+   "name": "Christmas Day",
+   "local_name": "Natal"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "Universal Fraternization Day",
+   "local_name": "Confraternização Universal"
+  },
+  {
+   "date": "2028-04-14",
+   "name": "Good Friday",
+   "local_name": "Sexta-feira Santa"
+  },
+  {
+   "date": "2028-04-21",
+   "name": "Tiradentes' Day",
+   "local_name": "Tiradentes"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "Worker's Day",
+   "local_name": "Dia do Trabalhador"
+  },
+  {
+   "date": "2028-09-07",
+   "name": "Independence Day",
+   "local_name": "Independência do Brasil"
+  },
+  {
+   "date": "2028-10-12",
+   "name": "Our Lady of Aparecida",
+   "local_name": "Nossa Senhora Aparecida"
+  },
+  {
+   "date": "2028-11-02",
+   "name": "All Souls' Day",
+   "local_name": "Finados"
+  },
+  {
+   "date": "2028-11-15",
+   "name": "Republic Proclamation Day",
+   "local_name": "Proclamação da República"
+  },
+  {
+   "date": "2028-11-20",
+   "name": "National Day of Zumbi and Black Awareness",
+   "local_name": "Dia Nacional de Zumbi e da Consciência Negra"
+  },
+  {
+   "date": "2028-12-25",
    "name": "Christmas Day",
    "local_name": "Natal"
   }

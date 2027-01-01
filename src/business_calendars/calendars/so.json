@@ -6,58 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Maalinta Sannadka Cusub"
-  },
-  {
-   "date": "2025-01-27",
-   "name": "Isra' and Mi'raj (estimated)",
-   "local_name": "Isra iyo Micraaj (la qiyaasay)"
-  },
-  {
-   "date": "2025-03-30",
-   "name": "Eid al-Fitr (estimated)",
-   "local_name": "Ciidul Fitri (la qiyaasay)"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "Labor Day",
-   "local_name": "Maalinta Shaqaalaha"
-  },
-  {
-   "date": "2025-06-06",
-   "name": "Eid al-Adha (estimated)",
-   "local_name": "Ciidul Adxa (la qiyaasay)"
-  },
-  {
-   "date": "2025-06-26",
-   "name": "Independence Day; Islamic New Year (estimated)",
-   "local_name": "Maalinta Xorriyadda; Sannadka Cusub ee Hijriga (la qiyaasay)"
-  },
-  {
-   "date": "2025-07-01",
-   "name": "Republic Day",
-   "local_name": "Maalinta Jamhuuriyadda"
-  },
-  {
-   "date": "2025-07-05",
-   "name": "Ashura (estimated)",
-   "local_name": "Caashuuraa (la qiyaasay)"
-  },
-  {
-   "date": "2025-09-04",
-   "name": "Prophet's Birthday (estimated)",
-   "local_name": "Mowliidka Nebiga (la qiyaasay)"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -160,6 +115,56 @@
   },
   {
    "date": "2027-12-25",
+   "name": "Isra' and Mi'raj (estimated)",
+   "local_name": "Isra iyo Micraaj (la qiyaasay)"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Maalinta Sannadka Cusub"
+  },
+  {
+   "date": "2028-02-26",
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "Ciidul Fitri (la qiyaasay)"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "Labor Day",
+   "local_name": "Maalinta Shaqaalaha"
+  },
+  {
+   "date": "2028-05-05",
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "Ciidul Adxa (la qiyaasay)"
+  },
+  {
+   "date": "2028-05-25",
+   "name": "Islamic New Year (estimated)",
+   "local_name": "Sannadka Cusub ee Hijriga (la qiyaasay)"
+  },
+  {
+   "date": "2028-06-03",
+   "name": "Ashura (estimated)",
+   "local_name": "Caashuuraa (la qiyaasay)"
+  },
+  {
+   "date": "2028-06-26",
+   "name": "Independence Day",
+   "local_name": "Maalinta Xorriyadda"
+  },
+  {
+   "date": "2028-07-01",
+   "name": "Republic Day",
+   "local_name": "Maalinta Jamhuuriyadda"
+  },
+  {
+   "date": "2028-08-03",
+   "name": "Prophet's Birthday (estimated)",
+   "local_name": "Mowliidka Nebiga (la qiyaasay)"
+  },
+  {
+   "date": "2028-12-14",
    "name": "Isra' and Mi'raj (estimated)",
    "local_name": "Isra iyo Micraaj (la qiyaasay)"
   }

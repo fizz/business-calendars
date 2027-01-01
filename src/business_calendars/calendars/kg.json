@@ -6,116 +6,16 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [
   2026,
   2027
  ],
- "workdays": [
-  {
-   "date": "2025-01-11",
-   "name": "make-up workday"
-  }
- ],
+ "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Жаңы жыл"
-  },
-  {
-   "date": "2025-01-02",
-   "name": "Day off (substituted from 01/11/2025)",
-   "local_name": "Эс алуу күнү (11.01.2025 күнүнөн которулган)"
-  },
-  {
-   "date": "2025-01-03",
-   "name": "Additional public holiday",
-   "local_name": "Кошумча эс алуу күнү"
-  },
-  {
-   "date": "2025-01-06",
-   "name": "Additional public holiday",
-   "local_name": "Кошумча эс алуу күнү"
-  },
-  {
-   "date": "2025-01-07",
-   "name": "Christmas Day",
-   "local_name": "Ыйса Пайгамбардын туулган күнү"
-  },
-  {
-   "date": "2025-03-08",
-   "name": "International Women's Day",
-   "local_name": "Аялдардын эл аралык күнү"
-  },
-  {
-   "date": "2025-03-21",
-   "name": "Nooruz Holiday",
-   "local_name": "Элдик Нооруз майрамы"
-  },
-  {
-   "date": "2025-03-30",
-   "name": "Eid al-Fitr",
-   "local_name": "Орозо айт"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "Labor Day",
-   "local_name": "Эмгек майрамы"
-  },
-  {
-   "date": "2025-05-02",
-   "name": "May Holidays",
-   "local_name": "Май каникулдары"
-  },
-  {
-   "date": "2025-05-03",
-   "name": "May Holidays",
-   "local_name": "Май каникулдары"
-  },
-  {
-   "date": "2025-05-04",
-   "name": "May Holidays",
-   "local_name": "Май каникулдары"
-  },
-  {
-   "date": "2025-05-05",
-   "name": "Constitution Day",
-   "local_name": "Кыргыз Республикасынын Конституция күнү"
-  },
-  {
-   "date": "2025-05-06",
-   "name": "May Holidays",
-   "local_name": "Май каникулдары"
-  },
-  {
-   "date": "2025-05-07",
-   "name": "May Holidays",
-   "local_name": "Май каникулдары"
-  },
-  {
-   "date": "2025-05-08",
-   "name": "May Holidays",
-   "local_name": "Май каникулдары"
-  },
-  {
-   "date": "2025-05-09",
-   "name": "Victory Day",
-   "local_name": "Жеңиш күнү"
-  },
-  {
-   "date": "2025-06-06",
-   "name": "Eid al-Adha",
-   "local_name": "Курман айт"
-  },
-  {
-   "date": "2025-08-31",
-   "name": "Independence Day",
-   "local_name": "Кыргыз Республикасынын Көз карандысыздыгынын күнү"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -323,6 +223,106 @@
   },
   {
    "date": "2027-08-31",
+   "name": "Independence Day",
+   "local_name": "Кыргыз Республикасынын Көз карандысыздыгынын күнү"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Жаңы жыл"
+  },
+  {
+   "date": "2028-01-02",
+   "name": "New Year Holidays",
+   "local_name": "Жаңы жылдык каникулдар"
+  },
+  {
+   "date": "2028-01-03",
+   "name": "New Year Holidays",
+   "local_name": "Жаңы жылдык каникулдар"
+  },
+  {
+   "date": "2028-01-04",
+   "name": "New Year Holidays",
+   "local_name": "Жаңы жылдык каникулдар"
+  },
+  {
+   "date": "2028-01-05",
+   "name": "New Year Holidays",
+   "local_name": "Жаңы жылдык каникулдар"
+  },
+  {
+   "date": "2028-01-06",
+   "name": "New Year Holidays",
+   "local_name": "Жаңы жылдык каникулдар"
+  },
+  {
+   "date": "2028-01-07",
+   "name": "Christmas Day",
+   "local_name": "Ыйса Пайгамбардын туулган күнү"
+  },
+  {
+   "date": "2028-02-26",
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "Орозо айт (болжолдуу)"
+  },
+  {
+   "date": "2028-03-08",
+   "name": "International Women's Day",
+   "local_name": "Аялдардын эл аралык күнү"
+  },
+  {
+   "date": "2028-03-21",
+   "name": "Nooruz Holiday",
+   "local_name": "Элдик Нооруз майрамы"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "Labor Day",
+   "local_name": "Эмгек майрамы"
+  },
+  {
+   "date": "2028-05-02",
+   "name": "May Holidays",
+   "local_name": "Май каникулдары"
+  },
+  {
+   "date": "2028-05-03",
+   "name": "May Holidays",
+   "local_name": "Май каникулдары"
+  },
+  {
+   "date": "2028-05-04",
+   "name": "May Holidays",
+   "local_name": "Май каникулдары"
+  },
+  {
+   "date": "2028-05-05",
+   "name": "Constitution Day; Eid al-Adha (estimated)",
+   "local_name": "Курман айт (болжолдуу); Кыргыз Республикасынын Конституция күнү"
+  },
+  {
+   "date": "2028-05-06",
+   "name": "May Holidays",
+   "local_name": "Май каникулдары"
+  },
+  {
+   "date": "2028-05-07",
+   "name": "May Holidays",
+   "local_name": "Май каникулдары"
+  },
+  {
+   "date": "2028-05-08",
+   "name": "May Holidays",
+   "local_name": "Май каникулдары"
+  },
+  {
+   "date": "2028-05-09",
+   "name": "Victory Day",
+   "local_name": "Жеңиш күнү"
+  },
+  {
+   "date": "2028-08-31",
    "name": "Independence Day",
    "local_name": "Кыргыз Республикасынын Көз карандысыздыгынын күнү"
   }

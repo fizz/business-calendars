@@ -6,201 +6,21 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [
-  2027
+  2027,
+  2028
  ],
  "workdays": [
-  {
-   "date": "2025-01-11",
-   "name": "make-up workday"
-  },
-  {
-   "date": "2025-03-22",
-   "name": "make-up workday"
-  },
-  {
-   "date": "2025-03-29",
-   "name": "make-up workday"
-  },
-  {
-   "date": "2025-11-08",
-   "name": "make-up workday"
-  },
   {
    "date": "2026-01-03",
    "name": "make-up workday"
   }
  ],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "နိုင်ငံတကာနှစ်သစ်ကူးနေ့"
-  },
-  {
-   "date": "2025-01-04",
-   "name": "Independence Day",
-   "local_name": "လွတ်လပ်ရေးနေ့"
-  },
-  {
-   "date": "2025-01-29",
-   "name": "Chinese New Year",
-   "local_name": "တရုတ်နှစ်သစ်ကူးနေ့"
-  },
-  {
-   "date": "2025-02-12",
-   "name": "Union Day",
-   "local_name": "ပြည်ထောင်စုနေ့"
-  },
-  {
-   "date": "2025-03-02",
-   "name": "Peasants' Day",
-   "local_name": "တောင်သူလယ်သမားနေ့"
-  },
-  {
-   "date": "2025-03-12",
-   "name": "Day off (substituted from 03/22/2025)",
-   "local_name": "အလုပ်ပိတ်ရက် (22-03-2025 မှ ပြန်လဲထားသည်)"
-  },
-  {
-   "date": "2025-03-13",
-   "name": "Full Moon Day of Tabaung",
-   "local_name": "တပေါင်းလပြည့်နေ့"
-  },
-  {
-   "date": "2025-03-14",
-   "name": "Day off (substituted from 03/29/2025)",
-   "local_name": "အလုပ်ပိတ်ရက် (29-03-2025 မှ ပြန်လဲထားသည်)"
-  },
-  {
-   "date": "2025-03-27",
-   "name": "Armed Forces Day",
-   "local_name": "တပ်မတော်နေ့"
-  },
-  {
-   "date": "2025-04-13",
-   "name": "Myanmar New Year",
-   "local_name": "မြန်မာနှစ်သစ်ကူး ရုံးပိတ်ရက်များ"
-  },
-  {
-   "date": "2025-04-14",
-   "name": "Myanmar New Year",
-   "local_name": "မြန်မာနှစ်သစ်ကူး ရုံးပိတ်ရက်များ"
-  },
-  {
-   "date": "2025-04-15",
-   "name": "Myanmar New Year",
-   "local_name": "မြန်မာနှစ်သစ်ကူး ရုံးပိတ်ရက်များ"
-  },
-  {
-   "date": "2025-04-16",
-   "name": "Myanmar New Year",
-   "local_name": "မြန်မာနှစ်သစ်ကူး ရုံးပိတ်ရက်များ"
-  },
-  {
-   "date": "2025-04-17",
-   "name": "Myanmar New Year",
-   "local_name": "မြန်မာနှစ်သစ်ကူး ရုံးပိတ်ရက်များ"
-  },
-  {
-   "date": "2025-04-18",
-   "name": "Myanmar New Year",
-   "local_name": "မြန်မာနှစ်သစ်ကူး ရုံးပိတ်ရက်များ"
-  },
-  {
-   "date": "2025-04-19",
-   "name": "Myanmar New Year",
-   "local_name": "မြန်မာနှစ်သစ်ကူး ရုံးပိတ်ရက်များ"
-  },
-  {
-   "date": "2025-04-20",
-   "name": "Myanmar New Year",
-   "local_name": "မြန်မာနှစ်သစ်ကူး ရုံးပိတ်ရက်များ"
-  },
-  {
-   "date": "2025-04-21",
-   "name": "Myanmar New Year",
-   "local_name": "မြန်မာနှစ်သစ်ကူး ရုံးပိတ်ရက်များ"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "May Day",
-   "local_name": "မေဒေးနေ့"
-  },
-  {
-   "date": "2025-05-11",
-   "name": "Full Moon Day of Kason",
-   "local_name": "ကဆုန်လပြည့်နေ့"
-  },
-  {
-   "date": "2025-06-07",
-   "name": "Eid al-Adha",
-   "local_name": "အီဒုလ်အဿွဟာနေ့"
-  },
-  {
-   "date": "2025-07-09",
-   "name": "Full Moon Day of Waso",
-   "local_name": "ဝါဆိုလပြည့်နေ့"
-  },
-  {
-   "date": "2025-07-19",
-   "name": "Martyrs' Day",
-   "local_name": "အာဇာနည်နေ့"
-  },
-  {
-   "date": "2025-10-05",
-   "name": "Thadingyut Holidays",
-   "local_name": "သီတင်းကျွတ်ပိတ်ရက်များ"
-  },
-  {
-   "date": "2025-10-06",
-   "name": "Thadingyut Holidays",
-   "local_name": "သီတင်းကျွတ်ပိတ်ရက်များ"
-  },
-  {
-   "date": "2025-10-07",
-   "name": "Thadingyut Holidays",
-   "local_name": "သီတင်းကျွတ်ပိတ်ရက်များ"
-  },
-  {
-   "date": "2025-10-21",
-   "name": "Diwali",
-   "local_name": "ဒီပါဝလီနေ့"
-  },
-  {
-   "date": "2025-11-03",
-   "name": "Day off (substituted from 11/08/2025)",
-   "local_name": "အလုပ်ပိတ်ရက် (08-11-2025 မှ ပြန်လဲထားသည်)"
-  },
-  {
-   "date": "2025-11-04",
-   "name": "Full Moon Day of Tazaungmon",
-   "local_name": "တန်ဆောင်တိုင်လပြည့်နေ့"
-  },
-  {
-   "date": "2025-11-14",
-   "name": "National Day",
-   "local_name": "အမျိုးသားနေ့"
-  },
-  {
-   "date": "2025-12-19",
-   "name": "Karen New Year",
-   "local_name": "ကရင်နှစ်သစ်ကူးနေ့"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Christmas Day",
-   "local_name": "ခရစ္စမတ်နေ့"
-  },
-  {
-   "date": "2025-12-26",
-   "name": "Day off (substituted from 01/03/2026)",
-   "local_name": "အလုပ်ပိတ်ရက် (03-01-2026 မှ ပြန်လဲထားသည်)"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -485,6 +305,151 @@
    "date": "2027-12-28",
    "name": "Karen New Year",
    "local_name": "ကရင်နှစ်သစ်ကူးနေ့"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "နိုင်ငံတကာနှစ်သစ်ကူးနေ့"
+  },
+  {
+   "date": "2028-01-04",
+   "name": "Independence Day",
+   "local_name": "လွတ်လပ်ရေးနေ့"
+  },
+  {
+   "date": "2028-01-26",
+   "name": "Chinese New Year",
+   "local_name": "တရုတ်နှစ်သစ်ကူးနေ့"
+  },
+  {
+   "date": "2028-02-12",
+   "name": "Union Day",
+   "local_name": "ပြည်ထောင်စုနေ့"
+  },
+  {
+   "date": "2028-03-02",
+   "name": "Peasants' Day",
+   "local_name": "တောင်သူလယ်သမားနေ့"
+  },
+  {
+   "date": "2028-03-10",
+   "name": "Full Moon Day of Tabaung",
+   "local_name": "တပေါင်းလပြည့်နေ့"
+  },
+  {
+   "date": "2028-03-27",
+   "name": "Armed Forces Day",
+   "local_name": "တပ်မတော်နေ့"
+  },
+  {
+   "date": "2028-04-13",
+   "name": "Myanmar New Year",
+   "local_name": "မြန်မာနှစ်သစ်ကူး ရုံးပိတ်ရက်များ"
+  },
+  {
+   "date": "2028-04-14",
+   "name": "Myanmar New Year",
+   "local_name": "မြန်မာနှစ်သစ်ကူး ရုံးပိတ်ရက်များ"
+  },
+  {
+   "date": "2028-04-15",
+   "name": "Myanmar New Year",
+   "local_name": "မြန်မာနှစ်သစ်ကူး ရုံးပိတ်ရက်များ"
+  },
+  {
+   "date": "2028-04-16",
+   "name": "Myanmar New Year",
+   "local_name": "မြန်မာနှစ်သစ်ကူး ရုံးပိတ်ရက်များ"
+  },
+  {
+   "date": "2028-04-17",
+   "name": "Myanmar New Year",
+   "local_name": "မြန်မာနှစ်သစ်ကူး ရုံးပိတ်ရက်များ"
+  },
+  {
+   "date": "2028-04-18",
+   "name": "Myanmar New Year",
+   "local_name": "မြန်မာနှစ်သစ်ကူး ရုံးပိတ်ရက်များ"
+  },
+  {
+   "date": "2028-04-19",
+   "name": "Myanmar New Year",
+   "local_name": "မြန်မာနှစ်သစ်ကူး ရုံးပိတ်ရက်များ"
+  },
+  {
+   "date": "2028-04-20",
+   "name": "Myanmar New Year",
+   "local_name": "မြန်မာနှစ်သစ်ကူး ရုံးပိတ်ရက်များ"
+  },
+  {
+   "date": "2028-04-21",
+   "name": "Myanmar New Year",
+   "local_name": "မြန်မာနှစ်သစ်ကူး ရုံးပိတ်ရက်များ"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "May Day",
+   "local_name": "မေဒေးနေ့"
+  },
+  {
+   "date": "2028-05-06",
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "အီဒုလ်အဿွဟာနေ့ (ခန့်မှန်း)"
+  },
+  {
+   "date": "2028-05-08",
+   "name": "Full Moon Day of Kason",
+   "local_name": "ကဆုန်လပြည့်နေ့"
+  },
+  {
+   "date": "2028-07-06",
+   "name": "Full Moon Day of Waso",
+   "local_name": "ဝါဆိုလပြည့်နေ့"
+  },
+  {
+   "date": "2028-07-19",
+   "name": "Martyrs' Day",
+   "local_name": "အာဇာနည်နေ့"
+  },
+  {
+   "date": "2028-10-02",
+   "name": "Thadingyut Holidays",
+   "local_name": "သီတင်းကျွတ်ပိတ်ရက်များ"
+  },
+  {
+   "date": "2028-10-03",
+   "name": "Thadingyut Holidays",
+   "local_name": "သီတင်းကျွတ်ပိတ်ရက်များ"
+  },
+  {
+   "date": "2028-10-04",
+   "name": "Thadingyut Holidays",
+   "local_name": "သီတင်းကျွတ်ပိတ်ရက်များ"
+  },
+  {
+   "date": "2028-10-18",
+   "name": "Diwali",
+   "local_name": "ဒီပါဝလီနေ့"
+  },
+  {
+   "date": "2028-11-01",
+   "name": "Full Moon Day of Tazaungmon",
+   "local_name": "တန်ဆောင်တိုင်လပြည့်နေ့"
+  },
+  {
+   "date": "2028-11-11",
+   "name": "National Day",
+   "local_name": "အမျိုးသားနေ့"
+  },
+  {
+   "date": "2028-12-16",
+   "name": "Karen New Year",
+   "local_name": "ကရင်နှစ်သစ်ကူးနေ့"
+  },
+  {
+   "date": "2028-12-25",
+   "name": "Christmas Day",
+   "local_name": "ခရစ္စမတ်နေ့"
   }
  ]
 }

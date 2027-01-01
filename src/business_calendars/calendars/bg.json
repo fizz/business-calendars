@@ -6,98 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Нова година"
-  },
-  {
-   "date": "2025-03-03",
-   "name": "Liberation Day",
-   "local_name": "Ден на Освобождението на България от османско иго"
-  },
-  {
-   "date": "2025-04-18",
-   "name": "Good Friday",
-   "local_name": "Велики петък"
-  },
-  {
-   "date": "2025-04-19",
-   "name": "Holy Saturday",
-   "local_name": "Велика събота"
-  },
-  {
-   "date": "2025-04-20",
-   "name": "Easter",
-   "local_name": "Великден"
-  },
-  {
-   "date": "2025-04-21",
-   "name": "Easter",
-   "local_name": "Великден"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "Labor Day and International Workers' Solidarity Day",
-   "local_name": "Ден на труда и на международната работническа солидарност"
-  },
-  {
-   "date": "2025-05-06",
-   "name": "Saint George's Day, Day of the Bulgarian Army",
-   "local_name": "Гергьовден, Ден на храбростта и Българската армия"
-  },
-  {
-   "date": "2025-05-24",
-   "name": "Day of Slavonic Alphabet, Bulgarian Enlightenment and Culture",
-   "local_name": "Ден на светите братя Кирил и Методий, на българската азбука, просвета и култура и на славянската книжовност"
-  },
-  {
-   "date": "2025-05-26",
-   "name": "Day of Slavonic Alphabet, Bulgarian Enlightenment and Culture (observed)",
-   "local_name": "Ден на светите братя Кирил и Методий, на българската азбука, просвета и култура и на славянската книжовност (почивен ден)"
-  },
-  {
-   "date": "2025-09-06",
-   "name": "Unification Day",
-   "local_name": "Ден на Съединението"
-  },
-  {
-   "date": "2025-09-08",
-   "name": "Unification Day (observed)",
-   "local_name": "Ден на Съединението (почивен ден)"
-  },
-  {
-   "date": "2025-09-22",
-   "name": "Independence Day",
-   "local_name": "Ден на Независимостта на България"
-  },
-  {
-   "date": "2025-12-24",
-   "name": "Christmas Eve",
-   "local_name": "Бъдни вечер"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Christmas Day",
-   "local_name": "Рождество Христово"
-  },
-  {
-   "date": "2025-12-26",
-   "name": "Christmas Day",
-   "local_name": "Рождество Христово"
-  },
-  {
-   "date": "2025-12-31",
-   "name": "Non-working day",
-   "local_name": "Неприсъствен ден"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -267,6 +182,91 @@
    "date": "2027-12-28",
    "name": "Christmas Day (observed)",
    "local_name": "Рождество Христово (почивен ден)"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Нова година"
+  },
+  {
+   "date": "2028-01-03",
+   "name": "New Year's Day (observed)",
+   "local_name": "Нова година (почивен ден)"
+  },
+  {
+   "date": "2028-03-03",
+   "name": "Liberation Day",
+   "local_name": "Ден на Освобождението на България от османско иго"
+  },
+  {
+   "date": "2028-04-14",
+   "name": "Good Friday",
+   "local_name": "Велики петък"
+  },
+  {
+   "date": "2028-04-15",
+   "name": "Holy Saturday",
+   "local_name": "Велика събота"
+  },
+  {
+   "date": "2028-04-16",
+   "name": "Easter",
+   "local_name": "Великден"
+  },
+  {
+   "date": "2028-04-17",
+   "name": "Easter",
+   "local_name": "Великден"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "Labor Day and International Workers' Solidarity Day",
+   "local_name": "Ден на труда и на международната работническа солидарност"
+  },
+  {
+   "date": "2028-05-06",
+   "name": "Saint George's Day, Day of the Bulgarian Army",
+   "local_name": "Гергьовден, Ден на храбростта и Българската армия"
+  },
+  {
+   "date": "2028-05-08",
+   "name": "Saint George's Day, Day of the Bulgarian Army (observed)",
+   "local_name": "Гергьовден, Ден на храбростта и Българската армия (почивен ден)"
+  },
+  {
+   "date": "2028-05-24",
+   "name": "Day of Slavonic Alphabet, Bulgarian Enlightenment and Culture",
+   "local_name": "Ден на светите братя Кирил и Методий, на българската азбука, просвета и култура и на славянската книжовност"
+  },
+  {
+   "date": "2028-09-06",
+   "name": "Unification Day",
+   "local_name": "Ден на Съединението"
+  },
+  {
+   "date": "2028-09-22",
+   "name": "Independence Day",
+   "local_name": "Ден на Независимостта на България"
+  },
+  {
+   "date": "2028-12-24",
+   "name": "Christmas Eve",
+   "local_name": "Бъдни вечер"
+  },
+  {
+   "date": "2028-12-25",
+   "name": "Christmas Day",
+   "local_name": "Рождество Христово"
+  },
+  {
+   "date": "2028-12-26",
+   "name": "Christmas Day",
+   "local_name": "Рождество Христово"
+  },
+  {
+   "date": "2028-12-27",
+   "name": "Christmas Eve (observed)",
+   "local_name": "Бъдни вечер (почивен ден)"
   }
  ]
 }

@@ -6,98 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Jour de l'an"
-  },
-  {
-   "date": "2025-02-05",
-   "name": "Unity Day",
-   "local_name": "Fête de l'Unité"
-  },
-  {
-   "date": "2025-03-30",
-   "name": "Eid al-Fitr",
-   "local_name": "Aid-El-Fithr"
-  },
-  {
-   "date": "2025-03-31",
-   "name": "Eid al-Fitr (observed)",
-   "local_name": "Aid-El-Fithr (observé)"
-  },
-  {
-   "date": "2025-04-06",
-   "name": "Commemoration of the Assassination of President Cyprien Ntaryamira",
-   "local_name": "Commémoration de l'Assassinat du Président Cyprien Ntaryamira"
-  },
-  {
-   "date": "2025-04-07",
-   "name": "Commemoration of the Assassination of President Cyprien Ntaryamira (observed)",
-   "local_name": "Commémoration de l'Assassinat du Président Cyprien Ntaryamira (observé)"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "International Labor Day",
-   "local_name": "Fête Internationale du Travail"
-  },
-  {
-   "date": "2025-05-29",
-   "name": "Ascension Day",
-   "local_name": "Jour de l'Ascension"
-  },
-  {
-   "date": "2025-06-06",
-   "name": "Eid al-Adha",
-   "local_name": "Aid-El-Adha"
-  },
-  {
-   "date": "2025-06-08",
-   "name": "National Day of Patriotism and Commemoration of the Death of President Pierre Nkurunziza",
-   "local_name": "Journée Nationale du Patriotisme et Commémoration de la Mort du Président Pierre Nkurunziza"
-  },
-  {
-   "date": "2025-06-09",
-   "name": "National Day of Patriotism and Commemoration of the Death of President Pierre Nkurunziza (observed)",
-   "local_name": "Journée Nationale du Patriotisme et Commémoration de la Mort du Président Pierre Nkurunziza (observé)"
-  },
-  {
-   "date": "2025-07-01",
-   "name": "Independence Day",
-   "local_name": "Anniversaire de l'Indépendance"
-  },
-  {
-   "date": "2025-08-15",
-   "name": "Assumption Day",
-   "local_name": "Assomption"
-  },
-  {
-   "date": "2025-10-13",
-   "name": "Commemoration of the Assassination of National Hero, Prince Louis Rwagasore",
-   "local_name": "Commémoration de l'Assassinat du Héros National, le Prince Louis Rwagasore"
-  },
-  {
-   "date": "2025-10-21",
-   "name": "Commemoration of the Assassination of President Melchior Ndadaye",
-   "local_name": "Commémoration de l'Assassinat du Président Melchior Ndadaye"
-  },
-  {
-   "date": "2025-11-01",
-   "name": "All Saints' Day",
-   "local_name": "Toussaint"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Christmas Day",
-   "local_name": "Noël"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -250,6 +165,76 @@
   },
   {
    "date": "2027-12-25",
+   "name": "Christmas Day",
+   "local_name": "Noël"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Jour de l'an"
+  },
+  {
+   "date": "2028-02-05",
+   "name": "Unity Day",
+   "local_name": "Fête de l'Unité"
+  },
+  {
+   "date": "2028-02-26",
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "Aid-El-Fithr (estimé)"
+  },
+  {
+   "date": "2028-04-06",
+   "name": "Commemoration of the Assassination of President Cyprien Ntaryamira",
+   "local_name": "Commémoration de l'Assassinat du Président Cyprien Ntaryamira"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "International Labor Day",
+   "local_name": "Fête Internationale du Travail"
+  },
+  {
+   "date": "2028-05-05",
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "Aid-El-Adha (estimé)"
+  },
+  {
+   "date": "2028-05-25",
+   "name": "Ascension Day",
+   "local_name": "Jour de l'Ascension"
+  },
+  {
+   "date": "2028-06-08",
+   "name": "National Day of Patriotism and Commemoration of the Death of President Pierre Nkurunziza",
+   "local_name": "Journée Nationale du Patriotisme et Commémoration de la Mort du Président Pierre Nkurunziza"
+  },
+  {
+   "date": "2028-07-01",
+   "name": "Independence Day",
+   "local_name": "Anniversaire de l'Indépendance"
+  },
+  {
+   "date": "2028-08-15",
+   "name": "Assumption Day",
+   "local_name": "Assomption"
+  },
+  {
+   "date": "2028-10-13",
+   "name": "Commemoration of the Assassination of National Hero, Prince Louis Rwagasore",
+   "local_name": "Commémoration de l'Assassinat du Héros National, le Prince Louis Rwagasore"
+  },
+  {
+   "date": "2028-10-21",
+   "name": "Commemoration of the Assassination of President Melchior Ndadaye",
+   "local_name": "Commémoration de l'Assassinat du Président Melchior Ndadaye"
+  },
+  {
+   "date": "2028-11-01",
+   "name": "All Saints' Day",
+   "local_name": "Toussaint"
+  },
+  {
+   "date": "2028-12-25",
    "name": "Christmas Day",
    "local_name": "Noël"
   }

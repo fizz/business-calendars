@@ -6,65 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day"
-  },
-  {
-   "date": "2025-01-15",
-   "name": "John Chilembwe Day"
-  },
-  {
-   "date": "2025-03-03",
-   "name": "Martyrs Day"
-  },
-  {
-   "date": "2025-04-18",
-   "name": "Good Friday"
-  },
-  {
-   "date": "2025-04-21",
-   "name": "Easter Monday"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "Labour Day"
-  },
-  {
-   "date": "2025-05-14",
-   "name": "Kamuzu Day"
-  },
-  {
-   "date": "2025-07-06",
-   "name": "Independence Day"
-  },
-  {
-   "date": "2025-07-07",
-   "name": "Independence Day (observed)"
-  },
-  {
-   "date": "2025-09-16",
-   "name": "General Election Day"
-  },
-  {
-   "date": "2025-10-15",
-   "name": "Mother's Day"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Christmas Day"
-  },
-  {
-   "date": "2025-12-26",
-   "name": "Boxing Day"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day"
@@ -168,6 +116,66 @@
   {
    "date": "2027-12-28",
    "name": "Boxing Day (observed)"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day"
+  },
+  {
+   "date": "2028-01-03",
+   "name": "New Year's Day (observed)"
+  },
+  {
+   "date": "2028-01-15",
+   "name": "John Chilembwe Day"
+  },
+  {
+   "date": "2028-01-17",
+   "name": "John Chilembwe Day (observed)"
+  },
+  {
+   "date": "2028-03-03",
+   "name": "Martyrs Day"
+  },
+  {
+   "date": "2028-04-14",
+   "name": "Good Friday"
+  },
+  {
+   "date": "2028-04-17",
+   "name": "Easter Monday"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "Labour Day"
+  },
+  {
+   "date": "2028-05-14",
+   "name": "Kamuzu Day"
+  },
+  {
+   "date": "2028-05-15",
+   "name": "Kamuzu Day (observed)"
+  },
+  {
+   "date": "2028-07-06",
+   "name": "Independence Day"
+  },
+  {
+   "date": "2028-10-15",
+   "name": "Mother's Day"
+  },
+  {
+   "date": "2028-10-16",
+   "name": "Mother's Day (observed)"
+  },
+  {
+   "date": "2028-12-25",
+   "name": "Christmas Day"
+  },
+  {
+   "date": "2028-12-26",
+   "name": "Boxing Day"
   }
  ]
 }

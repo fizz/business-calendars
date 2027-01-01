@@ -6,93 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Año Nuevo"
-  },
-  {
-   "date": "2025-03-03",
-   "name": "Carnival",
-   "local_name": "Carnaval"
-  },
-  {
-   "date": "2025-03-04",
-   "name": "Carnival",
-   "local_name": "Carnaval"
-  },
-  {
-   "date": "2025-04-18",
-   "name": "Good Friday",
-   "local_name": "Viernes Santo"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "Labor Day",
-   "local_name": "Día del Trabajo"
-  },
-  {
-   "date": "2025-05-02",
-   "name": "Labor Day (observed)",
-   "local_name": "Día del Trabajo (observado)"
-  },
-  {
-   "date": "2025-05-23",
-   "name": "The Battle of Pichincha (observed)",
-   "local_name": "Batalla de Pichincha (observado)"
-  },
-  {
-   "date": "2025-05-24",
-   "name": "The Battle of Pichincha",
-   "local_name": "Batalla de Pichincha"
-  },
-  {
-   "date": "2025-08-10",
-   "name": "Declaration of Independence of Quito",
-   "local_name": "Primer Grito de Independencia"
-  },
-  {
-   "date": "2025-08-11",
-   "name": "Declaration of Independence of Quito (observed)",
-   "local_name": "Primer Grito de Independencia (observado)"
-  },
-  {
-   "date": "2025-10-09",
-   "name": "Independence of Guayaquil",
-   "local_name": "Independencia de Guayaquil"
-  },
-  {
-   "date": "2025-10-10",
-   "name": "Independence of Guayaquil (observed)",
-   "local_name": "Independencia de Guayaquil (observado)"
-  },
-  {
-   "date": "2025-11-02",
-   "name": "All Souls' Day",
-   "local_name": "Día de Difuntos"
-  },
-  {
-   "date": "2025-11-03",
-   "name": "Independence of Cuenca",
-   "local_name": "Independencia de Cuenca"
-  },
-  {
-   "date": "2025-11-04",
-   "name": "All Souls' Day (observed)",
-   "local_name": "Día de Difuntos (observado)"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Christmas Day",
-   "local_name": "Navidad"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -237,6 +157,71 @@
    "date": "2027-12-31",
    "name": "New Year's Day (observed)",
    "local_name": "Año Nuevo (observado)"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Año Nuevo"
+  },
+  {
+   "date": "2028-02-28",
+   "name": "Carnival",
+   "local_name": "Carnaval"
+  },
+  {
+   "date": "2028-02-29",
+   "name": "Carnival",
+   "local_name": "Carnaval"
+  },
+  {
+   "date": "2028-04-14",
+   "name": "Good Friday",
+   "local_name": "Viernes Santo"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "Labor Day",
+   "local_name": "Día del Trabajo"
+  },
+  {
+   "date": "2028-05-24",
+   "name": "The Battle of Pichincha",
+   "local_name": "Batalla de Pichincha"
+  },
+  {
+   "date": "2028-05-26",
+   "name": "The Battle of Pichincha (observed)",
+   "local_name": "Batalla de Pichincha (observado)"
+  },
+  {
+   "date": "2028-08-10",
+   "name": "Declaration of Independence of Quito",
+   "local_name": "Primer Grito de Independencia"
+  },
+  {
+   "date": "2028-08-11",
+   "name": "Declaration of Independence of Quito (observed)",
+   "local_name": "Primer Grito de Independencia (observado)"
+  },
+  {
+   "date": "2028-10-09",
+   "name": "Independence of Guayaquil",
+   "local_name": "Independencia de Guayaquil"
+  },
+  {
+   "date": "2028-11-02",
+   "name": "All Souls' Day",
+   "local_name": "Día de Difuntos"
+  },
+  {
+   "date": "2028-11-03",
+   "name": "Independence of Cuenca",
+   "local_name": "Independencia de Cuenca"
+  },
+  {
+   "date": "2028-12-25",
+   "name": "Christmas Day",
+   "local_name": "Navidad"
   }
  ]
 }

@@ -6,108 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Festat e Vitit të Ri"
-  },
-  {
-   "date": "2025-01-02",
-   "name": "New Year's Day",
-   "local_name": "Festat e Vitit të Ri"
-  },
-  {
-   "date": "2025-03-14",
-   "name": "Summer Day",
-   "local_name": "Dita e Verës"
-  },
-  {
-   "date": "2025-03-22",
-   "name": "Nowruz Day",
-   "local_name": "Dita e Nevruzit"
-  },
-  {
-   "date": "2025-03-24",
-   "name": "Nowruz Day (observed)",
-   "local_name": "Dita e Nevruzit (ditë pushimi e shtyrë)"
-  },
-  {
-   "date": "2025-03-30",
-   "name": "Eid al-Fitr",
-   "local_name": "Dita e Bajramit të Madh"
-  },
-  {
-   "date": "2025-03-31",
-   "name": "Eid al-Fitr (observed)",
-   "local_name": "Dita e Bajramit të Madh (ditë pushimi e shtyrë)"
-  },
-  {
-   "date": "2025-04-20",
-   "name": "Catholic Easter Sunday; Orthodox Easter Sunday",
-   "local_name": "E diela e Pashkëve Katolike; E diela e Pashkëve Ortodokse"
-  },
-  {
-   "date": "2025-04-21",
-   "name": "Catholic Easter Sunday (observed); Orthodox Easter Sunday (observed)",
-   "local_name": "E diela e Pashkëve Katolike (ditë pushimi e shtyrë); E diela e Pashkëve Ortodokse (ditë pushimi e shtyrë)"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "International Workers' Day",
-   "local_name": "Dita Ndërkombëtare e Punëtorëve"
-  },
-  {
-   "date": "2025-06-06",
-   "name": "Eid al-Adha",
-   "local_name": "Dita e Kurban Bajramit"
-  },
-  {
-   "date": "2025-09-05",
-   "name": "Mother Teresa Canonization Day",
-   "local_name": "Dita e Shenjtërimit të Shenjt Terezës"
-  },
-  {
-   "date": "2025-11-22",
-   "name": "Alphabet Day",
-   "local_name": "Dita e Alfabetit"
-  },
-  {
-   "date": "2025-11-24",
-   "name": "Alphabet Day (observed)",
-   "local_name": "Dita e Alfabetit (ditë pushimi e shtyrë)"
-  },
-  {
-   "date": "2025-11-28",
-   "name": "Flag and Independence Day",
-   "local_name": "Dita Flamurit dhe e Pavarësisë"
-  },
-  {
-   "date": "2025-11-29",
-   "name": "Liberation Day",
-   "local_name": "Dita e Çlirimit"
-  },
-  {
-   "date": "2025-12-01",
-   "name": "Liberation Day (observed)",
-   "local_name": "Dita e Çlirimit (ditë pushimi e shtyrë)"
-  },
-  {
-   "date": "2025-12-08",
-   "name": "National Youth Day",
-   "local_name": "Dita Kombëtare e Rinisë"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Christmas Day",
-   "local_name": "Krishtlindjet"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -342,6 +247,96 @@
    "date": "2027-12-27",
    "name": "Christmas Day (observed)",
    "local_name": "Krishtlindjet (ditë pushimi e shtyrë)"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Festat e Vitit të Ri"
+  },
+  {
+   "date": "2028-01-02",
+   "name": "New Year's Day",
+   "local_name": "Festat e Vitit të Ri"
+  },
+  {
+   "date": "2028-01-03",
+   "name": "New Year's Day (observed)",
+   "local_name": "Festat e Vitit të Ri (ditë pushimi e shtyrë)"
+  },
+  {
+   "date": "2028-01-04",
+   "name": "New Year's Day (observed)",
+   "local_name": "Festat e Vitit të Ri (ditë pushimi e shtyrë)"
+  },
+  {
+   "date": "2028-02-26",
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "Dita e Bajramit të Madh (e vlerësuar)"
+  },
+  {
+   "date": "2028-02-28",
+   "name": "Eid al-Fitr (observed, estimated)",
+   "local_name": "Dita e Bajramit të Madh (ditë pushimi e shtyrë, e vlerësuar)"
+  },
+  {
+   "date": "2028-03-14",
+   "name": "Summer Day",
+   "local_name": "Dita e Verës"
+  },
+  {
+   "date": "2028-03-22",
+   "name": "Nowruz Day",
+   "local_name": "Dita e Nevruzit"
+  },
+  {
+   "date": "2028-04-16",
+   "name": "Catholic Easter Sunday; Orthodox Easter Sunday",
+   "local_name": "E diela e Pashkëve Katolike; E diela e Pashkëve Ortodokse"
+  },
+  {
+   "date": "2028-04-17",
+   "name": "Catholic Easter Sunday (observed); Orthodox Easter Sunday (observed)",
+   "local_name": "E diela e Pashkëve Katolike (ditë pushimi e shtyrë); E diela e Pashkëve Ortodokse (ditë pushimi e shtyrë)"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "International Workers' Day",
+   "local_name": "Dita Ndërkombëtare e Punëtorëve"
+  },
+  {
+   "date": "2028-05-05",
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "Dita e Kurban Bajramit (e vlerësuar)"
+  },
+  {
+   "date": "2028-09-05",
+   "name": "Mother Teresa Canonization Day",
+   "local_name": "Dita e Shenjtërimit të Shenjt Terezës"
+  },
+  {
+   "date": "2028-11-22",
+   "name": "Alphabet Day",
+   "local_name": "Dita e Alfabetit"
+  },
+  {
+   "date": "2028-11-28",
+   "name": "Flag and Independence Day",
+   "local_name": "Dita Flamurit dhe e Pavarësisë"
+  },
+  {
+   "date": "2028-11-29",
+   "name": "Liberation Day",
+   "local_name": "Dita e Çlirimit"
+  },
+  {
+   "date": "2028-12-08",
+   "name": "National Youth Day",
+   "local_name": "Dita Kombëtare e Rinisë"
+  },
+  {
+   "date": "2028-12-25",
+   "name": "Christmas Day",
+   "local_name": "Krishtlindjet"
   }
  ]
 }

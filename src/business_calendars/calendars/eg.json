@@ -6,93 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-07",
-   "name": "Coptic Christmas Day",
-   "local_name": "عيد الميلاد المجيد"
-  },
-  {
-   "date": "2025-01-25",
-   "name": "January 25th Revolution and National Police Day",
-   "local_name": "ثورة ٢٥ يناير وعيد الشرطة"
-  },
-  {
-   "date": "2025-03-30",
-   "name": "Eid al-Fitr",
-   "local_name": "عيد الفطر المبارك"
-  },
-  {
-   "date": "2025-03-31",
-   "name": "Eid al-Fitr",
-   "local_name": "عيد الفطر المبارك"
-  },
-  {
-   "date": "2025-04-21",
-   "name": "Spring Festival",
-   "local_name": "عيد شم النسيم"
-  },
-  {
-   "date": "2025-04-25",
-   "name": "Sinai Liberation Day",
-   "local_name": "عيد تحرير سيناء"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "Labor Day",
-   "local_name": "عيد العمال"
-  },
-  {
-   "date": "2025-06-05",
-   "name": "Day of Arafah",
-   "local_name": "وقفة عيد الأضحى المبارك"
-  },
-  {
-   "date": "2025-06-06",
-   "name": "Eid al-Adha",
-   "local_name": "عيد الأضحى المبارك"
-  },
-  {
-   "date": "2025-06-07",
-   "name": "Eid al-Adha",
-   "local_name": "عيد الأضحى المبارك"
-  },
-  {
-   "date": "2025-06-08",
-   "name": "Eid al-Adha",
-   "local_name": "عيد الأضحى المبارك"
-  },
-  {
-   "date": "2025-06-26",
-   "name": "Islamic New Year",
-   "local_name": "رأس السنة الهجرية"
-  },
-  {
-   "date": "2025-07-03",
-   "name": "June 30 Revolution Day (observed)",
-   "local_name": "عيد ثورة ٣٠ يونيو (يوم تعويضي)"
-  },
-  {
-   "date": "2025-07-24",
-   "name": "July 23 Revolution Day (observed)",
-   "local_name": "عيد ثورة ٢٣ يوليو (يوم تعويضي)"
-  },
-  {
-   "date": "2025-09-04",
-   "name": "Prophet's Birthday",
-   "local_name": "المولد النبوي الشريف"
-  },
-  {
-   "date": "2025-10-09",
-   "name": "Armed Forces Day (observed)",
-   "local_name": "عيد القوات المسلحة (يوم تعويضي)"
-  },
   {
    "date": "2026-01-07",
    "name": "Coptic Christmas Day",
@@ -252,6 +172,81 @@
    "date": "2027-10-07",
    "name": "Armed Forces Day (observed)",
    "local_name": "عيد القوات المسلحة (يوم تعويضي)"
+  },
+  {
+   "date": "2028-01-07",
+   "name": "Coptic Christmas Day",
+   "local_name": "عيد الميلاد المجيد"
+  },
+  {
+   "date": "2028-01-27",
+   "name": "January 25th Revolution and National Police Day (observed)",
+   "local_name": "ثورة ٢٥ يناير وعيد الشرطة (يوم تعويضي)"
+  },
+  {
+   "date": "2028-02-26",
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "عيد الفطر المبارك (تقديري)"
+  },
+  {
+   "date": "2028-02-27",
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "عيد الفطر المبارك (تقديري)"
+  },
+  {
+   "date": "2028-04-17",
+   "name": "Spring Festival",
+   "local_name": "عيد شم النسيم"
+  },
+  {
+   "date": "2028-04-27",
+   "name": "Sinai Liberation Day (observed)",
+   "local_name": "عيد تحرير سيناء (يوم تعويضي)"
+  },
+  {
+   "date": "2028-05-04",
+   "name": "Day of Arafah (estimated); Labor Day (observed)",
+   "local_name": "عيد العمال (يوم تعويضي); وقفة عيد الأضحى المبارك (تقديري)"
+  },
+  {
+   "date": "2028-05-05",
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "عيد الأضحى المبارك (تقديري)"
+  },
+  {
+   "date": "2028-05-06",
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "عيد الأضحى المبارك (تقديري)"
+  },
+  {
+   "date": "2028-05-07",
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "عيد الأضحى المبارك (تقديري)"
+  },
+  {
+   "date": "2028-05-25",
+   "name": "Islamic New Year (estimated)",
+   "local_name": "رأس السنة الهجرية (تقديري)"
+  },
+  {
+   "date": "2028-06-30",
+   "name": "June 30 Revolution Day",
+   "local_name": "عيد ثورة ٣٠ يونيو"
+  },
+  {
+   "date": "2028-07-27",
+   "name": "July 23 Revolution Day (observed)",
+   "local_name": "عيد ثورة ٢٣ يوليو (يوم تعويضي)"
+  },
+  {
+   "date": "2028-08-03",
+   "name": "Prophet's Birthday (estimated)",
+   "local_name": "المولد النبوي الشريف (تقديري)"
+  },
+  {
+   "date": "2028-10-06",
+   "name": "Armed Forces Day",
+   "local_name": "عيد القوات المسلحة"
   }
  ]
 }

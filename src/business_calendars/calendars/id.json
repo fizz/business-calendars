@@ -6,98 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Tahun Baru Masehi"
-  },
-  {
-   "date": "2025-01-27",
-   "name": "Isra' and Mi'raj",
-   "local_name": "Isra Mikraj Nabi Muhammad"
-  },
-  {
-   "date": "2025-01-29",
-   "name": "Lunar New Year",
-   "local_name": "Tahun Baru Imlek"
-  },
-  {
-   "date": "2025-03-29",
-   "name": "Day of Silence",
-   "local_name": "Hari Suci Nyepi"
-  },
-  {
-   "date": "2025-03-31",
-   "name": "Eid al-Fitr",
-   "local_name": "Hari Raya Idul Fitri"
-  },
-  {
-   "date": "2025-04-01",
-   "name": "Eid al-Fitr Second Day",
-   "local_name": "Hari kedua dari Hari Raya Idul Fitri"
-  },
-  {
-   "date": "2025-04-18",
-   "name": "Good Friday",
-   "local_name": "Wafat Yesus Kristus"
-  },
-  {
-   "date": "2025-04-20",
-   "name": "Easter Sunday",
-   "local_name": "Kebangkitan Yesus Kristus"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "International Labor Day",
-   "local_name": "Hari Buruh Internasional"
-  },
-  {
-   "date": "2025-05-12",
-   "name": "Vesak Day",
-   "local_name": "Hari Raya Waisak"
-  },
-  {
-   "date": "2025-05-29",
-   "name": "Ascension Day",
-   "local_name": "Kenaikan Yesus Kristus"
-  },
-  {
-   "date": "2025-06-01",
-   "name": "Pancasila Day",
-   "local_name": "Hari Lahir Pancasila"
-  },
-  {
-   "date": "2025-06-06",
-   "name": "Eid al-Adha",
-   "local_name": "Hari Raya Idul Adha"
-  },
-  {
-   "date": "2025-06-27",
-   "name": "Islamic New Year",
-   "local_name": "Tahun Baru Islam"
-  },
-  {
-   "date": "2025-08-17",
-   "name": "Independence Day",
-   "local_name": "Hari Kemerdekaan Republik Indonesia"
-  },
-  {
-   "date": "2025-09-05",
-   "name": "Prophet's Birthday",
-   "local_name": "Maulid Nabi Muhammad"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Christmas Day",
-   "local_name": "Hari Raya Natal"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -272,6 +187,91 @@
    "date": "2027-12-26",
    "name": "Isra' and Mi'raj",
    "local_name": "Isra Mikraj Nabi Muhammad"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Tahun Baru Masehi"
+  },
+  {
+   "date": "2028-01-26",
+   "name": "Lunar New Year (estimated)",
+   "local_name": "Tahun Baru Imlek (perkiraan)"
+  },
+  {
+   "date": "2028-02-27",
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "Hari Raya Idul Fitri (perkiraan)"
+  },
+  {
+   "date": "2028-02-28",
+   "name": "Eid al-Fitr Second Day (estimated)",
+   "local_name": "Hari kedua dari Hari Raya Idul Fitri (perkiraan)"
+  },
+  {
+   "date": "2028-03-26",
+   "name": "Day of Silence",
+   "local_name": "Hari Suci Nyepi"
+  },
+  {
+   "date": "2028-04-14",
+   "name": "Good Friday",
+   "local_name": "Wafat Yesus Kristus"
+  },
+  {
+   "date": "2028-04-16",
+   "name": "Easter Sunday",
+   "local_name": "Kebangkitan Yesus Kristus"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "International Labor Day",
+   "local_name": "Hari Buruh Internasional"
+  },
+  {
+   "date": "2028-05-05",
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "Hari Raya Idul Adha (perkiraan)"
+  },
+  {
+   "date": "2028-05-09",
+   "name": "Vesak Day (estimated)",
+   "local_name": "Hari Raya Waisak (perkiraan)"
+  },
+  {
+   "date": "2028-05-25",
+   "name": "Ascension Day",
+   "local_name": "Kenaikan Yesus Kristus"
+  },
+  {
+   "date": "2028-05-26",
+   "name": "Islamic New Year (estimated)",
+   "local_name": "Tahun Baru Islam (perkiraan)"
+  },
+  {
+   "date": "2028-06-01",
+   "name": "Pancasila Day",
+   "local_name": "Hari Lahir Pancasila"
+  },
+  {
+   "date": "2028-08-04",
+   "name": "Prophet's Birthday (estimated)",
+   "local_name": "Maulid Nabi Muhammad (perkiraan)"
+  },
+  {
+   "date": "2028-08-17",
+   "name": "Independence Day",
+   "local_name": "Hari Kemerdekaan Republik Indonesia"
+  },
+  {
+   "date": "2028-12-14",
+   "name": "Isra' and Mi'raj (estimated)",
+   "local_name": "Isra Mikraj Nabi Muhammad (perkiraan)"
+  },
+  {
+   "date": "2028-12-25",
+   "name": "Christmas Day",
+   "local_name": "Hari Raya Natal"
   }
  ]
 }

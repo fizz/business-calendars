@@ -6,22 +6,15 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [
-  2027
+  2027,
+  2028
  ],
  "workdays": [
-  {
-   "date": "2025-05-10",
-   "name": "make-up workday"
-  },
-  {
-   "date": "2025-11-08",
-   "name": "make-up workday"
-  },
   {
    "date": "2026-01-17",
    "name": "make-up workday"
@@ -32,96 +25,6 @@
   }
  ],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Jaungada diena"
-  },
-  {
-   "date": "2025-04-18",
-   "name": "Good Friday",
-   "local_name": "Lielā Piektdiena"
-  },
-  {
-   "date": "2025-04-20",
-   "name": "Easter Sunday",
-   "local_name": "Pirmās Lieldienas"
-  },
-  {
-   "date": "2025-04-21",
-   "name": "Easter Monday",
-   "local_name": "Otrās Lieldienas"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "Constitutional Assembly Convocation Day; Labor Day",
-   "local_name": "Darba svētki; Latvijas Republikas Satversmes sapulces sasaukšanas diena"
-  },
-  {
-   "date": "2025-05-02",
-   "name": "Day off (substituted from 05/10/2025)",
-   "local_name": "Brīvdiena (pārcelta no 10.05.2025)"
-  },
-  {
-   "date": "2025-05-04",
-   "name": "Restoration of Independence Day",
-   "local_name": "Latvijas Republikas Neatkarības atjaunošanas diena"
-  },
-  {
-   "date": "2025-05-05",
-   "name": "Restoration of Independence Day (observed)",
-   "local_name": "Latvijas Republikas Neatkarības atjaunošanas diena (brīvdiena)"
-  },
-  {
-   "date": "2025-05-11",
-   "name": "Mother's Day",
-   "local_name": "Mātes diena"
-  },
-  {
-   "date": "2025-06-08",
-   "name": "Pentecost",
-   "local_name": "Vasarsvētki"
-  },
-  {
-   "date": "2025-06-23",
-   "name": "Midsummer Eve",
-   "local_name": "Līgo diena"
-  },
-  {
-   "date": "2025-06-24",
-   "name": "Midsummer Day",
-   "local_name": "Jāņu diena"
-  },
-  {
-   "date": "2025-11-17",
-   "name": "Day off (substituted from 11/08/2025)",
-   "local_name": "Brīvdiena (pārcelta no 08.11.2025)"
-  },
-  {
-   "date": "2025-11-18",
-   "name": "Republic of Latvia Proclamation Day",
-   "local_name": "Latvijas Republikas Proklamēšanas diena"
-  },
-  {
-   "date": "2025-12-24",
-   "name": "Christmas Eve",
-   "local_name": "Ziemassvētku vakars"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Christmas Day",
-   "local_name": "Pirmie Ziemassvētki"
-  },
-  {
-   "date": "2025-12-26",
-   "name": "Second Day of Christmas",
-   "local_name": "Otrie Ziemassvētki"
-  },
-  {
-   "date": "2025-12-31",
-   "name": "New Year's Eve",
-   "local_name": "Vecgada diena"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -279,6 +182,86 @@
   },
   {
    "date": "2027-12-31",
+   "name": "New Year's Eve",
+   "local_name": "Vecgada diena"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Jaungada diena"
+  },
+  {
+   "date": "2028-04-14",
+   "name": "Good Friday",
+   "local_name": "Lielā Piektdiena"
+  },
+  {
+   "date": "2028-04-16",
+   "name": "Easter Sunday",
+   "local_name": "Pirmās Lieldienas"
+  },
+  {
+   "date": "2028-04-17",
+   "name": "Easter Monday",
+   "local_name": "Otrās Lieldienas"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "Constitutional Assembly Convocation Day; Labor Day",
+   "local_name": "Darba svētki; Latvijas Republikas Satversmes sapulces sasaukšanas diena"
+  },
+  {
+   "date": "2028-05-04",
+   "name": "Restoration of Independence Day",
+   "local_name": "Latvijas Republikas Neatkarības atjaunošanas diena"
+  },
+  {
+   "date": "2028-05-14",
+   "name": "Mother's Day",
+   "local_name": "Mātes diena"
+  },
+  {
+   "date": "2028-06-04",
+   "name": "Pentecost",
+   "local_name": "Vasarsvētki"
+  },
+  {
+   "date": "2028-06-23",
+   "name": "Midsummer Eve",
+   "local_name": "Līgo diena"
+  },
+  {
+   "date": "2028-06-24",
+   "name": "Midsummer Day",
+   "local_name": "Jāņu diena"
+  },
+  {
+   "date": "2028-11-18",
+   "name": "Republic of Latvia Proclamation Day",
+   "local_name": "Latvijas Republikas Proklamēšanas diena"
+  },
+  {
+   "date": "2028-11-20",
+   "name": "Republic of Latvia Proclamation Day (observed)",
+   "local_name": "Latvijas Republikas Proklamēšanas diena (brīvdiena)"
+  },
+  {
+   "date": "2028-12-24",
+   "name": "Christmas Eve",
+   "local_name": "Ziemassvētku vakars"
+  },
+  {
+   "date": "2028-12-25",
+   "name": "Christmas Day",
+   "local_name": "Pirmie Ziemassvētki"
+  },
+  {
+   "date": "2028-12-26",
+   "name": "Second Day of Christmas",
+   "local_name": "Otrie Ziemassvētki"
+  },
+  {
+   "date": "2028-12-31",
    "name": "New Year's Eve",
    "local_name": "Vecgada diena"
   }

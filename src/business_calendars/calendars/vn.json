@@ -6,18 +6,15 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [
-  2027
+  2027,
+  2028
  ],
  "workdays": [
-  {
-   "date": "2025-04-26",
-   "name": "make-up workday"
-  },
   {
    "date": "2026-01-10",
    "name": "make-up workday"
@@ -28,71 +25,6 @@
   }
  ],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Tết Dương lịch"
-  },
-  {
-   "date": "2025-01-27",
-   "name": "29 of Lunar New Year",
-   "local_name": "29 Tết"
-  },
-  {
-   "date": "2025-01-28",
-   "name": "Lunar New Year's Eve",
-   "local_name": "Giao thừa Tết Nguyên Đán"
-  },
-  {
-   "date": "2025-01-29",
-   "name": "Lunar New Year",
-   "local_name": "Tết Nguyên Đán"
-  },
-  {
-   "date": "2025-01-30",
-   "name": "Second Day of Lunar New Year",
-   "local_name": "Mùng hai Tết Nguyên Đán"
-  },
-  {
-   "date": "2025-01-31",
-   "name": "Third Day of Lunar New Year",
-   "local_name": "Mùng ba Tết Nguyên Đán"
-  },
-  {
-   "date": "2025-02-01",
-   "name": "Fourth Day of Lunar New Year",
-   "local_name": "Mùng bốn Tết Nguyên Đán"
-  },
-  {
-   "date": "2025-04-07",
-   "name": "Hung Kings' Commemoration Day",
-   "local_name": "Ngày Giỗ Tổ Hùng Vương"
-  },
-  {
-   "date": "2025-04-30",
-   "name": "Liberation Day/Reunification Day",
-   "local_name": "Ngày Chiến thắng"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "International Labor Day",
-   "local_name": "Ngày Quốc tế Lao động"
-  },
-  {
-   "date": "2025-05-02",
-   "name": "Day off (substituted from 04/26/2025)",
-   "local_name": "Ngày nghỉ (thay cho ngày 26/04/2025)"
-  },
-  {
-   "date": "2025-09-01",
-   "name": "National Day",
-   "local_name": "Quốc khánh"
-  },
-  {
-   "date": "2025-09-02",
-   "name": "National Day",
-   "local_name": "Quốc khánh"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -240,6 +172,86 @@
   },
   {
    "date": "2027-11-24",
+   "name": "Vietnam Cultural Day",
+   "local_name": "Ngày Văn hóa Việt Nam"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Tết Dương lịch"
+  },
+  {
+   "date": "2028-01-03",
+   "name": "New Year's Day (observed)",
+   "local_name": "Tết Dương lịch (nghỉ bù)"
+  },
+  {
+   "date": "2028-01-24",
+   "name": "29 of Lunar New Year",
+   "local_name": "29 Tết"
+  },
+  {
+   "date": "2028-01-25",
+   "name": "Lunar New Year's Eve",
+   "local_name": "Giao thừa Tết Nguyên Đán"
+  },
+  {
+   "date": "2028-01-26",
+   "name": "Lunar New Year",
+   "local_name": "Tết Nguyên Đán"
+  },
+  {
+   "date": "2028-01-27",
+   "name": "Second Day of Lunar New Year",
+   "local_name": "Mùng hai Tết Nguyên Đán"
+  },
+  {
+   "date": "2028-01-28",
+   "name": "Third Day of Lunar New Year",
+   "local_name": "Mùng ba Tết Nguyên Đán"
+  },
+  {
+   "date": "2028-01-29",
+   "name": "Fourth Day of Lunar New Year",
+   "local_name": "Mùng bốn Tết Nguyên Đán"
+  },
+  {
+   "date": "2028-04-04",
+   "name": "Hung Kings' Commemoration Day",
+   "local_name": "Ngày Giỗ Tổ Hùng Vương"
+  },
+  {
+   "date": "2028-04-30",
+   "name": "Liberation Day/Reunification Day",
+   "local_name": "Ngày Chiến thắng"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "International Labor Day",
+   "local_name": "Ngày Quốc tế Lao động"
+  },
+  {
+   "date": "2028-05-02",
+   "name": "Liberation Day/Reunification Day (observed)",
+   "local_name": "Ngày Chiến thắng (nghỉ bù)"
+  },
+  {
+   "date": "2028-09-01",
+   "name": "National Day",
+   "local_name": "Quốc khánh"
+  },
+  {
+   "date": "2028-09-02",
+   "name": "National Day",
+   "local_name": "Quốc khánh"
+  },
+  {
+   "date": "2028-09-04",
+   "name": "National Day (observed)",
+   "local_name": "Quốc khánh (nghỉ bù)"
+  },
+  {
+   "date": "2028-11-24",
    "name": "Vietnam Cultural Day",
    "local_name": "Ngày Văn hóa Việt Nam"
   }

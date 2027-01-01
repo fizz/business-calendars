@@ -6,108 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "ახალი წელი"
-  },
-  {
-   "date": "2025-01-02",
-   "name": "New Year's Day",
-   "local_name": "ახალი წელი"
-  },
-  {
-   "date": "2025-01-07",
-   "name": "Christmas Day",
-   "local_name": "ქრისტეშობა"
-  },
-  {
-   "date": "2025-01-19",
-   "name": "Epiphany",
-   "local_name": "ნათლისღება"
-  },
-  {
-   "date": "2025-03-03",
-   "name": "Mother's Day",
-   "local_name": "დედის დღე"
-  },
-  {
-   "date": "2025-03-08",
-   "name": "International Women's Day",
-   "local_name": "ქალთა საერთაშორისო დღე"
-  },
-  {
-   "date": "2025-04-09",
-   "name": "National Unity Day",
-   "local_name": "ეროვნული ერთიანობის დღე"
-  },
-  {
-   "date": "2025-04-18",
-   "name": "Good Friday",
-   "local_name": "წითელი პარასკევი"
-  },
-  {
-   "date": "2025-04-19",
-   "name": "Holy Saturday",
-   "local_name": "დიდი შაბათი"
-  },
-  {
-   "date": "2025-04-20",
-   "name": "Easter Sunday",
-   "local_name": "აღდგომა"
-  },
-  {
-   "date": "2025-04-21",
-   "name": "Easter Monday",
-   "local_name": "შავი ორშაბათი"
-  },
-  {
-   "date": "2025-05-09",
-   "name": "Day of Victory over Fascism",
-   "local_name": "ფაშიზმზე გამარჯვების დღე"
-  },
-  {
-   "date": "2025-05-12",
-   "name": "Saint Andrew's Day",
-   "local_name": "წმინდა ანდრია პირველწოდებულის დღე"
-  },
-  {
-   "date": "2025-05-17",
-   "name": "Day of Family Sanctity and Respect for Parents",
-   "local_name": "ოჯახის სიწმინდისა და მშობლების პატივისცემის დღე"
-  },
-  {
-   "date": "2025-05-26",
-   "name": "Independence Day",
-   "local_name": "დამოუკიდებლობის დღე"
-  },
-  {
-   "date": "2025-08-28",
-   "name": "Dormition of the Mother of God",
-   "local_name": "მარიამობა"
-  },
-  {
-   "date": "2025-08-29",
-   "name": "Public Holiday",
-   "local_name": "უქმე დღე"
-  },
-  {
-   "date": "2025-10-14",
-   "name": "Holiday of Svetitskhovloba, Robe of Jesus",
-   "local_name": "მცხეთობის"
-  },
-  {
-   "date": "2025-11-23",
-   "name": "Saint George's Day",
-   "local_name": "გიორგობა"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -285,6 +190,96 @@
   },
   {
    "date": "2027-11-23",
+   "name": "Saint George's Day",
+   "local_name": "გიორგობა"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "ახალი წელი"
+  },
+  {
+   "date": "2028-01-02",
+   "name": "New Year's Day",
+   "local_name": "ახალი წელი"
+  },
+  {
+   "date": "2028-01-07",
+   "name": "Christmas Day",
+   "local_name": "ქრისტეშობა"
+  },
+  {
+   "date": "2028-01-19",
+   "name": "Epiphany",
+   "local_name": "ნათლისღება"
+  },
+  {
+   "date": "2028-03-03",
+   "name": "Mother's Day",
+   "local_name": "დედის დღე"
+  },
+  {
+   "date": "2028-03-08",
+   "name": "International Women's Day",
+   "local_name": "ქალთა საერთაშორისო დღე"
+  },
+  {
+   "date": "2028-04-09",
+   "name": "National Unity Day",
+   "local_name": "ეროვნული ერთიანობის დღე"
+  },
+  {
+   "date": "2028-04-14",
+   "name": "Good Friday",
+   "local_name": "წითელი პარასკევი"
+  },
+  {
+   "date": "2028-04-15",
+   "name": "Holy Saturday",
+   "local_name": "დიდი შაბათი"
+  },
+  {
+   "date": "2028-04-16",
+   "name": "Easter Sunday",
+   "local_name": "აღდგომა"
+  },
+  {
+   "date": "2028-04-17",
+   "name": "Easter Monday",
+   "local_name": "შავი ორშაბათი"
+  },
+  {
+   "date": "2028-05-09",
+   "name": "Day of Victory over Fascism",
+   "local_name": "ფაშიზმზე გამარჯვების დღე"
+  },
+  {
+   "date": "2028-05-12",
+   "name": "Saint Andrew's Day",
+   "local_name": "წმინდა ანდრია პირველწოდებულის დღე"
+  },
+  {
+   "date": "2028-05-17",
+   "name": "Day of Family Sanctity and Respect for Parents",
+   "local_name": "ოჯახის სიწმინდისა და მშობლების პატივისცემის დღე"
+  },
+  {
+   "date": "2028-05-26",
+   "name": "Independence Day",
+   "local_name": "დამოუკიდებლობის დღე"
+  },
+  {
+   "date": "2028-08-28",
+   "name": "Dormition of the Mother of God",
+   "local_name": "მარიამობა"
+  },
+  {
+   "date": "2028-10-14",
+   "name": "Holiday of Svetitskhovloba, Robe of Jesus",
+   "local_name": "მცხეთობის"
+  },
+  {
+   "date": "2028-11-23",
    "name": "Saint George's Day",
    "local_name": "გიორგობა"
   }

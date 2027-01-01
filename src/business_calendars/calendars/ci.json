@@ -6,88 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "1er janvier"
-  },
-  {
-   "date": "2025-03-27",
-   "name": "Day after Lailatou-Kadr",
-   "local_name": "Lendemain de la Nuit du Destin"
-  },
-  {
-   "date": "2025-03-30",
-   "name": "Aid-El-Fitr",
-   "local_name": "Fête de fin du Ramadan"
-  },
-  {
-   "date": "2025-03-31",
-   "name": "Day after the Aid-El-Fitr",
-   "local_name": "Lendemain de la Fête de fin du Ramadan"
-  },
-  {
-   "date": "2025-04-21",
-   "name": "Easter Monday",
-   "local_name": "Lundi de Pâques"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "Labor Day",
-   "local_name": "Fête du travail"
-  },
-  {
-   "date": "2025-05-29",
-   "name": "Ascension Day",
-   "local_name": "Jour de l'Ascension"
-  },
-  {
-   "date": "2025-06-06",
-   "name": "Aid-El-Kebir",
-   "local_name": "Fête de la Tabaski"
-  },
-  {
-   "date": "2025-06-09",
-   "name": "Pentecost Monday",
-   "local_name": "Lundi de Pentecôte"
-  },
-  {
-   "date": "2025-08-07",
-   "name": "Independence Day",
-   "local_name": "Fête Nationale"
-  },
-  {
-   "date": "2025-08-15",
-   "name": "Assumption Day",
-   "local_name": "Fête de l'Assomption"
-  },
-  {
-   "date": "2025-09-04",
-   "name": "Day after Maouloud",
-   "local_name": "Lendemain de l'Anniversaire de la Naissance du Prophète Mahomet"
-  },
-  {
-   "date": "2025-11-01",
-   "name": "All Saints' Day",
-   "local_name": "Fête de la Toussaint"
-  },
-  {
-   "date": "2025-11-15",
-   "name": "National Peace Day",
-   "local_name": "Journée Nationale de la Paix"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Christmas Day",
-   "local_name": "Fête de Noël"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -225,6 +150,76 @@
   },
   {
    "date": "2027-12-25",
+   "name": "Christmas Day",
+   "local_name": "Fête de Noël"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "1er janvier"
+  },
+  {
+   "date": "2028-02-23",
+   "name": "Day after Lailatou-Kadr",
+   "local_name": "Lendemain de la Nuit du Destin"
+  },
+  {
+   "date": "2028-02-26",
+   "name": "Aid-El-Fitr",
+   "local_name": "Fête de fin du Ramadan"
+  },
+  {
+   "date": "2028-04-17",
+   "name": "Easter Monday",
+   "local_name": "Lundi de Pâques"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "Labor Day",
+   "local_name": "Fête du travail"
+  },
+  {
+   "date": "2028-05-05",
+   "name": "Aid-El-Kebir",
+   "local_name": "Fête de la Tabaski"
+  },
+  {
+   "date": "2028-05-25",
+   "name": "Ascension Day",
+   "local_name": "Jour de l'Ascension"
+  },
+  {
+   "date": "2028-06-05",
+   "name": "Pentecost Monday",
+   "local_name": "Lundi de Pentecôte"
+  },
+  {
+   "date": "2028-08-03",
+   "name": "Day after Maouloud",
+   "local_name": "Lendemain de l'Anniversaire de la Naissance du Prophète Mahomet"
+  },
+  {
+   "date": "2028-08-07",
+   "name": "Independence Day",
+   "local_name": "Fête Nationale"
+  },
+  {
+   "date": "2028-08-15",
+   "name": "Assumption Day",
+   "local_name": "Fête de l'Assomption"
+  },
+  {
+   "date": "2028-11-01",
+   "name": "All Saints' Day",
+   "local_name": "Fête de la Toussaint"
+  },
+  {
+   "date": "2028-11-15",
+   "name": "National Peace Day",
+   "local_name": "Journée Nationale de la Paix"
+  },
+  {
+   "date": "2028-12-25",
    "name": "Christmas Day",
    "local_name": "Fête de Noël"
   }

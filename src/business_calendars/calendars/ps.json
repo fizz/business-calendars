@@ -6,98 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "رأس السنة الميلادي"
-  },
-  {
-   "date": "2025-01-07",
-   "name": "Orthodox Christmas Day",
-   "local_name": "عيد الميلاد المجيد الشرقي"
-  },
-  {
-   "date": "2025-01-27",
-   "name": "Isra' and Mi'raj",
-   "local_name": "ذكرى الإسراء والمعراج"
-  },
-  {
-   "date": "2025-03-08",
-   "name": "International Women's Day",
-   "local_name": "يوم المراة العالمي"
-  },
-  {
-   "date": "2025-03-30",
-   "name": "Eid al-Fitr",
-   "local_name": "عيد الفطر السعيد"
-  },
-  {
-   "date": "2025-03-31",
-   "name": "Eid al-Fitr",
-   "local_name": "عيد الفطر السعيد"
-  },
-  {
-   "date": "2025-04-01",
-   "name": "Eid al-Fitr",
-   "local_name": "عيد الفطر السعيد"
-  },
-  {
-   "date": "2025-04-20",
-   "name": "Easter",
-   "local_name": "عيد الفصح المجيد"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "Labor Day",
-   "local_name": "عيد العمال"
-  },
-  {
-   "date": "2025-06-06",
-   "name": "Eid al-Adha",
-   "local_name": "عيد الأضحى المبارك"
-  },
-  {
-   "date": "2025-06-07",
-   "name": "Eid al-Adha",
-   "local_name": "عيد الأضحى المبارك"
-  },
-  {
-   "date": "2025-06-08",
-   "name": "Eid al-Adha",
-   "local_name": "عيد الأضحى المبارك"
-  },
-  {
-   "date": "2025-06-09",
-   "name": "Eid al-Adha",
-   "local_name": "عيد الأضحى المبارك"
-  },
-  {
-   "date": "2025-06-26",
-   "name": "Islamic New Year",
-   "local_name": "رأس السنة الهجرية"
-  },
-  {
-   "date": "2025-09-04",
-   "name": "Prophet's Birthday",
-   "local_name": "ذكرى المولد النبوي الشريف"
-  },
-  {
-   "date": "2025-11-15",
-   "name": "Independence Day",
-   "local_name": "عيد الاستقلال"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Catholic Christmas Day",
-   "local_name": "عيد الميلاد المجيد الغربي"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -277,6 +192,91 @@
    "date": "2027-12-25",
    "name": "Catholic Christmas Day; Isra' and Mi'raj",
    "local_name": "ذكرى الإسراء والمعراج; عيد الميلاد المجيد الغربي"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "رأس السنة الميلادي"
+  },
+  {
+   "date": "2028-01-07",
+   "name": "Orthodox Christmas Day",
+   "local_name": "عيد الميلاد المجيد الشرقي"
+  },
+  {
+   "date": "2028-02-26",
+   "name": "Eid al-Fitr",
+   "local_name": "عيد الفطر السعيد"
+  },
+  {
+   "date": "2028-02-27",
+   "name": "Eid al-Fitr",
+   "local_name": "عيد الفطر السعيد"
+  },
+  {
+   "date": "2028-02-28",
+   "name": "Eid al-Fitr",
+   "local_name": "عيد الفطر السعيد"
+  },
+  {
+   "date": "2028-03-08",
+   "name": "International Women's Day",
+   "local_name": "يوم المراة العالمي"
+  },
+  {
+   "date": "2028-04-16",
+   "name": "Easter",
+   "local_name": "عيد الفصح المجيد"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "Labor Day",
+   "local_name": "عيد العمال"
+  },
+  {
+   "date": "2028-05-05",
+   "name": "Eid al-Adha",
+   "local_name": "عيد الأضحى المبارك"
+  },
+  {
+   "date": "2028-05-06",
+   "name": "Eid al-Adha",
+   "local_name": "عيد الأضحى المبارك"
+  },
+  {
+   "date": "2028-05-07",
+   "name": "Eid al-Adha",
+   "local_name": "عيد الأضحى المبارك"
+  },
+  {
+   "date": "2028-05-08",
+   "name": "Eid al-Adha",
+   "local_name": "عيد الأضحى المبارك"
+  },
+  {
+   "date": "2028-05-25",
+   "name": "Islamic New Year",
+   "local_name": "رأس السنة الهجرية"
+  },
+  {
+   "date": "2028-08-03",
+   "name": "Prophet's Birthday",
+   "local_name": "ذكرى المولد النبوي الشريف"
+  },
+  {
+   "date": "2028-11-15",
+   "name": "Independence Day",
+   "local_name": "عيد الاستقلال"
+  },
+  {
+   "date": "2028-12-14",
+   "name": "Isra' and Mi'raj",
+   "local_name": "ذكرى الإسراء والمعراج"
+  },
+  {
+   "date": "2028-12-25",
+   "name": "Catholic Christmas Day",
+   "local_name": "عيد الميلاد المجيد الغربي"
   }
  ]
 }

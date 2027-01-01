@@ -6,73 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Jour de l'an"
-  },
-  {
-   "date": "2025-04-21",
-   "name": "Easter Monday",
-   "local_name": "Lundi de Pâques"
-  },
-  {
-   "date": "2025-04-27",
-   "name": "Abolition of Slavery",
-   "local_name": "Abolition de l'esclavage"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "Labor Day",
-   "local_name": "Fête du Travail"
-  },
-  {
-   "date": "2025-05-08",
-   "name": "Victory Day",
-   "local_name": "Fête de la Victoire"
-  },
-  {
-   "date": "2025-05-29",
-   "name": "Ascension Day",
-   "local_name": "Ascension"
-  },
-  {
-   "date": "2025-06-09",
-   "name": "Pentecost Monday",
-   "local_name": "Lundi de Pentecôte"
-  },
-  {
-   "date": "2025-07-14",
-   "name": "National Day",
-   "local_name": "Fête nationale"
-  },
-  {
-   "date": "2025-08-15",
-   "name": "Assumption Day",
-   "local_name": "Assomption"
-  },
-  {
-   "date": "2025-11-01",
-   "name": "All Saints' Day",
-   "local_name": "Toussaint"
-  },
-  {
-   "date": "2025-11-11",
-   "name": "Armistice Day",
-   "local_name": "Armistice"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Christmas Day",
-   "local_name": "Noël"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -190,6 +130,66 @@
   },
   {
    "date": "2027-12-25",
+   "name": "Christmas Day",
+   "local_name": "Noël"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Jour de l'an"
+  },
+  {
+   "date": "2028-04-17",
+   "name": "Easter Monday",
+   "local_name": "Lundi de Pâques"
+  },
+  {
+   "date": "2028-04-27",
+   "name": "Abolition of Slavery",
+   "local_name": "Abolition de l'esclavage"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "Labor Day",
+   "local_name": "Fête du Travail"
+  },
+  {
+   "date": "2028-05-08",
+   "name": "Victory Day",
+   "local_name": "Fête de la Victoire"
+  },
+  {
+   "date": "2028-05-25",
+   "name": "Ascension Day",
+   "local_name": "Ascension"
+  },
+  {
+   "date": "2028-06-05",
+   "name": "Pentecost Monday",
+   "local_name": "Lundi de Pentecôte"
+  },
+  {
+   "date": "2028-07-14",
+   "name": "National Day",
+   "local_name": "Fête nationale"
+  },
+  {
+   "date": "2028-08-15",
+   "name": "Assumption Day",
+   "local_name": "Assomption"
+  },
+  {
+   "date": "2028-11-01",
+   "name": "All Saints' Day",
+   "local_name": "Toussaint"
+  },
+  {
+   "date": "2028-11-11",
+   "name": "Armistice Day",
+   "local_name": "Armistice"
+  },
+  {
+   "date": "2028-12-25",
    "name": "Christmas Day",
    "local_name": "Noël"
   }

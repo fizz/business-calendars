@@ -6,68 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "ʻUluaki ʻAho ʻo e Taʻu Foʻou"
-  },
-  {
-   "date": "2025-04-18",
-   "name": "Good Friday",
-   "local_name": "Falaite Lelei"
-  },
-  {
-   "date": "2025-04-21",
-   "name": "Easter Monday",
-   "local_name": "Monite ʻo e Toetuʻu"
-  },
-  {
-   "date": "2025-04-25",
-   "name": "ANZAC Day",
-   "local_name": "ʻAho Anzac"
-  },
-  {
-   "date": "2025-06-02",
-   "name": "Emancipation Day (observed)",
-   "local_name": "ʻAho Tauʻataina (fakatokangaʻi)"
-  },
-  {
-   "date": "2025-07-04",
-   "name": "Birthday of the Reigning Sovereign of Tonga",
-   "local_name": "ʻAho ʻAloʻi ʻo ʻEne ʻAfio ko e Tuʻi ʻo Tonga ʻoku lolotonga Pule"
-  },
-  {
-   "date": "2025-09-17",
-   "name": "Birthday of the Heir to the Crown of Tonga",
-   "local_name": "ʻAho ʻAloʻi ʻo e ʻEa ki he Kalauni ʻo Tonga"
-  },
-  {
-   "date": "2025-11-03",
-   "name": "Constitution Day (observed)",
-   "local_name": "ʻAho Konisitutone (fakatokangaʻi)"
-  },
-  {
-   "date": "2025-12-08",
-   "name": "Anniversary of the Coronation of HM King George Tupou I (observed)",
-   "local_name": "ʻAho Fakamanatu ʻo e Hilifaki Kalauni ʻo ʻEne ʻAfio ko Siaosi Tupou I (fakatokangaʻi)"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Christmas Day",
-   "local_name": "ʻAho Kilisimasi"
-  },
-  {
-   "date": "2025-12-26",
-   "name": "Boxing Day",
-   "local_name": "ʻAho 2 ʻo e Kilisimasi"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -180,6 +125,66 @@
   },
   {
    "date": "2027-12-26",
+   "name": "Boxing Day",
+   "local_name": "ʻAho 2 ʻo e Kilisimasi"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "ʻUluaki ʻAho ʻo e Taʻu Foʻou"
+  },
+  {
+   "date": "2028-04-14",
+   "name": "Good Friday",
+   "local_name": "Falaite Lelei"
+  },
+  {
+   "date": "2028-04-17",
+   "name": "Easter Monday",
+   "local_name": "Monite ʻo e Toetuʻu"
+  },
+  {
+   "date": "2028-04-25",
+   "name": "ANZAC Day",
+   "local_name": "ʻAho Anzac"
+  },
+  {
+   "date": "2028-06-05",
+   "name": "Emancipation Day (observed)",
+   "local_name": "ʻAho Tauʻataina (fakatokangaʻi)"
+  },
+  {
+   "date": "2028-07-04",
+   "name": "Birthday of the Reigning Sovereign of Tonga",
+   "local_name": "ʻAho ʻAloʻi ʻo ʻEne ʻAfio ko e Tuʻi ʻo Tonga ʻoku lolotonga Pule"
+  },
+  {
+   "date": "2028-09-17",
+   "name": "Birthday of the Heir to the Crown of Tonga",
+   "local_name": "ʻAho ʻAloʻi ʻo e ʻEa ki he Kalauni ʻo Tonga"
+  },
+  {
+   "date": "2028-09-18",
+   "name": "Birthday of the Heir to the Crown of Tonga (observed)",
+   "local_name": "ʻAho ʻAloʻi ʻo e ʻEa ki he Kalauni ʻo Tonga (fakatokangaʻi)"
+  },
+  {
+   "date": "2028-11-06",
+   "name": "Constitution Day (observed)",
+   "local_name": "ʻAho Konisitutone (fakatokangaʻi)"
+  },
+  {
+   "date": "2028-12-04",
+   "name": "Anniversary of the Coronation of HM King George Tupou I",
+   "local_name": "ʻAho Fakamanatu ʻo e Hilifaki Kalauni ʻo ʻEne ʻAfio ko Siaosi Tupou I"
+  },
+  {
+   "date": "2028-12-25",
+   "name": "Christmas Day",
+   "local_name": "ʻAho Kilisimasi"
+  },
+  {
+   "date": "2028-12-26",
    "name": "Boxing Day",
    "local_name": "ʻAho 2 ʻo e Kilisimasi"
   }

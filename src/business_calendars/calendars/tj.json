@@ -6,73 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-01",
-   "name": "New Year's Day",
-   "local_name": "Соли Нав"
-  },
-  {
-   "date": "2025-03-08",
-   "name": "Mother's Day",
-   "local_name": "Рӯзи Модар"
-  },
-  {
-   "date": "2025-03-21",
-   "name": "International Nowruz Day",
-   "local_name": "Иди байналмилалии Наврӯз"
-  },
-  {
-   "date": "2025-03-22",
-   "name": "International Nowruz Day",
-   "local_name": "Иди байналмилалии Наврӯз"
-  },
-  {
-   "date": "2025-03-23",
-   "name": "International Nowruz Day",
-   "local_name": "Иди байналмилалии Наврӯз"
-  },
-  {
-   "date": "2025-03-24",
-   "name": "International Nowruz Day",
-   "local_name": "Иди байналмилалии Наврӯз"
-  },
-  {
-   "date": "2025-03-30",
-   "name": "Eid al-Fitr",
-   "local_name": "Рӯзи иди Рамазон"
-  },
-  {
-   "date": "2025-05-09",
-   "name": "Victory Day",
-   "local_name": "Рӯзи Ғалаба дар Ҷанги Бузурги Ватанӣ"
-  },
-  {
-   "date": "2025-06-06",
-   "name": "Eid al-Adha",
-   "local_name": "Рӯзи иди Қурбон"
-  },
-  {
-   "date": "2025-06-27",
-   "name": "National Unity Day",
-   "local_name": "Рӯзи Ваҳдати миллӣ"
-  },
-  {
-   "date": "2025-09-09",
-   "name": "Independence Day",
-   "local_name": "Рӯзи Истиқлолияти давлатии Ҷумҳурии Тоҷикистон"
-  },
-  {
-   "date": "2025-11-06",
-   "name": "Constitution Day",
-   "local_name": "Рӯзи Конститутсияи Ҷумҳурии Тоҷикистон"
-  },
   {
    "date": "2026-01-01",
    "name": "New Year's Day",
@@ -190,6 +130,66 @@
   },
   {
    "date": "2027-11-06",
+   "name": "Constitution Day",
+   "local_name": "Рӯзи Конститутсияи Ҷумҳурии Тоҷикистон"
+  },
+  {
+   "date": "2028-01-01",
+   "name": "New Year's Day",
+   "local_name": "Соли Нав"
+  },
+  {
+   "date": "2028-02-26",
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "Рӯзи иди Рамазон (таҳминан)"
+  },
+  {
+   "date": "2028-03-08",
+   "name": "Mother's Day",
+   "local_name": "Рӯзи Модар"
+  },
+  {
+   "date": "2028-03-21",
+   "name": "International Nowruz Day",
+   "local_name": "Иди байналмилалии Наврӯз"
+  },
+  {
+   "date": "2028-03-22",
+   "name": "International Nowruz Day",
+   "local_name": "Иди байналмилалии Наврӯз"
+  },
+  {
+   "date": "2028-03-23",
+   "name": "International Nowruz Day",
+   "local_name": "Иди байналмилалии Наврӯз"
+  },
+  {
+   "date": "2028-03-24",
+   "name": "International Nowruz Day",
+   "local_name": "Иди байналмилалии Наврӯз"
+  },
+  {
+   "date": "2028-05-05",
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "Рӯзи иди Қурбон (таҳминан)"
+  },
+  {
+   "date": "2028-05-09",
+   "name": "Victory Day",
+   "local_name": "Рӯзи Ғалаба дар Ҷанги Бузурги Ватанӣ"
+  },
+  {
+   "date": "2028-06-27",
+   "name": "National Unity Day",
+   "local_name": "Рӯзи Ваҳдати миллӣ"
+  },
+  {
+   "date": "2028-09-09",
+   "name": "Independence Day",
+   "local_name": "Рӯзи Истиқлолияти давлатии Ҷумҳурии Тоҷикистон"
+  },
+  {
+   "date": "2028-11-06",
    "name": "Constitution Day",
    "local_name": "Рӯзи Конститутсияи Ҷумҳурии Тоҷикистон"
   }

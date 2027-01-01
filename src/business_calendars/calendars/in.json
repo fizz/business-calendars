@@ -6,81 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-26",
-   "name": "Republic Day"
-  },
-  {
-   "date": "2025-02-26",
-   "name": "Maha Shivaratri"
-  },
-  {
-   "date": "2025-03-14",
-   "name": "Holi"
-  },
-  {
-   "date": "2025-03-31",
-   "name": "Id-ul-Fitr"
-  },
-  {
-   "date": "2025-04-10",
-   "name": "Mahavir Jayanti"
-  },
-  {
-   "date": "2025-04-14",
-   "name": "Dr. B. R. Ambedkar's Jayanti"
-  },
-  {
-   "date": "2025-04-18",
-   "name": "Good Friday"
-  },
-  {
-   "date": "2025-05-12",
-   "name": "Buddha Purnima"
-  },
-  {
-   "date": "2025-06-07",
-   "name": "Id-ul-Zuha (Bakrid)"
-  },
-  {
-   "date": "2025-07-06",
-   "name": "Muharram"
-  },
-  {
-   "date": "2025-08-15",
-   "name": "Independence Day"
-  },
-  {
-   "date": "2025-08-16",
-   "name": "Janmashtami (Vaishnava)"
-  },
-  {
-   "date": "2025-09-05",
-   "name": "Milad-un-Nabi"
-  },
-  {
-   "date": "2025-10-02",
-   "name": "Dussehra; Mahatma Gandhi's Jayanti"
-  },
-  {
-   "date": "2025-10-20",
-   "name": "Diwali (Deepavali)"
-  },
-  {
-   "date": "2025-11-05",
-   "name": "Guru Nanak's Jayanti"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Christmas"
-  },
   {
    "date": "2026-01-26",
    "name": "Republic Day"
@@ -223,6 +155,78 @@
   },
   {
    "date": "2027-12-25",
+   "name": "Christmas"
+  },
+  {
+   "date": "2028-01-26",
+   "name": "Republic Day"
+  },
+  {
+   "date": "2028-02-23",
+   "name": "Maha Shivaratri"
+  },
+  {
+   "date": "2028-02-27",
+   "name": "Id-ul-Fitr (estimated)"
+  },
+  {
+   "date": "2028-03-11",
+   "name": "Holi"
+  },
+  {
+   "date": "2028-04-03",
+   "name": "Ram Navami"
+  },
+  {
+   "date": "2028-04-07",
+   "name": "Mahavir Jayanti"
+  },
+  {
+   "date": "2028-04-14",
+   "name": "Dr. B. R. Ambedkar's Jayanti; Good Friday"
+  },
+  {
+   "date": "2028-05-06",
+   "name": "Id-ul-Zuha (Bakrid) (estimated)"
+  },
+  {
+   "date": "2028-05-08",
+   "name": "Buddha Purnima"
+  },
+  {
+   "date": "2028-06-04",
+   "name": "Muharram (estimated)"
+  },
+  {
+   "date": "2028-08-04",
+   "name": "Milad-un-Nabi (estimated)"
+  },
+  {
+   "date": "2028-08-13",
+   "name": "Janmashtami (Vaishnava)"
+  },
+  {
+   "date": "2028-08-15",
+   "name": "Independence Day"
+  },
+  {
+   "date": "2028-09-27",
+   "name": "Dussehra"
+  },
+  {
+   "date": "2028-10-02",
+   "name": "Mahatma Gandhi's Jayanti"
+  },
+  {
+   "date": "2028-10-17",
+   "name": "Diwali (Deepavali)"
+  },
+  {
+   "date": "2028-11-02",
+   "name": "Guru Nanak's Jayanti"
+  },
+  {
+   "date": "2028-12-25",
    "name": "Christmas"
   }
  ]

@@ -6,88 +6,13 @@
  ],
  "earlier_weekends": [],
  "years": [
-  2025,
   2026,
-  2027
+  2027,
+  2028
  ],
  "unconfirmed": [],
  "workdays": [],
  "holidays": [
-  {
-   "date": "2025-01-29",
-   "name": "Chinese New Year",
-   "local_name": "Tahun Baharu Cina"
-  },
-  {
-   "date": "2025-01-30",
-   "name": "Chinese New Year (Second Day)",
-   "local_name": "Tahun Baharu Cina (Hari Kedua)"
-  },
-  {
-   "date": "2025-03-31",
-   "name": "Eid al-Fitr",
-   "local_name": "Hari Raya Puasa"
-  },
-  {
-   "date": "2025-04-01",
-   "name": "Eid al-Fitr (Second Day)",
-   "local_name": "Hari Raya Puasa (Hari Kedua)"
-  },
-  {
-   "date": "2025-05-01",
-   "name": "Labor Day",
-   "local_name": "Hari Pekerja"
-  },
-  {
-   "date": "2025-05-12",
-   "name": "Vesak Day",
-   "local_name": "Hari Wesak"
-  },
-  {
-   "date": "2025-06-02",
-   "name": "Birthday of HM Yang di-Pertuan Agong",
-   "local_name": "Hari Keputeraan Rasmi Seri Paduka Baginda Yang di-Pertuan Agong"
-  },
-  {
-   "date": "2025-06-07",
-   "name": "Eid al-Adha",
-   "local_name": "Hari Raya Qurban"
-  },
-  {
-   "date": "2025-06-27",
-   "name": "Islamic New Year",
-   "local_name": "Awal Muharam"
-  },
-  {
-   "date": "2025-08-31",
-   "name": "National Day",
-   "local_name": "Hari Kebangsaan"
-  },
-  {
-   "date": "2025-09-01",
-   "name": "National Day (observed)",
-   "local_name": "Cuti Hari Kebangsaan"
-  },
-  {
-   "date": "2025-09-05",
-   "name": "Prophet Muhammad's Birthday",
-   "local_name": "Hari Keputeraan Nabi Muhammad S.A.W."
-  },
-  {
-   "date": "2025-09-15",
-   "name": "Additional holiday",
-   "local_name": "Cuti Peristiwa"
-  },
-  {
-   "date": "2025-09-16",
-   "name": "Malaysia Day",
-   "local_name": "Hari Malaysia"
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Christmas Day",
-   "local_name": "Hari Krismas"
-  },
   {
    "date": "2026-02-17",
    "name": "Chinese New Year",
@@ -240,6 +165,76 @@
   },
   {
    "date": "2027-12-25",
+   "name": "Christmas Day",
+   "local_name": "Hari Krismas"
+  },
+  {
+   "date": "2028-01-26",
+   "name": "Chinese New Year (estimated)",
+   "local_name": "Tahun Baharu Cina (anggaran)"
+  },
+  {
+   "date": "2028-01-27",
+   "name": "Chinese New Year (Second Day) (estimated)",
+   "local_name": "Tahun Baharu Cina (Hari Kedua) (anggaran)"
+  },
+  {
+   "date": "2028-02-27",
+   "name": "Eid al-Fitr (estimated)",
+   "local_name": "Hari Raya Puasa (anggaran)"
+  },
+  {
+   "date": "2028-02-28",
+   "name": "Eid al-Fitr (Second Day) (estimated)",
+   "local_name": "Hari Raya Puasa (Hari Kedua) (anggaran)"
+  },
+  {
+   "date": "2028-02-29",
+   "name": "Eid al-Fitr (observed, estimated)",
+   "local_name": "Cuti Hari Raya Puasa (anggaran)"
+  },
+  {
+   "date": "2028-05-01",
+   "name": "Labor Day",
+   "local_name": "Hari Pekerja"
+  },
+  {
+   "date": "2028-05-05",
+   "name": "Eid al-Adha (estimated)",
+   "local_name": "Hari Raya Qurban (anggaran)"
+  },
+  {
+   "date": "2028-05-09",
+   "name": "Vesak Day (estimated)",
+   "local_name": "Hari Wesak (anggaran)"
+  },
+  {
+   "date": "2028-05-26",
+   "name": "Islamic New Year (estimated)",
+   "local_name": "Awal Muharam (anggaran)"
+  },
+  {
+   "date": "2028-06-05",
+   "name": "Birthday of HM Yang di-Pertuan Agong",
+   "local_name": "Hari Keputeraan Rasmi Seri Paduka Baginda Yang di-Pertuan Agong"
+  },
+  {
+   "date": "2028-08-04",
+   "name": "Prophet Muhammad's Birthday (estimated)",
+   "local_name": "Hari Keputeraan Nabi Muhammad S.A.W. (anggaran)"
+  },
+  {
+   "date": "2028-08-31",
+   "name": "National Day",
+   "local_name": "Hari Kebangsaan"
+  },
+  {
+   "date": "2028-09-16",
+   "name": "Malaysia Day",
+   "local_name": "Hari Malaysia"
+  },
+  {
+   "date": "2028-12-25",
    "name": "Christmas Day",
    "local_name": "Hari Krismas"
   }
