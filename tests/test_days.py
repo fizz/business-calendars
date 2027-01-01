@@ -241,6 +241,20 @@ class OwnFileTest(unittest.TestCase):
             self.assertEqual(code, 0)
             self.assertIn("office: 2027 is unconfirmed", printed)
 
+    def test_a_holiday_needs_no_unconfirmed_warning(self):
+        page = self.write("office.json", {"weekend": ["Sunday"], "years": [2027], "unconfirmed": [2027],
+                                          "holidays": [{"date": "2027-01-01", "name": "New Year's Day"}]})
+        self.assertEqual(run("2027-01-01", page), (1, "2027-01-01 office: New Year's Day"))
+        self.assertNotIn("unconfirmed", run("2027-01-01", "any")[1])
+
+    def test_one_warning_names_every_unconfirmed_calendar(self):
+        pages = [self.write(f"{name}.json", {"weekend": ["Sunday"], "years": [2027], "unconfirmed": [2027]}) for name in ("desk", "shop")]
+        for words in (["2027-11-02", "any"], ["count", "2027-11", "any"]):
+            with self.subTest(words):
+                printed = run(*words, *pages)[1]
+                self.assertEqual(printed.count("unconfirmed"), 1)
+                self.assertIn("desk, shop: 2027 is unconfirmed, so make-up workdays can be missing", printed)
+
     def test_your_own_file_goes_by_its_file_name(self):
         page = self.write("office.json", {"weekend": ["Friday"]})
         self.assertEqual(is_business_day(D(2026, 11, 6), load("us", page), "any"), (True, "us (United States): business day"))

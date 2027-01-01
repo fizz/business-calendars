@@ -39,9 +39,8 @@ def print_countries(today):
 
 
 def warn_unconfirmed(calendars, year):
-    for one in calendars:
-        if year in one.unconfirmed:
-            print(f"business-calendars: {one.name}: {year} is unconfirmed, so make-up workdays can be missing", file=sys.stderr)
+    if names := ", ".join(one.name for one in calendars if year in one.unconfirmed):
+        print(f"business-calendars: {names}: {year} is unconfirmed, so make-up workdays can be missing", file=sys.stderr)
 
 
 def day_named(when, today):
@@ -85,7 +84,8 @@ def answer(words, today):
     works, reasons = answers(day, calendars, must_work)
     for reason in reasons:
         print(f"{day.isoformat()} {reason}")
-    warn_unconfirmed(calendars, day.year)
+    # A holiday stays a holiday, so a missing make-up workday can't change that answer.
+    warn_unconfirmed([one for one in calendars if day not in one.holidays], day.year)
     return 0 if works else 1
 
 
