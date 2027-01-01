@@ -4,6 +4,7 @@
   business-calendars tomorrow morocco      a name works too; write saudi-arabia for two words
   business-calendars tomorrow any us in    is anyone at work tomorrow?
   business-calendars tomorrow all us in    is everyone at work tomorrow?
+  business-calendars tomorrow any          who in the world is at work tomorrow?
   business-calendars 2026-12-25 ps:sun     a shop in Palestine that closes on Sunday
   business-calendars count 2026-11 in      business days in a month
   business-calendars list                  every country and its weekend
@@ -60,7 +61,7 @@ def people(words):
     places = words[1:] if must_work else words
     if stray := [word for word in places if word in ("any", "all")]:
         raise ValueError(f"{stray[0]!r} goes before the countries, one time, for example: business-calendars tomorrow {stray[0]} us in")
-    return must_work, load(*places)
+    return must_work, load(*(places or (countries() if must_work else ())))
 
 
 def answer(words, today):
@@ -90,10 +91,10 @@ def answer(words, today):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="business-calendars", description=__doc__, allow_abbrev=False,
-                                 usage="business-calendars DAY [any|all] COUNTRY ... [--tz ZONE]",
+                                 usage="business-calendars DAY [any|all] [COUNTRY ...] [--tz ZONE]",
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("words", nargs="*", metavar="DAY [any|all] COUNTRY",
-                    help="the day is today, tomorrow or YYYY-MM-DD; a country is a code, a name or your own JSON file; add :sun or :fri,sat to replace its weekend")
+                    help="the day is today, tomorrow or YYYY-MM-DD; a country is a code, a name or your own JSON file; add :sun or :fri,sat to replace its weekend; any or all with no country asks every country")
     ap.add_argument("--tz", default="UTC", metavar="ZONE", help="time zone that decides today and tomorrow (default UTC)")
     args = ap.parse_intermixed_args(argv)
     try:

@@ -32,6 +32,8 @@ $ uvx business-calendars 2026-11-26 all us in
 
 `any` lists who works, and `all` lists who is off. Use `any` before you shut something down, and `all` before you book a meeting. With more than one country you must pick one. A wrong guess turns off a server that somebody in India is using.
 
+You don't have to name a country. `uvx business-calendars 2027-01-01 any` lists every country at work that day, and `all` lists every country that is off.
+
 ## Codes and names
 
 The codes are ISO 3166-1, and some of them surprise you: `ag` is not Algeria, and `mo` is not Morocco. A name works too. For two words, write a hyphen between them:
